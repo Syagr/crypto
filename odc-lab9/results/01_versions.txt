@@ -1,0 +1,5 @@
+docker.io/owasp/dependency-check:13.0.0
+Dependency-Check: dependency-check-docker version 13.0.0
+docker.io/library/node:20-bookworm
+docker.io/library/composer:2
+ODC_DATA: /Users/syagr/OWASP-Dependency-Check/data (247M)

@@ -1,0 +1,16 @@
+batch #1: 100 records, merkle root 0x12b52272c2911eeff4161100e030f6ab7c8a7b2ce000212c51f62535961505e8
+proofs saved to proofs/proofs-000001.json
+commit tx sent: 0x8d484907d7375e7b5ed2ca6f8bbe7946844bced10a6e574d10efad72cbf3067f
+mined in block 2, status=1, gasUsed=92783
+batch #2: 100 records, merkle root 0x97a2105cce1e6206a8828844418637a7c9c4b75372d23f994772114799c13219
+proofs saved to proofs/proofs-000002.json
+commit tx sent: 0x140ff8466e1ed60e6b62b5e14484296c418aa4e22c7e2824abd333173e096c9b
+mined in block 3, status=1, gasUsed=75707
+batch #3: 50 records, merkle root 0xc1204008bba94ee527155a04110ae08718e7fa5d25832c99de646eeb2979b6ff
+proofs saved to proofs/proofs-000003.json
+commit tx sent: 0xebc1ef6a47a71a89e50072f5943892024cae1ec9aefa57f26f34c888868d10f7
+mined in block 4, status=1, gasUsed=75707
+batch #4: 2 records, merkle root 0x824531417ffe2277a0918618d0f0e322a55d68179f8d624a2127d573fe302070
+proofs saved to proofs/proofs-000004.json
+commit tx sent: 0xaef2eb1338e7c786d8a38694289425272ba0176ae381de160759cb446cea73f7
+mined in block 5, status=1, gasUsed=75707

@@ -1,0 +1,30 @@
+# 3.1 Privileged/inactive account lab-old
+Removing user lab-old from group sudo
+lab-old L 2026-11-23 0 99999 7 -1
+# 3.2 Permissions тестового файлу
+-rw-rw-rw- 666 /home/ubuntu/lab-config.txt
+-rw-r--r-- 644 /home/ubuntu/lab-config.txt
+# 3.3 Service ModemManager: залежності та порти до вимкнення
+ModemManager.service
+● └─multi-user.target
+●   └─graphical.target
+is-enabled: enabled; is-active: active
+# 3.4 UFW: спершу allow OpenSSH (доступ multipass shell), потім default deny
+Rules updated
+Rules updated (v6)
+Default incoming policy changed to 'deny'
+(be sure to update your rules accordingly)
+Default outgoing policy changed to 'allow'
+(be sure to update your rules accordingly)
+Logging enabled
+Firewall is active and enabled on system startup
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), disabled (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp (OpenSSH)           ALLOW IN    Anywhere                  
+22/tcp (OpenSSH (v6))      ALLOW IN    Anywhere (v6)             
+

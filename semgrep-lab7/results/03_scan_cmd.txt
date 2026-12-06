@@ -1,0 +1,1 @@
+docker run --rm -v "$PWD:/src:ro" semgrep/semgrep:1.185.0 semgrep scan --config p/default --config p/javascript --config p/nodejsscan --config p/owasp-top-ten --config p/secrets --metrics=off --exclude reports /src

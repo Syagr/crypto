@@ -1,0 +1,20 @@
+Вузол P2P      RPC     Peers      Node ID (перші 16) enode
+Node1   30303    8545    2          972373a13fcb7d25     enode://ebee065c9514731365bd4aac122a1ab9b6a148904db601dd0f32b7349be709d7af7732118b5e74b068884cf31fb6a24aefc4f8f61e7cff53a970308208b5b701@127.0.0.1:30303
+Node2   30304    8546    2          05663d0f54d88206     enode://a7e272d37a6a2332cb7e68a9757a00e9bf8468e4c673485127752e28b62dffcc49c15d2d9949968b1669d75e65e7182741196578c017e0e19fa4c722f477b960@127.0.0.1:30304
+Node3   30305    8547    2          cb353a606fb46fda     enode://d02f3713ebf0b0cde904123be5be30abb48aa62b5b45383ff762b45c412309db4d4694255cc377a871160150d6b5ae8365aa88541176b97b8c93c8fee533e430@127.0.0.1:30305
+
+Підключені до Node 1:
+a7e272d37a6a... 127.0.0.1:30304 inbound=false\nd02f3713ebf0... 127.0.0.1:30305 inbound=false
+Підключені до Node 2:
+ebee065c9514... 127.0.0.1:64716 inbound=true\nd02f3713ebf0... 127.0.0.1:64720 inbound=true
+Підключені до Node 3:
+a7e272d37a6a... 127.0.0.1:30304 inbound=false\nebee065c9514... 127.0.0.1:64719 inbound=true
+
+Network ID (net.version):
+  Node1: 20261110
+  Node2: 20261110
+  Node3: 20261110
+Genesis hash:
+  Node1: 0xa10b4d08c79a71ac8e34816d6e5977cd3150d29a6f52d6bd5ea0a8db6baf7d95
+  Node2: 0xa10b4d08c79a71ac8e34816d6e5977cd3150d29a6f52d6bd5ea0a8db6baf7d95
+  Node3: 0xa10b4d08c79a71ac8e34816d6e5977cd3150d29a6f52d6bd5ea0a8db6baf7d95

@@ -1,0 +1,6 @@
+
+### /Users/syagr/IT/crypto/semgrep-lab6/semgrep-lab/reports/semgrep-results-after.json: findings = 0, errors = 1
+   за severity: —
+
+### /Users/syagr/IT/crypto/semgrep-lab6/semgrep-lab/reports/custom-results-after.json: findings = 0, errors = 0
+   за severity: —

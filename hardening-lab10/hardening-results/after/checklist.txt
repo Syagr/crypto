@@ -1,0 +1,7 @@
+Privileged accounts|PASS|UID0: лише root; sudo: ubuntu
+Inactive accounts|PASS|lab-old locked, nologin
+Critical permissions|PASS|passwd/group 644, shadow/gshadow <=640, немає world-writable у /home
+Unused services|FAIL|ModemManager enabled/active
+Firewall|PASS|UFW active, default deny incoming
+Logging|PASS|journald active, take up 22.6M in the file system.
+Host protection|PASS|AppArmor loaded, 23 profiles enforce

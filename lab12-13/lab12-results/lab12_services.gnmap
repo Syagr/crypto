@@ -1,0 +1,10 @@
+# Nmap 7.94SVN scan initiated Fri Nov 27 12:35:20 2026 as: nmap -sS -sV -n --reason -p 80,6379,5432 -oA /tmp/lab12_services 172.28.0.10 172.28.0.20 172.28.0.30 172.28.0.40
+Host: 172.28.0.10 ()	Status: Up
+Host: 172.28.0.10 ()	Ports: 80/open/tcp//http//nginx 1.31.10/, 5432/closed/tcp//postgresql///, 6379/closed/tcp//redis///
+Host: 172.28.0.20 ()	Status: Up
+Host: 172.28.0.20 ()	Ports: 80/open/tcp//http//Apache httpd 2.4.71 ((Unix))/, 5432/closed/tcp//postgresql///, 6379/closed/tcp//redis///
+Host: 172.28.0.30 ()	Status: Up
+Host: 172.28.0.30 ()	Ports: 80/closed/tcp//http///, 5432/closed/tcp//postgresql///, 6379/open/tcp//redis//Redis key-value store 7.4.12/
+Host: 172.28.0.40 ()	Status: Up
+Host: 172.28.0.40 ()	Ports: 80/closed/tcp//http///, 5432/open/tcp//postgresql//PostgreSQL DB 9.6.0 or later/, 6379/closed/tcp//redis///
+# Nmap done at Fri Nov 27 12:35:26 2026 -- 4 IP addresses (4 hosts up) scanned in 6.24 seconds

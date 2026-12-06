@@ -1,0 +1,2 @@
+containers left: 0
+nmap-lab networks left: 0

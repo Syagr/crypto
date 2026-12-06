@@ -1,0 +1,10 @@
+# властивість у pom.xml:
+71:    <commons-collections.version>3.2.2</commons-collections.version>
+# використання як <artifactId> у pom.xml:
+  НЕМАЄ - властивість не використовується
+# у дереві залежностей:
+  НЕМАЄ
+# у зібраному jar:
+  НЕМАЄ у BOOT-INF/lib
+# xstream у дереві:
++- com.thoughtworks.xstream:xstream:jar:1.4.5:compile

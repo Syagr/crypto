@@ -1,0 +1,4 @@
+net.version     = 20261110
+net.peerCount   = 0
+eth.blockNumber = 0
+enode Node1     = enode://ebee065c9514731365bd4aac122a1ab9b6a148904db601dd0f32b7349be709d7af7732118b5e74b068884cf31fb6a24aefc4f8f61e7cff53a970308208b5b701@127.0.0.1:30303

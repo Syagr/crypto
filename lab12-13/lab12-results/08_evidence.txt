@@ -1,0 +1,3 @@
+-rw-r--r--@ 1 syagr  staff   924 Nov 27 14:35 /Users/syagr/IT/crypto/lab12-13/lab12-results/lab12_services.gnmap
+-rw-r--r--@ 1 syagr  staff  2146 Nov 27 14:35 /Users/syagr/IT/crypto/lab12-13/lab12-results/lab12_services.nmap
+-rw-r--r--@ 1 syagr  staff  5395 Nov 27 14:35 /Users/syagr/IT/crypto/lab12-13/lab12-results/lab12_services.xml

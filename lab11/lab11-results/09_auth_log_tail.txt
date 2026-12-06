@@ -1,0 +1,30 @@
+2026-11-23T20:57:50.299166+02:00 lab9 su: pam_unix(su-l:auth): auth could not identify password for [lab-auth]
+2026-11-23T20:57:50.299570+02:00 lab9 su[2023]: FAILED SU (to lab-auth) ubuntu on pts/1
+2026-11-23T20:57:52.548064+02:00 lab9 sshd[2026]: Invalid user lab-invalid from 127.0.0.1 port 41584
+2026-11-23T20:57:52.549591+02:00 lab9 sshd[2026]: Connection closed by invalid user lab-invalid 127.0.0.1 port 41584 [preauth]
+2026-11-23T20:57:53.680371+02:00 lab9 sudo:   ubuntu : TTY=pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/id
+2026-11-23T20:57:53.681350+02:00 lab9 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ubuntu(uid=1000)
+2026-11-23T20:57:53.685617+02:00 lab9 sudo: pam_unix(sudo:session): session closed for user root
+2026-11-23T20:57:53.692684+02:00 lab9 sudo:   ubuntu : TTY=pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/systemd-run --unit=lab-endpoint-process --wait /usr/bin/bash -lc 'id; uname -a'
+2026-11-23T20:57:53.693003+02:00 lab9 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ubuntu(uid=1000)
+2026-11-23T20:57:53.716249+02:00 lab9 sudo: pam_unix(sudo:session): session closed for user root
+2026-11-23T20:57:55.876142+02:00 lab9 sudo:   ubuntu : TTY=pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh.service -u ssh.socket --since '2026-11-23 20:57:48' --no-pager -o short-iso
+2026-11-23T20:57:55.926341+02:00 lab9 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ubuntu(uid=1000)
+2026-11-23T20:57:55.939358+02:00 lab9 sudo: pam_unix(sudo:session): session closed for user root
+2026-11-23T20:57:55.956310+02:00 lab9 sudo:   ubuntu : TTY=pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/journalctl _COMM=su --since '2026-11-23 20:57:48' --no-pager -o short-iso
+2026-11-23T20:57:55.957012+02:00 lab9 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ubuntu(uid=1000)
+2026-11-23T20:57:55.961715+02:00 lab9 sudo: pam_unix(sudo:session): session closed for user root
+2026-11-23T20:57:55.967777+02:00 lab9 sudo:   ubuntu : TTY=pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/journalctl _COMM=sudo --since '2026-11-23 20:57:48' --no-pager -o short-iso
+2026-11-23T20:57:55.968030+02:00 lab9 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ubuntu(uid=1000)
+2026-11-23T20:57:55.973588+02:00 lab9 sudo: pam_unix(sudo:session): session closed for user root
+2026-11-23T20:57:55.978427+02:00 lab9 sudo:   ubuntu : TTY=pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/journalctl -u lab-endpoint-process --since '2026-11-23 20:57:48' --no-pager -o short-iso
+2026-11-23T20:57:55.978636+02:00 lab9 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ubuntu(uid=1000)
+2026-11-23T20:57:55.982564+02:00 lab9 sudo: pam_unix(sudo:session): session closed for user root
+2026-11-23T20:57:55.986298+02:00 lab9 sudo:   ubuntu : TTY=pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/journalctl -p warning..alert --since '2026-11-23 20:57:48' --no-pager -o short-iso
+2026-11-23T20:57:55.986660+02:00 lab9 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ubuntu(uid=1000)
+2026-11-23T20:57:55.990105+02:00 lab9 sudo: pam_unix(sudo:session): session closed for user root
+2026-11-23T20:57:55.994240+02:00 lab9 sudo:   ubuntu : TTY=pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/journalctl --since '2026-11-23 20:57:48' --no-pager -o short-iso
+2026-11-23T20:57:55.994742+02:00 lab9 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ubuntu(uid=1000)
+2026-11-23T20:57:55.997918+02:00 lab9 sudo: pam_unix(sudo:session): session closed for user root
+2026-11-23T20:57:56.001168+02:00 lab9 sudo:   ubuntu : TTY=pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/tail -n 30 /var/log/auth.log
+2026-11-23T20:57:56.001682+02:00 lab9 sudo: pam_unix(sudo:session): session opened for user root(uid=0) by ubuntu(uid=1000)

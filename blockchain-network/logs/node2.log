@@ -1,0 +1,111 @@
+INFO [11-12|20:06:11.438] Maximum peer count                       ETH=50 total=50
+INFO [11-12|20:06:11.441] Set global gas cap                       cap=50,000,000
+INFO [11-12|20:06:11.441] Engine API maximum reorg depth           depth=32
+WARN [11-12|20:06:11.441] Setting network ID with command-line flag id=20,261,110
+INFO [11-12|20:06:11.441] Initializing the KZG library             backend=gokzg
+INFO [11-12|20:06:11.442] Allocated trie memory caches             clean=614.00MiB dirty=1.00GiB
+INFO [11-12|20:06:11.442] Using pebble as the backing database
+INFO [11-12|20:06:11.443] Allocated cache and file handles         database=/Users/syagr/blockchain-network/node2/geth/chaindata cache=2.00GiB handles=5120 version=v2
+INFO [11-12|20:06:11.491] Opened ancient database                  database=/Users/syagr/blockchain-network/node2/geth/chaindata/ancient/chain readonly=false
+INFO [11-12|20:06:11.492] Opened Era store                         datadir=/Users/syagr/blockchain-network/node2/geth/chaindata/ancient/chain/era
+INFO [11-12|20:06:11.492] State scheme set to already existing     scheme=path
+INFO [11-12|20:06:11.492] Initialising Ethereum protocol           network=20,261,110 dbversion=<nil>
+WARN [11-12|20:06:11.492] Sanitizing invalid node buffer size      provided=1.00GiB updated=256.00MiB
+INFO [11-12|20:06:11.492] Load database journal from disk
+INFO [11-12|20:06:11.492] Failed to load journal, discard it       err="journal not found"
+INFO [11-12|20:06:11.497] Opened ancient database                  database=/Users/syagr/blockchain-network/node2/geth/chaindata/ancient/state readonly=false
+INFO [11-12|20:06:11.497] Initialized path database                triecache=614.00MiB statecache=409.00MiB buffer=256.00MiB state-history="last 90000 blocks" journal-dir=/Users/syagr/blockchain-network/node2/geth/triedb
+INFO [11-12|20:06:11.497] 
+INFO [11-12|20:06:11.497] ---------------------------------------------------------------------------------------------------------------------------------------------------------
+INFO [11-12|20:06:11.497] Chain ID:  20261110 (unknown)
+INFO [11-12|20:06:11.497] Consensus: unknown
+INFO [11-12|20:06:11.497] 
+INFO [11-12|20:06:11.497] Pre-Merge hard forks (block based):
+INFO [11-12|20:06:11.497]  - Homestead:                   #0       
+INFO [11-12|20:06:11.497]  - Tangerine Whistle (EIP 150): #0       
+INFO [11-12|20:06:11.497]  - Spurious Dragon/1 (EIP 155): #0       
+INFO [11-12|20:06:11.497]  - Spurious Dragon/2 (EIP 158): #0       
+INFO [11-12|20:06:11.497]  - Byzantium:                   #0       
+INFO [11-12|20:06:11.497]  - Constantinople:              #0       
+INFO [11-12|20:06:11.497]  - Petersburg:                  #0       
+INFO [11-12|20:06:11.497]  - Istanbul:                    #0       
+INFO [11-12|20:06:11.497]  - Berlin:                      #0       
+INFO [11-12|20:06:11.497]  - London:                      #0       
+INFO [11-12|20:06:11.497] 
+INFO [11-12|20:06:11.497] Merge configured:
+INFO [11-12|20:06:11.497]  - Total terminal difficulty:  0
+INFO [11-12|20:06:11.497] 
+INFO [11-12|20:06:11.497] Post-Merge hard forks (timestamp based):
+INFO [11-12|20:06:11.497] 
+INFO [11-12|20:06:11.497] All fork specifications can be found at https://ethereum.github.io/execution-specs/src/ethereum/forks/
+INFO [11-12|20:06:11.497] 
+INFO [11-12|20:06:11.497] ---------------------------------------------------------------------------------------------------------------------------------------------------------
+INFO [11-12|20:06:11.497] 
+INFO [11-12|20:06:11.497] Loaded most recent local block           number=0 hash=a10b4d..af7d95 age=57y8mo1w
+INFO [11-12|20:06:11.497] Initialized transaction indexer          range="last 2350000 blocks"
+INFO [11-12|20:06:11.619] Enabled snap-sync                        head=0 hash=a10b4d..af7d95
+INFO [11-12|20:06:11.619] Selected snap sync state syncer          version=1
+INFO [11-12|20:06:11.620] Gasprice oracle is ignoring threshold set threshold=2
+INFO [11-12|20:06:11.620] Registered sync override service
+INFO [11-12|20:06:11.620] Starting peer-to-peer node               instance=Geth/v1.17.10-stable/darwin-arm64/go1.27.3
+INFO [11-12|20:06:11.638] New local node record                    seq=1,794,506,771,637 id=05663d0f54d88206 ip=127.0.0.1 udp=30304 tcp=30304
+INFO [11-12|20:06:11.638] Started P2P networking                   self=enode://a7e272d37a6a2332cb7e68a9757a00e9bf8468e4c673485127752e28b62dffcc49c15d2d9949968b1669d75e65e7182741196578c017e0e19fa4c722f477b960@127.0.0.1:30304
+INFO [11-12|20:06:11.638] IPC endpoint opened                      url=/Users/syagr/blockchain-network/node2/geth.ipc
+INFO [11-12|20:06:11.639] Generated JWT secret                     path=/Users/syagr/blockchain-network/node2/geth/jwtsecret
+INFO [11-12|20:06:11.639] HTTP server started                      endpoint=127.0.0.1:8546 auth=false prefix= cors= vhosts=localhost
+INFO [11-12|20:06:11.640] WebSocket enabled                        url=ws://127.0.0.1:8552
+INFO [11-12|20:06:11.640] HTTP server started                      endpoint=127.0.0.1:8552 auth=true  prefix= cors=localhost vhosts=localhost
+INFO [11-12|20:06:11.640] Started log indexer
+INFO [11-12|20:06:21.655] Looking for peers                        peercount=1 tried=1 static=0
+INFO [11-12|20:06:31.976] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:06:42.006] Looking for peers                        peercount=1 tried=0 static=0
+WARN [11-12|20:06:46.622] Beacon client online, but no consensus updates received in a while. Please fix your beacon client to follow the chain!
+INFO [11-12|20:06:52.034] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:07:02.061] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:07:12.093] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:07:22.122] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:07:32.152] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:07:42.186] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:07:52.214] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:08:02.247] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:08:12.274] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:08:22.290] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:08:32.305] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:08:43.353] Looking for peers                        peercount=0 tried=1 static=0
+INFO [11-12|20:08:53.461] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:09:03.488] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:09:13.517] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:09:23.547] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:09:33.573] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:09:43.601] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:09:53.632] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:10:03.656] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:10:13.683] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:10:23.712] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:10:33.742] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:10:43.769] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:10:53.798] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:11:03.839] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:11:13.865] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:11:23.896] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:11:33.928] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:11:43.954] Looking for peers                        peercount=1 tried=0 static=0
+WARN [11-12|20:11:46.656] Beacon client online, but no consensus updates received in a while. Please fix your beacon client to follow the chain!
+INFO [11-12|20:11:53.984] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:12:04.018] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:12:14.043] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:12:24.068] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:12:34.082] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:12:44.092] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:12:54.137] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:13:04.168] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:13:14.194] Looking for peers                        peercount=1 tried=0 static=0
+INFO [11-12|20:13:17.931] Got interrupt, shutting down...
+INFO [11-12|20:13:17.934] HTTP server stopped                      endpoint=127.0.0.1:8546
+INFO [11-12|20:13:17.934] HTTP server stopped                      endpoint=127.0.0.1:8552
+INFO [11-12|20:13:17.934] IPC endpoint closed                      url=/Users/syagr/blockchain-network/node2/geth.ipc
+INFO [11-12|20:13:18.136] Ethereum protocol stopped
+INFO [11-12|20:13:18.136] Transaction pool stopped
+INFO [11-12|20:13:18.141] Persisting dirty state                   root=ff4929..bd7f00 layers=0
+INFO [11-12|20:13:18.178] Persisted dirty state to file            path=/Users/syagr/blockchain-network/node2/geth/triedb/merkle.journal size=74.00B elapsed=36.81ms
+INFO [11-12|20:13:18.226] Blockchain stopped

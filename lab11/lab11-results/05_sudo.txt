@@ -1,0 +1,23 @@
+2026-11-23T20:57:49+02:00 lab9 sudo[2001]:   ubuntu : TTY=pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/wc -l
+2026-11-23T20:57:49+02:00 lab9 sudo[2001]: pam_unix(sudo:session): session opened for user root(uid=0) by ubuntu(uid=1000)
+2026-11-23T20:57:49+02:00 lab9 sudo[2001]: pam_unix(sudo:session): session closed for user root
+2026-11-23T20:57:49+02:00 lab9 sudo[2005]:   ubuntu : TTY=pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/sbin/useradd -m -s /bin/bash lab-auth
+2026-11-23T20:57:49+02:00 lab9 sudo[2005]: pam_unix(sudo:session): session opened for user root(uid=0) by ubuntu(uid=1000)
+2026-11-23T20:57:49+02:00 lab9 sudo[2005]: pam_unix(sudo:session): session closed for user root
+2026-11-23T20:57:49+02:00 lab9 sudo[2016]:   ubuntu : TTY=pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/sbin/chpasswd
+2026-11-23T20:57:49+02:00 lab9 sudo[2016]: pam_unix(sudo:session): session opened for user root(uid=0) by ubuntu(uid=1000)
+2026-11-23T20:57:50+02:00 lab9 sudo[2016]: pam_unix(sudo:session): session closed for user root
+2026-11-23T20:57:53+02:00 lab9 sudo[2029]:   ubuntu : TTY=pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/id
+2026-11-23T20:57:53+02:00 lab9 sudo[2029]: pam_unix(sudo:session): session opened for user root(uid=0) by ubuntu(uid=1000)
+2026-11-23T20:57:53+02:00 lab9 sudo[2029]: pam_unix(sudo:session): session closed for user root
+2026-11-23T20:57:53+02:00 lab9 sudo[2032]:   ubuntu : TTY=pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/systemd-run --unit=lab-endpoint-process --wait /usr/bin/bash -lc 'id; uname -a'
+2026-11-23T20:57:53+02:00 lab9 sudo[2032]: pam_unix(sudo:session): session opened for user root(uid=0) by ubuntu(uid=1000)
+2026-11-23T20:57:53+02:00 lab9 sudo[2032]: pam_unix(sudo:session): session closed for user root
+2026-11-23T20:57:55+02:00 lab9 sudo[2047]:   ubuntu : TTY=pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh.service -u ssh.socket --since '2026-11-23 20:57:48' --no-pager -o short-iso
+2026-11-23T20:57:55+02:00 lab9 sudo[2047]: pam_unix(sudo:session): session opened for user root(uid=0) by ubuntu(uid=1000)
+2026-11-23T20:57:55+02:00 lab9 sudo[2047]: pam_unix(sudo:session): session closed for user root
+2026-11-23T20:57:55+02:00 lab9 sudo[2051]:   ubuntu : TTY=pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/journalctl _COMM=su --since '2026-11-23 20:57:48' --no-pager -o short-iso
+2026-11-23T20:57:55+02:00 lab9 sudo[2051]: pam_unix(sudo:session): session opened for user root(uid=0) by ubuntu(uid=1000)
+2026-11-23T20:57:55+02:00 lab9 sudo[2051]: pam_unix(sudo:session): session closed for user root
+2026-11-23T20:57:55+02:00 lab9 sudo[2055]:   ubuntu : TTY=pts/0 ; PWD=/home/ubuntu ; USER=root ; COMMAND=/usr/bin/journalctl _COMM=sudo --since '2026-11-23 20:57:48' --no-pager -o short-iso
+2026-11-23T20:57:55+02:00 lab9 sudo[2055]: pam_unix(sudo:session): session opened for user root(uid=0) by ubuntu(uid=1000)

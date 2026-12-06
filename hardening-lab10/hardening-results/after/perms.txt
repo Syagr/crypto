@@ -1,0 +1,6 @@
+-rw-r--r-- 644 root:root /etc/passwd
+-rw-r--r-- 644 root:root /etc/group
+-rw-r----- 640 root:shadow /etc/shadow
+-rw-r----- 640 root:shadow /etc/gshadow
+-r--r----- 440 root:root /etc/sudoers
+-rw-r--r-- 644 ubuntu:ubuntu /home/ubuntu/lab-config.txt

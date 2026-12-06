@@ -1,0 +1,6 @@
+INFO [11-12|20:06:10.415] Started P2P networking                   self=enode://ebee065c9514731365bd4aac122a1ab9b6a148904db601dd0f32b7349be709d7af7732118b5e74b068884cf31fb6a24aefc4f8f61e7cff53a970308208b5b701@127.0.0.1:30303
+INFO [11-12|20:06:10.415] IPC endpoint opened                      url=/Users/syagr/blockchain-network/node1/geth.ipc
+INFO [11-12|20:06:10.416] HTTP server started                      endpoint=127.0.0.1:8545 auth=false prefix= cors= vhosts=localhost
+INFO [11-12|20:06:10.418] HTTP server started                      endpoint=127.0.0.1:8551 auth=true  prefix= cors=localhost vhosts=localhost
+INFO [11-12|20:06:31.851] Started P2P networking                   self=enode://ebee065c9514731365bd4aac122a1ab9b6a148904db601dd0f32b7349be709d7af7732118b5e74b068884cf31fb6a24aefc4f8f61e7cff53a970308208b5b701@127.0.0.1:30303
+INFO [11-12|20:06:31.852] IPC endpoint opened                      url=/Users/syagr/blockchain-network/node1/geth.ipc

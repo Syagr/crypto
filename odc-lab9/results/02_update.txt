@@ -1,0 +1,3 @@
+[INFO] Should skip HostedSuppressionsDataSource update since last update was within period PT2H.
+[INFO] Skipping Known Exploited Vulnerabilities update check since last check was within 24 hours.
+[INFO] Check for updates complete (11 ms)

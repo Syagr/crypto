@@ -1,0 +1,5 @@
+total 6528
+drwxr-xr-x@  4 syagr  staff      128 Nov 23 19:05 .
+drwxr-xr-x@ 28 syagr  staff      896 Nov 23 19:05 ..
+-rw-r--r--@  1 syagr  staff    79592 Nov 23 19:05 nodegoat-semgrep.json
+-rw-r--r--@  1 syagr  staff  2456995 Nov 23 19:05 nodegoat-semgrep.sarif

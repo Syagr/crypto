@@ -1,0 +1,35 @@
+=============== Nov 12, 2026 (EET) ===============
+20:06:12.676240 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+20:06:12.688659 db@open opening
+20:06:12.689347 version@stat F·[] S·0B[] Sc·[]
+20:06:12.693973 db@janitor F·2 G·0
+20:06:12.693995 db@open done T·5.312542ms
+20:08:39.470020 db@close closing
+20:08:39.470117 db@close done T·95.584µs
+=============== Nov 12, 2026 (EET) ===============
+20:08:43.323579 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+20:08:43.323755 version@stat F·[] S·0B[] Sc·[]
+20:08:43.323772 db@open opening
+20:08:43.323825 journal@recovery F·1
+20:08:43.324035 journal@recovery recovering @1
+20:08:43.329604 memdb@flush created L0@2 N·695 S·5KiB "loc..seq,v2":"version,v1"
+20:08:43.329963 version@stat F·[1] S·5KiB[5KiB] Sc·[0.25]
+20:08:43.346640 db@janitor F·3 G·0
+20:08:43.346654 db@open done T·22.87075ms
+20:13:18.356244 db@close closing
+20:13:18.356313 db@close done T·67.958µs
+=============== Nov 12, 2026 (EET) ===============
+20:17:44.714985 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+20:17:44.715186 version@stat F·[1] S·5KiB[5KiB] Sc·[0.25]
+20:17:44.715206 db@open opening
+20:17:44.715265 journal@recovery F·1
+20:17:44.715491 journal@recovery recovering @3
+20:17:44.721579 memdb@flush created L0@5 N·1258 S·10KiB "loc..seq,v697":"n:\x97..ail,v702"
+20:17:44.721970 version@stat F·[2] S·16KiB[16KiB] Sc·[0.50]
+20:17:44.739016 db@janitor F·4 G·0
+20:17:44.739032 db@open done T·23.817708ms
+20:17:44.740812 table@compaction L0·2 -> L1·0 S·16KiB Q·1956
+20:17:44.745718 table@build created L1@8 N·10 S·557B "loc..seq,v697":"version,v1"
+20:17:44.745751 version@stat F·[0 1] S·557B[0B 557B] Sc·[0.00 0.00]
+20:17:44.753619 table@compaction committed F-1 S-15KiB Ke·0 D·1943 T·12.787042ms
+20:17:44.753969 table@remove removed @2

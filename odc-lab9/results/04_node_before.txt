@@ -1,0 +1,171 @@
+Engine: 13.0.0 | project: NodeGoat-baseline | report date: 2026-11-23T18:39:35.829823341Z
+Залежностей проскановано: 147; вразливих: 99; усього CVE-записів: 219; унікальних CVE: 209
+За severity: {'HIGH': 110, 'MODERATE': 57, 'CRITICAL': 23, 'LOW': 18, 'MEDIUM': 11}
+Known Exploited (CISA KEV): 1
+
+== Вразливі компоненти (за max CVSS) ==
+ 9.8 |   2 CVE | transitive | pkg:npm/bson@1.0.9 | file: bson:1.0.9 | top: GHSA-v8w9-2789-6hhr
+ 9.8 |   2 CVE | transitive | pkg:npm/fsevents@1.2.9 | file: fsevents:1.2.9 | top: GHSA-8r6j-v8pm-fqw3
+ 9.8 |   1 CVE | transitive | pkg:npm/getobject@0.1.0 | file: getobject:0.1.0 | top: GHSA-957j-59c2-j692
+ 9.8 |   1 CVE | transitive | pkg:npm/growl@1.9.2 | file: growl:1.9.2 | top: GHSA-qh2h-chj9-jffq
+ 9.8 |  20 CVE | transitive | pkg:npm/handlebars@4.0.5 | file: handlebars:4.0.5 | top: GHSA-2w6w-674q-4c4q
+ 9.8 |   1 CVE | transitive | pkg:npm/json-schema@0.2.3 | file: json-schema:0.2.3 | top: GHSA-896r-f27r-55mw
+ 9.8 |   2 CVE | transitive | pkg:npm/minimist@0.0.10 | file: minimist:0.0.10 | top: GHSA-xvch-5gv4-984h
+ 9.8 |   1 CVE | transitive | pkg:npm/minimist@1.2.5 | file: minimist:1.2.5 | top: GHSA-xvch-5gv4-984h
+ 9.8 |   1 CVE | transitive | pkg:npm/mixin-deep@1.3.1 | file: mixin-deep:1.3.1 | top: GHSA-fhjf-83wg-r2j9
+ 9.8 |   2 CVE | transitive | pkg:npm/set-value@2.0.0 | file: set-value:2.0.0 | top: GHSA-4g88-fppr-53pp
+ 9.8 |   2 CVE | direct     | pkg:npm/underscore@1.9.1 | file: underscore:1.9.1 | top: GHSA-cf4h-3jhx-xvhq
+ 9.3 |   1 CVE | transitive | pkg:npm/babel-traverse@6.11.4 | file: babel-traverse:6.11.4 | top: GHSA-67hx-6x53-jw92
+ 9.1 |   6 CVE | transitive | pkg:npm/lodash@4.17.11 | file: lodash:4.17.11 | top: GHSA-jf85-cpcp-j695
+ 9.1 |   1 CVE | transitive | pkg:npm/proxy-addr@2.0.4 | file: proxy-addr:2.0.4 | top: GHSA-jqcg-44mw-7w3h
+ 8.8 |   2 CVE | transitive | pkg:npm/hoek@0.9.1 | file: hoek:0.9.1 | top: GHSA-jp4x-w63m-7wgm
+ 8.8 |  18 CVE | transitive | pkg:npm/tar@4.4.8 | file: tar:4.4.8 | top: GHSA-r6q2-hw4h-h46w
+ 8.2 |   2 CVE | transitive | pkg:npm/tar@2.2.1 | file: tar:2.2.1 | top: GHSA-3jfq-g458-7qm9
+ 8.2 |   1 CVE | transitive | pkg:npm/websocket-extensions@0.1.3 | file: websocket-extensions:0.1.3 | top: GHSA-g78m-2chm-r7qv
+ 8.1 |   2 CVE | transitive | pkg:npm/extract-zip@1.6.7 | file: extract-zip:1.6.7 | top: GHSA-7pqw-9j4j-h8q3
+ 7.8 |   1 CVE | direct     | pkg:npm/async@2.6.1 | file: async:2.6.1 | top: GHSA-fwr7-v2mv-hh25
+ 7.8 |   5 CVE | transitive | pkg:npm/npm@3.10.10 | file: npm:3.10.10 | top: GHSA-ph34-pc88-72gc
+ 7.5 |   8 CVE | transitive | pkg:npm/adm-zip@0.4.4 | file: adm-zip:0.4.4 | top: GHSA-7q85-xj36-vmfc
+ 7.5 |   1 CVE | transitive | pkg:npm/ansi-regex@3.0.0 | file: ansi-regex:3.0.0 | top: GHSA-93q8-gq69-wqmw
+ 7.5 |   3 CVE | direct     | pkg:npm/body-parser@1.18.3 | file: body-parser:1.18.3 | top: GHSA-27r3-jxmh-p828
+ 7.5 |   9 CVE | transitive | pkg:npm/brace-expansion@1.1.6 | file: brace-expansion:1.1.6 | top: GHSA-6j4f-fj2g-mc7p
+ 7.5 |   1 CVE | transitive | pkg:npm/braces@2.3.2 | file: braces:2.3.2 | top: GHSA-grv7-fg5c-xmjg
+ 7.5 |   1 CVE | transitive | pkg:npm/cross-spawn@4.0.2 | file: cross-spawn:4.0.2 | top: GHSA-3xgq-45jj-v275
+ 7.5 |   1 CVE | transitive | pkg:npm/cross-spawn@7.0.3 | file: cross-spawn:7.0.3 | top: GHSA-3xgq-45jj-v275
+ 7.5 |   2 CVE | transitive | pkg:npm/debug@2.2.0 | file: debug:2.2.0 | top: GHSA-9vvw-cc9w-f27h
+ 7.5 |   3 CVE | transitive | pkg:npm/decode-uri-component@0.2.0 | file: decode-uri-component:0.2.0 | top: GHSA-w573-4hg7-7wgq
+ 7.5 |   2 CVE | transitive | pkg:npm/form-data@2.0.0 | file: form-data:2.0.0 | top: GHSA-hmw2-7cc7-3qxx
+ 7.5 |   1 CVE | transitive | pkg:npm/fstream@1.0.10 | file: fstream:1.0.10 | top: GHSA-xf7w-r453-m56c
+ 7.5 |   2 CVE | transitive | pkg:npm/hawk@1.0.0 | file: hawk:1.0.0 | top: GHSA-jcpv-g9rr-qxrc
+ 7.5 |   1 CVE | transitive | pkg:npm/i@0.3.6 | file: i:0.3.6 | top: GHSA-x55w-vjjp-222r
+ 7.5 |   7 CVE | transitive | pkg:npm/js-yaml@3.5.5 | file: js-yaml:3.5.5 | top: GHSA-2883-xcg3-v3hh
+ 7.5 |   1 CVE | transitive | pkg:npm/kind-of@6.0.2 | file: kind-of:6.0.2 | top: GHSA-6c8f-qphg-qjgp
+ 7.5 |   6 CVE | direct     | pkg:npm/marked@0.3.5 | file: marked:0.3.5 | top: GHSA-5v2h-r2cx-5xgj
+ 7.5 |   1 CVE | transitive | pkg:npm/mime@1.2.11 | file: mime:1.2.11 | top: GHSA-wrvr-8mpx-r7pp
+ 7.5 |   5 CVE | transitive | pkg:npm/minimatch@0.3.0 | file: minimatch:0.3.0 | top: GHSA-23c5-xmqv-rm74
+ 7.5 |   2 CVE | transitive | pkg:npm/moment@2.24.0 | file: moment:2.24.0 | top: GHSA-8hfj-j24r-96c4
+
+== Деталі топ-15 компонентів ==
+
+==========================================================================================
+COMPONENT: pkg:npm/bson@1.0.9   (transitive)
+file: package-lock.json?bson
+CPE: -  confidence: []
+evidence: vendor=bson | product=bson | version=1.0.9
+   GHSA-v8w9-2789-6hhr   9.8 (cvssv3) critical :: All versions of bson before 1.1.4 are vulnerable to Deserialization of Untrusted Data. The package will ignore an unknown value for an object's _bsontype, leadi
+   GHSA-4jwp-vfvf-657p   5.4 (cvssv3) moderate :: Incorrect parsing of certain JSON input may result in js-bson not correctly serializing BSON. This may cause unexpected application behaviour including data dis
+
+==========================================================================================
+COMPONENT: pkg:npm/fsevents@1.2.9   (transitive)
+file: package-lock.json?fsevents
+CPE: -  confidence: []
+evidence: vendor=fsevents | product=fsevents | version=1.2.9
+   GHSA-8r6j-v8pm-fqw3   9.8 (cvssv3) critical :: fsevents before 1.2.11 depends on the https://fsevents-binaries.s3-us-west-2.amazonaws.com URL, which might allow an adversary to execute arbitrary code if any 
+   GHSA-xv2f-5jw4-v95m   0.0 (-) critical :: This advisory is intended to inform the npm ecosystem with details to resolve a third-party malware incident that may have impacted your infrastructure if you a
+
+==========================================================================================
+COMPONENT: pkg:npm/getobject@0.1.0   (transitive)
+file: package-lock.json?getobject
+CPE: -  confidence: []
+evidence: vendor=getobject | product=getobject | version=0.1.0
+   GHSA-957j-59c2-j692   9.8 (cvssv3) critical :: Prototype pollution vulnerability in 'getobject' version 0.1.0 allows an attacker to cause a denial of service and may lead to remote code execution.
+
+==========================================================================================
+COMPONENT: pkg:npm/growl@1.9.2   (transitive)
+file: package-lock.json?growl
+CPE: -  confidence: []
+evidence: vendor=growl | product=growl | version=1.9.2
+   GHSA-qh2h-chj9-jffq   9.8 (cvssv3) critical :: Affected versions of `growl` do not properly sanitize input prior to passing it into a shell command, allowing for arbitrary command execution.   ## Recommendat
+
+==========================================================================================
+COMPONENT: pkg:npm/handlebars@4.0.5   (transitive)
+file: package-lock.json?handlebars
+CPE: -  confidence: []
+evidence: vendor=handlebars | product=handlebars | version=4.0.5
+   GHSA-2w6w-674q-4c4q   9.8 (cvssv3) critical :: ## Summary  `Handlebars.compile()` accepts a pre-parsed AST object in addition to a template string. The `value` field of a `NumberLiteral` AST node is emitted 
+   GHSA-765h-qjxv-5f44   9.8 (cvssv3) critical :: The package handlebars before 4.7.7 are vulnerable to Prototype Pollution when selecting certain compiling options to compile templates coming from an untrusted
+   GHSA-8r5x-fm3f-whwj   9.8 (cvssv3) critical :: ## Summary  `Handlebars.compile()` and `Handlebars.precompile()` accept a pre-parsed AST as well as a template string. Handlebars 4.7.9 added validation for suc
+   GHSA-f2jv-r9rf-7988   9.8 (cvssv3) critical :: The package handlebars before 4.7.7 are vulnerable to Remote Code Execution (RCE) when selecting certain compiling options to compile templates coming from an u
+   GHSA-w457-6q6x-cgp9   9.8 (cvssv3) critical :: Versions of `handlebars` prior to 3.0.8 or 4.3.0 are vulnerable to Prototype Pollution leading to Remote Code Execution. Templates may alter an Objects' `__prot
+   GHSA-xjpj-3mr7-gcpf   8.2 (cvssv3) high :: ## Summary  The Handlebars CLI precompiler (`bin/handlebars` / `lib/precompiler.js`) concatenates user-controlled strings — template file names and several CLI 
+
+==========================================================================================
+COMPONENT: pkg:npm/json-schema@0.2.3   (transitive)
+file: package-lock.json?json-schema
+CPE: -  confidence: []
+evidence: vendor=json-schema | product=json-schema | version=0.2.3
+   GHSA-896r-f27r-55mw   9.8 (cvssv3) critical :: json-schema before version 0.4.0 is vulnerable to Improperly Controlled Modification of Object Prototype Attributes ('Prototype Pollution').
+
+==========================================================================================
+COMPONENT: pkg:npm/minimist@0.0.10   (transitive)
+file: package-lock.json?minimist
+CPE: -  confidence: []
+evidence: vendor=minimist | product=minimist | version=0.0.10
+   GHSA-xvch-5gv4-984h   9.8 (cvssv3) critical :: Minimist prior to 1.2.6 and 0.2.4 is vulnerable to Prototype Pollution via file `index.js`, function `setKey()` (lines 69-95).
+   GHSA-vh95-rmgr-6w4m   5.6 (cvssv3) moderate :: Affected versions of `minimist` are vulnerable to prototype pollution. Arguments are not properly sanitized, allowing an attacker to modify the prototype of `Ob
+
+==========================================================================================
+COMPONENT: pkg:npm/minimist@1.2.5   (transitive)
+file: package-lock.json?minimist
+CPE: -  confidence: []
+evidence: vendor=minimist | product=minimist | version=1.2.5
+   GHSA-xvch-5gv4-984h   9.8 (cvssv3) critical :: Minimist prior to 1.2.6 and 0.2.4 is vulnerable to Prototype Pollution via file `index.js`, function `setKey()` (lines 69-95).
+
+==========================================================================================
+COMPONENT: pkg:npm/mixin-deep@1.3.1   (transitive)
+file: package-lock.json?mixin-deep
+CPE: -  confidence: []
+evidence: vendor=mixin-deep | product=mixin-deep | version=1.3.1
+   GHSA-fhjf-83wg-r2j9   9.8 (cvssv3) critical :: Versions of `mixin-deep` prior to 2.0.1 or 1.3.2 are vulnerable to Prototype Pollution. The `mixinDeep` function fails to validate which Object properties it up
+
+==========================================================================================
+COMPONENT: pkg:npm/set-value@2.0.0   (transitive)
+file: package-lock.json?set-value
+CPE: -  confidence: []
+evidence: vendor=set-value | product=set-value | version=2.0.0
+   GHSA-4g88-fppr-53pp   9.8 (cvssv3) critical :: Versions of `set-value` prior to 3.0.1 or 2.0.1 are vulnerable to Prototype Pollution. The `set` function fails to validate which Object properties it updates. 
+   GHSA-4jqc-8m5r-9rpr   7.3 (cvssv3) high :: This affects the package `set-value`. A type confusion vulnerability can lead to a bypass of CVE-2019-10747 when the user-provided keys used in the path paramet
+
+==========================================================================================
+COMPONENT: pkg:npm/underscore@1.9.1   (direct)
+file: package-lock.json?underscore
+CPE: -  confidence: []
+evidence: vendor=underscore | product=underscore | version=1.9.1
+   GHSA-cf4h-3jhx-xvhq   9.8 (cvssv3) critical :: The package `underscore` from 1.13.0-0 and before 1.13.0-2, from 1.3.2 and before 1.12.1 are vulnerable to Arbitrary Code Execution via the template function, p
+   GHSA-qpx9-hpmf-5gmw   5.9 (cvssv3) high :: ### Impact  In simple words, some programs that use `_.flatten` or `_.isEqual` could be made to crash. Someone who wants to do harm may be able to do this on pu
+
+==========================================================================================
+COMPONENT: pkg:npm/babel-traverse@6.11.4   (transitive)
+file: package-lock.json?babel-traverse
+CPE: -  confidence: []
+evidence: vendor=babel-traverse | product=babel-traverse | version=6.11.4
+   GHSA-67hx-6x53-jw92   9.3 (cvssv3) critical :: ### Impact  Using Babel to compile code that was specifically crafted by an attacker can lead to arbitrary code execution during compilation, when using plugins
+
+==========================================================================================
+COMPONENT: pkg:npm/lodash@4.17.11   (transitive)
+file: package-lock.json?lodash
+CPE: -  confidence: []
+evidence: vendor=lodash | product=lodash | version=4.17.11
+   GHSA-jf85-cpcp-j695   9.1 (cvssv3) critical :: Versions of `lodash` before 4.17.12 are vulnerable to Prototype Pollution.  The function `defaultsDeep` allows a malicious user to modify the prototype of `Obje
+   GHSA-r5fr-rjxr-66jc   8.1 (cvssv3) high :: ### Impact  The fix for [CVE-2021-23337](https://github.com/advisories/GHSA-35jh-r3h4-6jhm) added validation for the `variable` option in `_.template` but did n
+   GHSA-p6mc-m468-83gw   7.4 (cvssv3) high :: Versions of lodash prior to 4.17.19 are vulnerable to Prototype Pollution. The functions `pick`, `set`, `setWith`, `update`, `updateWith`, and `zipObjectDeep` a
+   GHSA-35jh-r3h4-6jhm   7.2 (cvssv3) high :: `lodash` versions prior to 4.17.21 are vulnerable to Command Injection via the template function.
+   GHSA-xxjr-mmjv-4gpg   6.5 (cvssv3) moderate :: ### Impact  The `_.unset`, `_.omit`, and `_.pullAt` functions are vulnerable to prototype pollution. An attacker can pass crafted paths which cause Lodash to de
+   GHSA-29mw-wpgm-hmr9   5.3 (cvssv3) moderate :: All versions of package lodash prior to 4.17.21 are vulnerable to Regular Expression Denial of Service (ReDoS) via the `toNumber`, `trim` and `trimEnd` function
+
+==========================================================================================
+COMPONENT: pkg:npm/proxy-addr@2.0.4   (transitive)
+file: package-lock.json?proxy-addr
+CPE: -  confidence: []
+evidence: vendor=proxy-addr | product=proxy-addr | version=2.0.4
+   GHSA-jqcg-44mw-7w3h   9.1 (cvssv3) critical :: ### Impact  `proxy-addr` determines which network hops are trusted proxies so that `X-Forwarded-For` can be believed. When an application configures a trust sub
+
+==========================================================================================
+COMPONENT: pkg:npm/hoek@0.9.1   (transitive)
+file: package-lock.json?hoek
+CPE: -  confidence: []
+evidence: vendor=hoek | product=hoek | version=0.9.1
+   GHSA-jp4x-w63m-7wgm   8.8 (cvssv3) high :: Versions of `hoek` prior to 4.2.1 and 5.0.3 are vulnerable to prototype pollution.  The `merge` function, and the `applyToDefaults` and `applyToDefaultsWithShal
+   GHSA-c429-5p7v-vgjp   8.1 (cvssv3) high :: hoek versions prior to 8.5.1, and 9.x prior to 9.0.3 are vulnerable to prototype pollution in the clone function. If an object with the __proto__ key is passed 
+
+== commons-collections ==

@@ -1,0 +1,1 @@
+2026-11-23T20:57:50+02:00 lab9 su[2023]: pam_unix(su-l:auth): auth could not identify password for [lab-auth]

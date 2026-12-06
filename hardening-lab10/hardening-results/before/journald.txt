@@ -1,0 +1,4 @@
+active
+Archived and active journals take up 22.6M in the file system.
+/var/log/journal
+persistent

@@ -1,0 +1,22 @@
+diff --git a/package.json b/package.json
+index b2eb65a..5709ba9 100644
+--- a/package.json
++++ b/package.json
+@@ -10,11 +10,11 @@
+     "consolidate": "^0.14.1",
+     "csurf": "^1.8.3",
+     "dont-sniff-mimetype": "^1.0.0",
+-    "express": "^4.13.4",
++    "express": "4.20.0",
+     "express-session": "^1.13.0",
+     "forever": "^2.0.0",
+     "helmet": "^2.0.0",
+-    "marked": "0.3.5",
++    "marked": "4.0.10",
+     "mongodb": "^2.1.18",
+     "needle": "2.2.4",
+     "node-esapi": "0.0.1",
+
+package-lock.json:  1 file changed, 1189 insertions(+), 333 deletions(-)
+express у lock: 4.20.0
+marked у lock: 4.0.10

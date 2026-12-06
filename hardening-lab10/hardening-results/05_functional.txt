@@ -1,0 +1,6 @@
+system state: running
+failed units: 0
+sshd listening: 2
+outbound HTTPS: 200
+DNS: 2620:2d:4000:1::28 ubuntu.com
+UFW log-записи: 1

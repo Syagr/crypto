@@ -1,0 +1,7 @@
+2026-11-23T20:57:48+02:00 lab9 sshd[1870]: Accepted publickey for ubuntu from 192.168.252.1 port 53756 ssh2: RSA SHA256:kGFrSVg9Gi53Y0XMLMgVVxzh80LQJQjX3miCDJaSthU
+2026-11-23T20:57:48+02:00 lab9 sshd[1870]: pam_unix(sshd:session): session opened for user ubuntu(uid=1000) by ubuntu(uid=0)
+2026-11-23T20:57:48+02:00 lab9 sshd[1870]: pam_unix(sshd:session): session closed for user ubuntu
+2026-11-23T20:57:48+02:00 lab9 sshd[1932]: Accepted publickey for ubuntu from 192.168.252.1 port 53757 ssh2: RSA SHA256:kGFrSVg9Gi53Y0XMLMgVVxzh80LQJQjX3miCDJaSthU
+2026-11-23T20:57:48+02:00 lab9 sshd[1932]: pam_unix(sshd:session): session opened for user ubuntu(uid=1000) by ubuntu(uid=0)
+2026-11-23T20:57:52+02:00 lab9 sshd[2026]: Invalid user lab-invalid from 127.0.0.1 port 41584
+2026-11-23T20:57:52+02:00 lab9 sshd[2026]: Connection closed by invalid user lab-invalid 127.0.0.1 port 41584 [preauth]

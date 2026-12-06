@@ -1,0 +1,44 @@
+# Nmap 7.94SVN scan initiated Fri Nov 27 12:35:20 2026 as: nmap -sS -sV -n --reason -p 80,6379,5432 -oA /tmp/lab12_services 172.28.0.10 172.28.0.20 172.28.0.30 172.28.0.40
+Nmap scan report for 172.28.0.10
+Host is up, received arp-response (0.0000060s latency).
+
+PORT     STATE  SERVICE    REASON         VERSION
+80/tcp   open   http       syn-ack ttl 64 nginx 1.31.10
+5432/tcp closed postgresql reset ttl 64
+6379/tcp closed redis      reset ttl 64
+MAC Address: 3A:08:0E:62:5C:B7 (Unknown)
+
+Nmap scan report for 172.28.0.20
+Host is up, received arp-response (0.000037s latency).
+
+PORT     STATE  SERVICE    REASON         VERSION
+80/tcp   open   http       syn-ack ttl 64 Apache httpd 2.4.71 ((Unix))
+5432/tcp closed postgresql reset ttl 64
+6379/tcp closed redis      reset ttl 64
+MAC Address: 06:2D:C9:06:9C:73 (Unknown)
+
+Nmap scan report for 172.28.0.30
+Host is up, received arp-response (0.0000070s latency).
+
+PORT     STATE  SERVICE    REASON         VERSION
+80/tcp   closed http       reset ttl 64
+5432/tcp closed postgresql reset ttl 64
+6379/tcp open   redis      syn-ack ttl 64 Redis key-value store 7.4.12
+MAC Address: 56:A1:44:61:15:FF (Unknown)
+
+Nmap scan report for 172.28.0.40
+Host is up, received arp-response (0.0000050s latency).
+
+PORT     STATE  SERVICE    REASON         VERSION
+80/tcp   closed http       reset ttl 64
+5432/tcp open   postgresql syn-ack ttl 64 PostgreSQL DB 9.6.0 or later
+6379/tcp closed redis      reset ttl 64
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port5432-TCP:V=7.94SVN%I=7%D=11/27%Time=6B09790E%P=aarch64-unknown-linu
+SF:x-gnu%r(SMBProgNeg,8C,"E\0\0\0\x8bSFATAL\0VFATAL\0C0A000\0Munsupported\
+SF:x20frontend\x20protocol\x2065363\.19778:\x20server\x20supports\x203\.0\
+SF:x20to\x203\.0\0Fpostmaster\.c\0L2167\0RProcessStartupPacket\0\0");
+MAC Address: 9E:0B:C5:8C:A5:44 (Unknown)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Fri Nov 27 12:35:26 2026 -- 4 IP addresses (4 hosts up) scanned in 6.24 seconds

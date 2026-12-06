@@ -1,0 +1,9 @@
+tag: 2.5, commit a96943dc1f52f390ee5df72144660636c4b7dd06
+composer.json require: {'zircote/swagger-php': '^4.10'}
+пакетів у composer.lock: 6 + dev 0
+   psr/log 3.0.2
+   symfony/deprecation-contracts v3.5.1
+   symfony/finder v7.2.2
+   symfony/polyfill-ctype v1.31.0
+   symfony/yaml v7.2.3
+   zircote/swagger-php 4.11.1

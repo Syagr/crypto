@@ -1,0 +1,24 @@
+GET /stats до серії: received=250 rejected=0 pending=0 batches=3
+
+| № | Сценарій | Атака | Код | Відповідь | received | rejected |
+|---|---|---|---|---|---|---|
+| 1 | Коректна пожертва (nonce 0) | – | 202 | {"hash":"0xc0873713cd17a86224b2e17f13489109cb160c15ab3b471885eed59a026e55d9"} | 251 | 0 |
+| 2 | Повторне надсилання того самого запису | Replay (повторне відтворення) | 422 | duplicate record | 251 | 1 |
+| 3 | Повтор запису з файлу партії #1 | Replay з архіву партій | 422 | duplicate record | 251 | 2 |
+| 4 | Змінена сума без нового підпису | Підміна суми (tampering) | 422 | signature does not match sender | 251 | 3 |
+| 5 | Змінений одержувач без нового підпису | Перенаправлення пожертви | 422 | signature does not match sender | 251 | 4 |
+| 6 | Змінений nonce без нового підпису | Підміна порядкового номера | 422 | signature does not match sender | 251 | 5 |
+| 7 | Пошкоджений підпис (змінено 1 байт) | Підробка підпису | 422 | recovery failed | 251 | 6 |
+| 8 | Підпис неправильної довжини (64 байти) | Некоректний формат підпису | 422 | invalid signature length | 251 | 7 |
+| 9 | Запис від імені донора, підписаний чужим ключем | Імперсонація (spoofing) | 422 | signature does not match sender | 251 | 8 |
+| 10 | Коректний підпис, пропущений nonce (5 замість 1) | Порушення порядку записів | 422 | unexpected nonce: want 1, got 5 | 251 | 9 |
+| 11 | Новий запис з уже використаним nonce 0 | Replay з іншими даними | 422 | unexpected nonce: want 1, got 0 | 251 | 10 |
+| 12 | Некоректний JSON | Зламаний формат запиту | 400 | unexpected EOF | 251 | 10 |
+| 13 | Коректна наступна пожертва (nonce 1) | – | 202 | {"hash":"0x41e20093cb720d44cc625b1fcd39332ed0884e3f1405860f412b23f4e6d96452"} | 252 | 10 |
+
+GET /stats після серії: received=252 rejected=10 pending=2 batches=3
+Зміна лічильників: received +2, rejected +10
+
+GET /stats після закриття партії за тайм-аутом:
+{"batches":4,"pending":0,"received":252,"rejected":10}
+

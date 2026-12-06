@@ -1,0 +1,89 @@
+
+### /Users/syagr/IT/crypto/semgrep-lab6/control-reports/semgrep-results.json: findings = 17, errors = 0
+   за severity: INFO=16, WARNING=1
+ 1. html.security.audit.missing-integrity.missing-integrity
+    severity: WARNING | frontend/index.html:98
+    CWE: CWE-353: Missing Support for Integrity Check | OWASP: A08:2021 - Software and Data Integrity Failures
+    This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows for the
+    browser to verify that externally hosted files (for example from a CDN) are delivered without unexpected
+    manipulation. Without this attribute, if an attacker can modify the externally hosted resource, this could
+ 2. solidity.performance.use-custom-error-not-require.use-custom-error-not-require
+    severity: INFO | src/ArtRegistry.sol:38
+    CWE: - | OWASP: -
+    Consider using custom errors as they are more gas efficient while allowing developers  to describe the error
+    in detail using NatSpec.
+ 3. solidity.performance.use-multiple-require.use-multiple-require
+    severity: INFO | src/ArtRegistry.sol:38
+    CWE: - | OWASP: -
+    Using multiple require statements is cheaper than using && multiple check combinations.  There are more
+    advantages, such as easier to read code and better coverage reports.
+ 4. solidity.performance.use-custom-error-not-require.use-custom-error-not-require
+    severity: INFO | src/ArtRegistry.sol:43
+    CWE: - | OWASP: -
+    Consider using custom errors as they are more gas efficient while allowing developers  to describe the error
+    in detail using NatSpec.
+ 5. solidity.performance.use-short-revert-string.use-short-revert-string
+    severity: INFO | src/ArtRegistry.sol:43
+    CWE: - | OWASP: -
+    Shortening revert strings to fit in 32 bytes will decrease gas costs for deployment and  gas costs when the
+    revert condition has been met.
+ 6. solidity.performance.use-custom-error-not-require.use-custom-error-not-require
+    severity: INFO | src/ArtRegistry.sol:53
+    CWE: - | OWASP: -
+    Consider using custom errors as they are more gas efficient while allowing developers  to describe the error
+    in detail using NatSpec.
+ 7. solidity.performance.use-custom-error-not-require.use-custom-error-not-require
+    severity: INFO | src/ArtRegistry.sol:54
+    CWE: - | OWASP: -
+    Consider using custom errors as they are more gas efficient while allowing developers  to describe the error
+    in detail using NatSpec.
+ 8. solidity.performance.use-custom-error-not-require.use-custom-error-not-require
+    severity: INFO | src/ArtRegistry.sol:55
+    CWE: - | OWASP: -
+    Consider using custom errors as they are more gas efficient while allowing developers  to describe the error
+    in detail using NatSpec.
+ 9. solidity.performance.use-short-revert-string.use-short-revert-string
+    severity: INFO | src/ArtRegistry.sol:55
+    CWE: - | OWASP: -
+    Shortening revert strings to fit in 32 bytes will decrease gas costs for deployment and  gas costs when the
+    revert condition has been met.
+10. solidity.performance.use-prefix-increment-not-postfix.use-prefix-increment-not-postfix
+    severity: INFO | src/ArtRegistry.sol:57
+    CWE: - | OWASP: -
+    Consider using the prefix increment expression whenever the return value is not needed. The prefix increment
+    expression is cheaper in terms of gas.
+11. solidity.performance.use-custom-error-not-require.use-custom-error-not-require
+    severity: INFO | src/ArtRegistry.sol:81
+    CWE: - | OWASP: -
+    Consider using custom errors as they are more gas efficient while allowing developers  to describe the error
+    in detail using NatSpec.
+12. solidity.performance.use-custom-error-not-require.use-custom-error-not-require
+    severity: INFO | src/ArtRegistry.sol:82
+    CWE: - | OWASP: -
+    Consider using custom errors as they are more gas efficient while allowing developers  to describe the error
+    in detail using NatSpec.
+13. solidity.performance.use-short-revert-string.use-short-revert-string
+    severity: INFO | src/ArtRegistry.sol:82
+    CWE: - | OWASP: -
+    Shortening revert strings to fit in 32 bytes will decrease gas costs for deployment and  gas costs when the
+    revert condition has been met.
+14. solidity.performance.use-custom-error-not-require.use-custom-error-not-require
+    severity: INFO | src/ArtRegistry.sol:96
+    CWE: - | OWASP: -
+    Consider using custom errors as they are more gas efficient while allowing developers  to describe the error
+    in detail using NatSpec.
+15. solidity.performance.use-custom-error-not-require.use-custom-error-not-require
+    severity: INFO | src/ArtRegistry.sol:98
+    CWE: - | OWASP: -
+    Consider using custom errors as they are more gas efficient while allowing developers  to describe the error
+    in detail using NatSpec.
+16. solidity.performance.use-short-revert-string.use-short-revert-string
+    severity: INFO | src/ArtRegistry.sol:98
+    CWE: - | OWASP: -
+    Shortening revert strings to fit in 32 bytes will decrease gas costs for deployment and  gas costs when the
+    revert condition has been met.
+17. solidity.performance.use-custom-error-not-require.use-custom-error-not-require
+    severity: INFO | src/ArtRegistry.sol:99
+    CWE: - | OWASP: -
+    Consider using custom errors as they are more gas efficient while allowing developers  to describe the error
+    in detail using NatSpec.

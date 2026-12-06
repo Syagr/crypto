@@ -1,0 +1,2 @@
+Створено lab-old (bash, пароль, член sudo) та /home/ubuntu/lab-config.txt з правами 666
+Кандидат для вимкнення: ModemManager

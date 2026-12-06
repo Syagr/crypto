@@ -1,0 +1,15 @@
+    PID    PPID USER                      STARTED CMD
+   2075    1983 ubuntu   Mon Nov 23 20:57:55 2026 ps -eo pid,ppid,user,lstart,cmd --sort=-lstart
+   2076    1983 ubuntu   Mon Nov 23 20:57:55 2026 head -15
+   2077    1983 ubuntu   Mon Nov 23 20:57:55 2026 tee /home/ubuntu/lab11-results/10_ps.txt
+   2045       2 root     Mon Nov 23 20:57:53 2026 [kworker/1:1]
+   1990       1 root     Mon Nov 23 20:57:49 2026 /usr/lib/systemd/systemd-hostnamed
+   1982    1932 ubuntu   Mon Nov 23 20:57:48 2026 sshd: ubuntu@pts/0
+   1983    1982 ubuntu   Mon Nov 23 20:57:48 2026 bash /home/ubuntu/lab11-linux.sh
+   1932     882 root     Mon Nov 23 20:57:48 2026 sshd: ubuntu [priv]
+   1931       2 root     Mon Nov 23 20:57:48 2026 [kworker/0:1-events]
+   1856       2 root     Mon Nov 23 20:53:07 2026 [psimon]
+   1294       2 root     Mon Nov 23 20:51:36 2026 [kworker/R-tls-s]
+   1104     884 ubuntu   Mon Nov 23 20:51:36 2026 sshd: ubuntu
+    890     889 ubuntu   Mon Nov 23 20:51:35 2026 (sd-pam)
+    889       1 ubuntu   Mon Nov 23 20:51:35 2026 /usr/lib/systemd/systemd --user

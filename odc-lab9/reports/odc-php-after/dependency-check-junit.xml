@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?><testsuites failures="1" name="dependency-check" tests="6">
+          
+  <testsuite failures="0" errors="0" time="0" id="0" name="/src/composer.lock:symfony/deprecation-contracts/3.8.1" package="deprecation-contracts:3.8.1" skipped="0" tests="1" timestamp="2026-11-23T18:40:06.52626855">
+                
+    <testcase classname="dependency-check" name="deprecation-contracts:3.8.1"/>
+        
+  </testsuite>
+          
+  <testsuite failures="1" errors="0" time="0" id="1" name="/src/composer.lock:symfony/finder/7.2.2" package="finder:7.2.2" skipped="0" tests="1" timestamp="2026-11-23T18:40:06.52626855">
+                
+    <testcase classname="CVE-2015-4363" name="pkg:composer/symfony/finder@7.2.2">
+                      
+      <failure message="cvssV2: MEDIUM, score: 5.8 (/AV:N/AC:M/Au:N/C:P/I:P/A:N)"/>
+                  
+      <system-out>Open redirect vulnerability in the finder_form_goto function in the Finder module for Drupal allows remote attackers to redirect users to arbitrary web sites and conduct phishing attacks via unspecified vectors.</system-out>
+                  
+      <system-err>location: /src/composer.lock:symfony/finder/7.2.2, project-references: [  ]</system-err>
+              
+    </testcase>
+        
+  </testsuite>
+          
+  <testsuite failures="0" errors="0" time="0" id="2" name="/src/vendor/composer/installed.json" package="installed.json" skipped="0" tests="1" timestamp="2026-11-23T18:40:06.52626855">
+                
+    <testcase classname="dependency-check" name="installed.json"/>
+        
+  </testsuite>
+          
+  <testsuite failures="0" errors="0" time="0" id="3" name="/src/composer.lock:psr/log/3.0.2" package="log:3.0.2" skipped="0" tests="1" timestamp="2026-11-23T18:40:06.52626855">
+                
+    <testcase classname="dependency-check" name="log:3.0.2"/>
+        
+  </testsuite>
+          
+  <testsuite failures="0" errors="0" time="0" id="4" name="/src/composer.lock:symfony/polyfill-ctype/1.37.0" package="polyfill-ctype:1.37.0" skipped="0" tests="1" timestamp="2026-11-23T18:40:06.52626855">
+                
+    <testcase classname="dependency-check" name="polyfill-ctype:1.37.0"/>
+        
+  </testsuite>
+          
+  <testsuite failures="0" errors="0" time="0" id="5" name="/src/composer.lock:zircote/swagger-php/4.11.1" package="swagger-php:4.11.1" skipped="0" tests="1" timestamp="2026-11-23T18:40:06.52626855">
+                
+    <testcase classname="dependency-check" name="swagger-php:4.11.1"/>
+        
+  </testsuite>
+          
+  <testsuite failures="0" errors="0" time="0" id="6" name="/src/composer.lock:symfony/yaml/7.4.23" package="yaml:7.4.23" skipped="0" tests="1" timestamp="2026-11-23T18:40:06.52626855">
+                
+    <testcase classname="dependency-check" name="yaml:7.4.23"/>
+        
+  </testsuite>
+  
+</testsuites>

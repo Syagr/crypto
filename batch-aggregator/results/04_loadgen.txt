@@ -1,0 +1,2 @@
+sent: 250 ok, 0 failed in 22ms
+throughput: 11392 records/s

@@ -1,0 +1,17 @@
+No files changed, compilation skipped
+
+Ran 11 tests for test/ArtRegistry.t.sol:ArtRegistryTest
+[PASS] testFuzz_RegisterUniqueNumbers(uint8) (runs: 256, μ: 2109553, ~: 1392468)
+[PASS] test_RegisterArtwork() (gas: 274345)
+[PASS] test_RevertWhen_ArtworkDoesNotExist() (gas: 16478)
+[PASS] test_RevertWhen_DuplicateRegistryNumber() (gas: 250912)
+[PASS] test_RevertWhen_EmptyFields() (gas: 60448)
+[PASS] test_RevertWhen_NonOwnerUpdatesStatus() (gas: 250852)
+[PASS] test_RevertWhen_SameStatus() (gas: 249481)
+[PASS] test_RevertWhen_TransferDuringExpertise() (gas: 287784)
+[PASS] test_StorageSlotZero() (gas: 416717)
+[PASS] test_TransferOwnership() (gas: 325367)
+[PASS] test_UpdateStatusLifecycle() (gas: 381579)
+Suite result: ok. 11 passed; 0 failed; 0 skipped; finished in 52.35ms (58.94ms CPU time)
+
+Ran 1 test suite in 59.87ms (52.35ms CPU time): 11 tests passed, 0 failed, 0 skipped (11 total tests)

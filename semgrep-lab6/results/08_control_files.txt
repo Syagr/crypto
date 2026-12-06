@@ -1,0 +1,7 @@
+./client-go/art_registry.go
+./client-go/main.go
+./frontend/index.html
+./frontend/config.js
+./frontend/app.js
+./test/ArtRegistry.t.sol
+./src/ArtRegistry.sol

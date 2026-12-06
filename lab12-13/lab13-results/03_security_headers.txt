@@ -1,0 +1,9 @@
+strict-transport-security    max-age=31536000; preload
+content-security-policy      frame-ancestors 'self';
+x-content-type-options       nosniff
+x-frame-options              Sameorigin
+referrer-policy              no-referrer-when-downgrade
+permissions-policy           ABSENT
+cross-origin-opener-policy   ABSENT
+server                       Apache/2
+x-powered-by                 ABSENT

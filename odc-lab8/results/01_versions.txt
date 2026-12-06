@@ -1,0 +1,5 @@
+Docker client 29.4.3, server 29.4.3
+git version 2.54.0 (Apple Git-157)
+docker.io/owasp/dependency-check:13.0.0
+docker.io/library/eclipse-temurin:25-jdk
+Dependency-Check: dependency-check-docker version 13.0.0

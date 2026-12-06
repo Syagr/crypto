@@ -1,0 +1,81 @@
+'forge clean' running (wd: /Users/syagr/IT/crypto/lab15_16-pkg/lab15_16)
+'forge config --json' running
+'forge build --build-info --deny never --skip ./test/** ./script/** --force' running (wd: /Users/syagr/IT/crypto/lab15_16-pkg/lab15_16)
+INFO:Detectors:
+Detector: reentrancy-eth
+Reentrancy in DistributionManager.distribute() (src/DistributionManager.sol#37-46):
+	External calls:
+	- (success,None) = recipient.call{value: amount}() (src/DistributionManager.sol#42)
+	State variables written after the call(s):
+	- delete recipients (src/DistributionManager.sol#45)
+	DistributionManager.recipients (src/DistributionManager.sol#9) can be used in cross function reentrancies:
+	- DistributionManager.addRecipient(address,uint256) (src/DistributionManager.sol#24-31)
+	- DistributionManager.distribute() (src/DistributionManager.sol#37-46)
+	- DistributionManager.recipientCount() (src/DistributionManager.sol#48-50)
+	- DistributionManager.recipients (src/DistributionManager.sol#9)
+	- shares[recipient] = 0 (src/DistributionManager.sol#41)
+	DistributionManager.shares (src/DistributionManager.sol#10) can be used in cross function reentrancies:
+	- DistributionManager.addRecipient(address,uint256) (src/DistributionManager.sol#24-31)
+	- DistributionManager.distribute() (src/DistributionManager.sol#37-46)
+	- DistributionManager.shares (src/DistributionManager.sol#10)
+Reentrancy in VulnerableVault.withdraw() (src/VulnerableVault.sol#14-25):
+	External calls:
+	- (success,None) = msg.sender.call{value: amount}() (src/VulnerableVault.sol#20)
+	State variables written after the call(s):
+	- balances[msg.sender] = 0 (src/VulnerableVault.sol#24)
+	VulnerableVault.balances (src/VulnerableVault.sol#5) can be used in cross function reentrancies:
+	- VulnerableVault.balances (src/VulnerableVault.sol#5)
+	- VulnerableVault.deposit() (src/VulnerableVault.sol#8-11)
+	- VulnerableVault.withdraw() (src/VulnerableVault.sol#14-25)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#reentrancy-vulnerabilities-1
+INFO:Detectors:
+Detector: locked-ether
+Contract locking ether found:
+	Contract RejectingReceiver (src/RejectingReceiver.sol#9-17) has payable functions:
+	 - RejectingReceiver.receive() (src/RejectingReceiver.sol#10-12)
+	But does not have a function to withdraw the ether
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#contracts-that-lock-ether
+INFO:Detectors:
+Detector: calls-loop
+DistributionManager.distribute() (src/DistributionManager.sol#37-46) has external calls inside a loop: (success,None) = recipient.call{value: amount}() (src/DistributionManager.sol#42)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation/#calls-inside-a-loop
+INFO:Detectors:
+Detector: solc-version
+Version constraint ^0.8.20 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)
+	- VerbatimInvalidDeduplication
+	- FullInlinerNonExpressionSplitArgumentEvaluationOrder
+	- MissingSideEffectsOnSelectorAccess.
+It is used by:
+	- ^0.8.20 (src/DistributionManager.sol#2)
+	- ^0.8.20 (src/DistributionManagerPull.sol#2)
+	- ^0.8.20 (src/ReentrancyAttacker.sol#2)
+	- ^0.8.20 (src/RejectingReceiver.sol#2)
+	- ^0.8.20 (src/SecureVault.sol#2)
+	- ^0.8.20 (src/VulnerableVault.sol#2)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity
+INFO:Detectors:
+Detector: low-level-calls
+Low level call in DistributionManager.distribute() (src/DistributionManager.sol#37-46):
+	- (success,None) = recipient.call{value: amount}() (src/DistributionManager.sol#42)
+Low level call in DistributionManagerPull.withdraw() (src/DistributionManagerPull.sol#41-52):
+	- (success,None) = msg.sender.call{value: amount}() (src/DistributionManagerPull.sol#50)
+Low level call in SecureVault.withdraw() (src/SecureVault.sol#12-23):
+	- (success,None) = msg.sender.call{value: amount}() (src/SecureVault.sol#21)
+Low level call in VulnerableVault.withdraw() (src/VulnerableVault.sol#14-25):
+	- (success,None) = msg.sender.call{value: amount}() (src/VulnerableVault.sol#20)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls
+INFO:Detectors:
+Detector: missing-inheritance
+DistributionManagerPull (src/DistributionManagerPull.sol#7-53) should inherit from IPull (src/RejectingReceiver.sol#4-6)
+SecureVault (src/SecureVault.sol#4-28) should inherit from IVault (src/ReentrancyAttacker.sol#4-7)
+VulnerableVault (src/VulnerableVault.sol#4-31) should inherit from IVault (src/ReentrancyAttacker.sol#4-7)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#missing-inheritance
+INFO:Detectors:
+Detector: cache-array-length
+Loop condition i < recipients.length (src/DistributionManager.sol#38) should use cached array length instead of referencing `length` member of the storage array.
+ Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#cache-array-length
+INFO:Detectors:
+Detector: immutable-states
+ReentrancyAttacker.vault (src/ReentrancyAttacker.sol#10) should be immutable 
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#state-variables-that-could-be-declared-immutable
+INFO:Slither:. analyzed (8 contracts with 102 detectors), 14 result(s) found

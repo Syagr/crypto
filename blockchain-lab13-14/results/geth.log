@@ -1,0 +1,18 @@
+WARN [11-28|18:50:25.746] Head block is not reachable
+WARN [11-28|18:50:25.746] Sanitizing invalid node buffer size      provided=1.00GiB updated=256.00MiB
+WARN [11-28|18:50:26.027] You are running Geth in --dev mode. Please note the following:
+WARN [11-28|18:50:26.027] 
+WARN [11-28|18:50:26.027]   1. This mode is only intended for fast, iterative development without assumptions on
+WARN [11-28|18:50:26.027]      security or persistence.
+WARN [11-28|18:50:26.027]   2. The database is created in memory unless specified otherwise. Therefore, shutting down
+WARN [11-28|18:50:26.027]      your computer or losing power will wipe your entire block data and chain state for
+WARN [11-28|18:50:26.027]      your dev environment.
+WARN [11-28|18:50:26.027]   3. A random, pre-allocated developer account will be available and unlocked as
+WARN [11-28|18:50:26.027]      eth.coinbase, which can be used for testing. The random dev account is temporary,
+WARN [11-28|18:50:26.027]      stored on a ramdisk, and will be lost if your machine is restarted.
+WARN [11-28|18:50:26.027]   4. Mining is enabled by default. However, the client will only seal blocks if transactions
+WARN [11-28|18:50:26.027]      are pending in the mempool. The miner's minimum accepted gas price is 1.
+WARN [11-28|18:50:26.027]   5. Networking is disabled; there is no listen-address, the maximum number of peers is set
+WARN [11-28|18:50:26.027]      to 0, and discovery is disabled.
+WARN [11-28|18:50:26.027] 
+WARN [11-28|18:50:26.027] P2P server will be useless, neither dialing nor listening

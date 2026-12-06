@@ -1,0 +1,4 @@
+active
+Archived and active journals take up 22.6M in the file system.
+Storage=auto (default)
+/var/log/auth.log: є (135 рядків)

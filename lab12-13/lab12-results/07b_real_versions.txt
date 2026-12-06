@@ -1,0 +1,4 @@
+nginx:    nginx version: nginx/1.31.10
+apache:   Server version: Apache/2.4.71 (Unix)
+redis:    Redis server v=7.4.12 sha=00000000:0 malloc=jemalloc-5.3.0 bits=64 build=6d565d4e3893fa59
+postgres: postgres (PostgreSQL) 16.16

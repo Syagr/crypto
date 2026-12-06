@@ -1,0 +1,18 @@
+Engine: 13.0.0 | project: DVWA-2.5-Composer-after | report date: 2026-11-23T18:40:06.526268550Z
+Залежностей проскановано: 7; вразливих: 1; усього CVE-записів: 1; унікальних CVE: 1
+За severity: {'MEDIUM': 1}
+Known Exploited (CISA KEV): 0
+
+== Вразливі компоненти (за max CVSS) ==
+ 5.8 |   1 CVE | transitive | pkg:composer/symfony/finder@7.2.2 | file: finder:7.2.2 | top: CVE-2015-4363
+
+== Деталі топ-15 компонентів ==
+
+==========================================================================================
+COMPONENT: pkg:composer/symfony/finder@7.2.2   (transitive)
+file: composer.lock:symfony/finder/7.2.2
+CPE: cpe:2.3:a:finder_project:finder:7.2.2:*:*:*:*:*:*:*  confidence: ['HIGH']
+evidence: vendor=finder, sensiolabs, symfony | product=finder, symfony | version=7.2.2
+   CVE-2015-4363         5.8 (cvssv2) MEDIUM :: Open redirect vulnerability in the finder_form_goto function in the Finder module for Drupal allows remote attackers to redirect users to arbitrary web sites an
+
+== commons-collections ==

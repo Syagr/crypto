@@ -1,0 +1,7 @@
+Privileged accounts|FAIL|UID0: 1; sudo: ubuntu,lab-old
+Inactive accounts|FAIL|lab-old: P, shell /bin/bash
+Critical permissions|FAIL|world-writable у /home: 1; /home/ubuntu/lab-config.txt 666
+Unused services|FAIL|ModemManager enabled/active
+Firewall|FAIL|Status: inactive
+Logging|PASS|journald active, take up 22.6M in the file system.
+Host protection|PASS|AppArmor loaded, 23 profiles enforce

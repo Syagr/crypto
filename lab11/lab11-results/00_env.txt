@@ -1,0 +1,27 @@
+ Static hostname: lab9
+       Icon name: computer-vm
+         Chassis: vm 🖴
+      Machine ID: 491d53f7df323a7ba5d42ad6e32babb8
+         Boot ID: 522b033781c44b9bae8c7c3bc9b0fec7
+  Virtualization: qemu
+Operating System: Ubuntu 24.04.5 LTS
+          Kernel: Linux 6.8.0-147-generic
+    Architecture: arm64
+ Hardware Vendor: QEMU
+  Hardware Model: QEMU Virtual Machine
+Firmware Version: edk2-stable202302-for-qemu
+   Firmware Date: Wed 2023-03-01
+    Firmware Age: 3y 8month 3w 3d
+
+ubuntu
+uid=1000(ubuntu) gid=1000(ubuntu) groups=1000(ubuntu),4(adm),24(cdrom),27(sudo),30(dip),104(lxd)
+
+ubuntu   pts/0        Mon Nov 23 20:57   still logged in    192.168.252.1
+ubuntu   pts/0        Mon Nov 23 20:53 - 20:53  (00:00)     192.168.252.1
+ubuntu   pts/0        Mon Nov 23 20:51 - 20:51  (00:00)     192.168.252.1
+reboot   system boot  Mon Nov 23 20:51   still running      6.8.0-147-generic
+ubuntu   pts/1        Wed Nov 11 10:03 - 10:16  (00:13)     192.168.252.1
+ubuntu   pts/0        Wed Nov 11 09:52 - 10:16  (00:24)     192.168.252.1
+reboot   system boot  Wed Nov 11 09:51 - 10:22  (00:31)     6.8.0-147-generic
+
+wtmp begins Wed Nov 11 09:51:29 2026

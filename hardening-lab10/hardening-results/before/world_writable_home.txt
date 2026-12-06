@@ -1,0 +1,1 @@
+   264035      4 -rw-rw-rw-   1 ubuntu   ubuntu         19 Nov 23 20:51 /home/ubuntu/lab-config.txt

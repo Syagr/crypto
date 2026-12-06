@@ -1,0 +1,6 @@
+Compiling 1 files with Solc 0.8.20
+Solc 0.8.20 finished in 34.18ms
+Compiler run successful!
+Deployer: 0x71562b71999873DB5b286dF957af199Ec94617F7
+Deployed to: 0x3A220f351252089D385b29beca14e27F204c296A
+Transaction hash: 0x9f6640726ba0f29c1bda590d9d1d5016b27c778be069b10e6a4160d254e1deef

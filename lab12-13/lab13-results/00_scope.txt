@@ -1,0 +1,4 @@
+Target URL: https://duikt.edu.ua/
+Hostname: duikt.edu.ua
+Дата/час: 2026-11-27 14:37:52 EET
+Метод: passive only (GET homepage)

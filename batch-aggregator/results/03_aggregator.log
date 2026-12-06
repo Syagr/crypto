@@ -1,0 +1,9 @@
+2026/12/03 09:31:34.361976 aggregator listening on 127.0.0.1:8080 (batch-size=100, batch-delay=3s)
+2026/12/03 09:31:35.406073 batch #1: first record received
+2026/12/03 09:31:35.414618 batch #1 sealed (size): 100 records, total=49598
+2026/12/03 09:31:35.414700 batch #2: first record received
+2026/12/03 09:31:35.420379 batch #2 sealed (size): 100 records, total=49382
+2026/12/03 09:31:35.420456 batch #3: first record received
+2026/12/03 09:31:38.864886 batch #3 sealed (timeout): 50 records, total=25201
+2026/12/03 09:31:39.622376 batch #4: first record received
+2026/12/03 09:31:43.364525 batch #4 sealed (timeout): 2 records, total=750

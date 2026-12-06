@@ -1,0 +1,24 @@
+{
+  "config": {
+    "chainId": 20261110,
+    "homesteadBlock": 0,
+    "eip150Block": 0,
+    "eip155Block": 0,
+    "eip158Block": 0,
+    "byzantiumBlock": 0,
+    "constantinopleBlock": 0,
+    "petersburgBlock": 0,
+    "istanbulBlock": 0,
+    "berlinBlock": 0,
+    "londonBlock": 0,
+    "terminalTotalDifficulty": 0,
+    "terminalTotalDifficultyPassed": true
+  },
+  "difficulty": "0x00",
+  "gasLimit": "0x01c9c380",
+  "alloc": {
+    "a5c15ee758958b18b0202fa682baa11ef314d1ce": { "balance": "0x056BC75E2D63100000" },
+    "a3c3697de2d74a84db00c2bd43cf96df6990cf79": { "balance": "0x056BC75E2D63100000" },
+    "df15da6ec4e0be25287f69ed083169deb0d27ab6": { "balance": "0x056BC75E2D63100000" }
+  }
+}

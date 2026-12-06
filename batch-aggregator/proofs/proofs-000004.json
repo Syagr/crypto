@@ -1,0 +1,32 @@
+{
+  "batchId": 4,
+  "merkleRoot": "0x824531417ffe2277a0918618d0f0e322a55d68179f8d624a2127d573fe302070",
+  "proofs": [
+    {
+      "index": 0,
+      "record": {
+        "from": "0xd8a177fcbb390c585fdad7fb93198b972efc87fb",
+        "to": "0xe26f779b9ce486d0acaa79250763c930f3f0bdb7",
+        "amount": 500,
+        "nonce": 0,
+        "signature": "0x9341d2dd239ff3bcfaf983efb06b8dd8e2df0117d146b3dec52919825631a7f445778435dc63eb9981b6516de42e523ed2dff8fe7ec45f81c6b247c0ddb0559201"
+      },
+      "proof": [
+        "0x1bc593f0ece354cc083c1d63be6c1f2e2470e0a9f5a3c4d35a85d3152e7d0711"
+      ]
+    },
+    {
+      "index": 1,
+      "record": {
+        "from": "0xd8a177fcbb390c585fdad7fb93198b972efc87fb",
+        "to": "0xe26f779b9ce486d0acaa79250763c930f3f0bdb7",
+        "amount": 250,
+        "nonce": 1,
+        "signature": "0x978e69f4572236747206023147b68b97e00f17410f820c472a2bf61d2266feee411d255bb33e6a6468e08ce6a9228ddeadda064d71397eac9d05187e8c3b2e1a00"
+      },
+      "proof": [
+        "0x12185d0084153431de6a053256a4b27fd5d750cea1457f65d2ffceb9442a3953"
+      ]
+    }
+  ]
+}

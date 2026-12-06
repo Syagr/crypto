@@ -1,0 +1,59 @@
+
+### /Users/syagr/IT/crypto/semgrep-lab6/semgrep-lab/reports/semgrep-results.json: findings = 10, errors = 1
+   за severity: ERROR=6, WARNING=4
+ 1. python.django.security.injection.sql.sql-injection-using-db-cursor-execute.sql-injection-db-cursor-execute
+    severity: WARNING | app.py:13
+    CWE: CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') | OWASP: A01:2017 - Injection
+    User-controlled data from a request is passed to 'execute()'. This could lead to a SQL injection and therefore
+    protected information could be leaked. Instead, use django's QuerySets, which are built with query
+    parameterization and therefore not vulnerable to sql injection. For example, you could use
+ 2. python.lang.security.audit.formatted-sql-query.formatted-sql-query
+    severity: WARNING | app.py:15
+    CWE: CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') | OWASP: A01:2017 - Injection
+    Detected possible formatted SQL query. Use parameterized queries instead.
+ 3. python.sqlalchemy.security.sqlalchemy-execute-raw-query.sqlalchemy-execute-raw-query
+    severity: ERROR | app.py:15
+    CWE: CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') | OWASP: A01:2017 - Injection
+    Avoiding SQL string concatenation: untrusted input concatenated with raw SQL query can result in SQL
+    Injection. In order to execute raw query safely, prepared statement should be used. SQLAlchemy provides
+    TextualSQL to easily used prepared statement with named parameters. For complex SQL composition, use SQL
+ 4. python.django.security.injection.tainted-sql-string.tainted-sql-string
+    severity: ERROR | app.py:15
+    CWE: CWE-915: Improperly Controlled Modification of Dynamically-Determined Object Attributes | OWASP: A08:2021 - Software and Data Integrity Failures
+    Detected user input used to manually construct a SQL string. This is usually bad practice because manual
+    construction could accidentally result in a SQL injection. An attacker could use a SQL injection to steal or
+    modify contents of the database. Instead, use a parameterized query which is available by default in most
+ 5. python.flask.security.injection.tainted-sql-string.tainted-sql-string
+    severity: ERROR | app.py:15
+    CWE: CWE-704: Incorrect Type Conversion or Cast | OWASP: A01:2017 - Injection
+    Detected user input used to manually construct a SQL string. This is usually bad practice because manual
+    construction could accidentally result in a SQL injection. An attacker could use a SQL injection to steal or
+    modify contents of the database. Instead, use a parameterized query which is available by default in most
+ 6. python.flask.security.injection.subprocess-injection.subprocess-injection
+    severity: ERROR | app.py:21
+    CWE: CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') | OWASP: A01:2017 - Injection
+    Detected user input entering a `subprocess` call unsafely. This could result in a command injection
+    vulnerability. An attacker could use this vulnerability to execute arbitrary commands on the host, which
+    allows them to download malware, scan sensitive data, or run any command they wish on the server. Do not let
+ 7. python.lang.security.dangerous-subprocess-use.dangerous-subprocess-use
+    severity: ERROR | app.py:21
+    CWE: CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') | OWASP: A01:2017 - Injection
+    Detected subprocess function 'check_output' with user controlled data. A malicious actor could leverage this
+    to perform command injection. You may consider using 'shlex.escape()'.
+ 8. python.lang.security.audit.subprocess-shell-true.subprocess-shell-true
+    severity: ERROR | app.py:21
+    CWE: CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') | OWASP: A01:2017 - Injection
+    Found 'subprocess' function 'check_output' with 'shell=True'. This is dangerous because this call will spawn
+    the command using a shell process. Doing so propagates current shell settings and variables, which makes it
+    much easier for a malicious actor to execute commands. Use 'shell=False' instead.
+ 9. python.lang.security.insecure-hash-algorithms-md5.insecure-hash-algorithm-md5
+    severity: WARNING | app.py:25
+    CWE: CWE-327: Use of a Broken or Risky Cryptographic Algorithm | OWASP: A03:2017 - Sensitive Data Exposure
+    Detected MD5 hash algorithm which is considered insecure. MD5 is not collision resistant and is therefore not
+    suitable as a cryptographic signature. Use SHA256 or SHA3 instead.
+10. python.lang.security.audit.md5-used-as-password.md5-used-as-password
+    severity: WARNING | app.py:25
+    CWE: CWE-327: Use of a Broken or Risky Cryptographic Algorithm | OWASP: A03:2017 - Sensitive Data Exposure
+    It looks like MD5 is used as a password hash. MD5 is not considered a secure password hash because it can be
+    cracked by an attacker in a short amount of time. Use a suitable password hashing function such as scrypt. You
+    can use `hashlib.scrypt`.

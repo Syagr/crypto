@@ -1,0 +1,187 @@
+Engine: 13.0.0 | project: WebGoat-v2026.5-after | report date: 2026-11-23T17:42:59.265658300Z
+Залежностей проскановано: 354; вразливих: 19; усього CVE-записів: 182; унікальних CVE: 135
+За severity: {'MEDIUM': 99, 'LOW': 8, 'HIGH': 58, 'CRITICAL': 17}
+Known Exploited (CISA KEV): 4
+
+== Вразливі компоненти (за max CVSS) ==
+10.0 |  37 CVE | transitive | pkg:maven/org.ruby-lang/prism-parser-api@0.0.4 | file: webgoat-2026.5.jar: prism-parser-api-0.0.4.jar | top: CVE-2008-2662
+ 9.9 |  36 CVE | direct     | pkg:maven/com.thoughtworks.xstream/xstream@1.4.5 | file: webgoat-2026.5.jar: xstream-1.4.5.jar | top: CVE-2021-21345
+ 9.8 |  11 CVE | ?          | webgoat-2026.5.jar: tomcat-embed-core-11.0.24.jar | file: webgoat-2026.5.jar: tomcat-embed-core-11.0.24.jar | top: CVE-2026-65637
+ 9.6 |   3 CVE | ?          | webgoat-2026.5.jar: org.glassfish.jaxb-jaxb-core-4.0.9.jar | file: webgoat-2026.5.jar: org.glassfish.jaxb-jaxb-core-4.0.9.jar | top: CVE-2026-2587
+ 8.8 |   1 CVE | ?          | webgoat-2026.5.jar: spring-security-core-7.1.1.jar | file: webgoat-2026.5.jar: spring-security-core-7.1.1.jar | top: CVE-2018-1258
+ 8.8 |   1 CVE | ?          | webgoat-2026.5.jar: spring-security-oauth2-core-7.1.1.jar | file: webgoat-2026.5.jar: spring-security-oauth2-core-7.1.1.jar | top: CVE-2018-1258
+ 8.2 |   2 CVE | ?          | pkg:javascript/underscore.js@1.10.2 | file: underscore-min.js | top: CVE-2026-27601
+ 7.5 |   3 CVE | ?          | pkg:maven/jline/jline@2.14.6 | file: webgoat-2026.5.jar: jruby-stdlib-10.1.2.0.jar: jline-2.14.6.jar | top: CVE-2026-56740
+ 6.3 |  22 CVE | ?          | pkg:javascript/DOMPurify@3.2.6 | file: webgoat-2026.5.jar: wiremock-standalone-3.13.2.jar: swagger-ui-bundle.js | top: CVE-2026-49978
+ 6.3 |  22 CVE | ?          | pkg:javascript/DOMPurify@3.2.6 | file: webgoat-2026.5.jar: wiremock-standalone-3.13.2.jar: swagger-ui-es-bundle.js | top: CVE-2026-49978
+ 6.1 |   8 CVE | ?          | pkg:javascript/bootstrap@3.1.1 | file: bootstrap.min.js | top: CVE-2016-10735
+ 6.1 |   8 CVE | ?          | pkg:javascript/bootstrap@3.1.1 | file: bootstrap.min.js | top: CVE-2016-10735
+ 6.1 |   5 CVE | ?          | pkg:javascript/jquery@1.10.2.min | file: jquery-1.10.2.min.js | top: CVE-2015-9251
+ 6.1 |   6 CVE | ?          | pkg:javascript/jquery@2.1.4.min | file: jquery-2.1.4.min.js | top: CVE-2015-9251
+ 6.1 |   5 CVE | ?          | pkg:javascript/jquery-ui-dialog@1.10.4 | file: jquery-ui-1.10.4.custom.min.js | top: CVE-2016-7103
+ 6.1 |   5 CVE | ?          | pkg:javascript/jquery-ui-dialog@1.10.3 | file: jquery-ui-1.10.4.js | top: CVE-2016-7103
+ 6.1 |   4 CVE | ?          | pkg:javascript/jquery-ui@1.12.1 | file: jquery-ui.min.js | top: CVE-2021-41182
+ 6.1 |   2 CVE | ?          | pkg:javascript/jquery@3.4.1 | file: jquery.min.js | top: CVE-2020-11022
+ 5.3 |   1 CVE | direct     | pkg:maven/org.apache.commons/commons-lang3@3.14.0 | file: webgoat-2026.5.jar: commons-lang3-3.14.0.jar | top: CVE-2025-48924
+
+== Деталі топ-15 компонентів ==
+
+==========================================================================================
+COMPONENT: pkg:maven/org.ruby-lang/prism-parser-api@0.0.4   (transitive)
+file: target/webgoat-2026.5.jar/BOOT-INF/lib/prism-parser-api-0.0.4.jar
+CPE: cpe:2.3:a:ruby-lang:ruby:0.0.4:*:*:*:*:*:*:*  confidence: ['HIGHEST']
+evidence: vendor=21, Java Prism, org.ruby-lang, prism | product=21, Java Prism, org.ruby-lang, prism | version=0.0.4
+   CVE-2008-2662        10.0 (cvssv2) HIGH :: Multiple integer overflows in the rb_str_buf_append function in Ruby 1.8.4 and earlier, 1.8.5 before 1.8.5-p231, 1.8.6 before 1.8.6-p230, 1.8.7 before 1.8.7-p22
+   CVE-2008-2663        10.0 (cvssv2) HIGH :: Multiple integer overflows in the rb_ary_store function in Ruby 1.8.4 and earlier, 1.8.5 before 1.8.5-p231, 1.8.6 before 1.8.6-p230, and 1.8.7 before 1.8.7-p22 
+   CVE-2017-14064        9.8 (cvssv3) CRITICAL :: Ruby through 2.2.7, 2.3.x through 2.3.4, and 2.4.x through 2.4.1 can expose arbitrary memory during a JSON.generate call. The issues lies in using strdup in ext
+   CVE-2017-9225         9.8 (cvssv3) CRITICAL :: An issue was discovered in Oniguruma 6.2.0, as used in Oniguruma-mod in Ruby through 2.4.1 and mbstring in PHP through 7.1.5. A stack out-of-bounds write in oni
+   CVE-2018-8780         9.1 (cvssv3) CRITICAL :: In Ruby before 2.2.10, 2.3.x before 2.3.7, 2.4.x before 2.4.4, 2.5.x before 2.5.1, and 2.6.0-preview1, the Dir.open, Dir.new, Dir.entries and Dir.empty? methods
+   CVE-2017-10784        8.8 (cvssv3) HIGH :: The Basic authentication code in WEBrick library in Ruby before 2.2.8, 2.3.x before 2.3.5, and 2.4.x through 2.4.1 allows remote attackers to inject terminal em
+
+==========================================================================================
+COMPONENT: pkg:maven/com.thoughtworks.xstream/xstream@1.4.5   (direct)
+file: target/webgoat-2026.5.jar/BOOT-INF/lib/xstream-1.4.5.jar
+CPE: cpe:2.3:a:xstream:xstream:1.4.5:*:*:*:*:*:*:*  confidence: ['HIGHEST']
+evidence: vendor=1.5, 20130928-1729, Linux, Maven 3.0.5 | product=1.5, 20130928-1729, Linux, Maven 3.0.5 | version=1.4.5
+   CVE-2021-21345        9.9 (cvssv3) CRITICAL :: XStream is a Java library to serialize objects to XML and back again. In XStream before version 1.4.16, there is a vulnerability which may allow a remote attack
+   CVE-2013-7285         9.8 (cvssv3) CRITICAL :: Xstream API versions up to 1.4.6 and version 1.4.10, if the security framework has not been initialized, may allow a remote attacker to run arbitrary shell comm
+   CVE-2021-21344        9.8 (cvssv3) CRITICAL :: XStream is a Java library to serialize objects to XML and back again. In XStream before version 1.4.16, there is a vulnerability which may allow a remote attack
+   CVE-2021-21346        9.8 (cvssv3) CRITICAL :: XStream is a Java library to serialize objects to XML and back again. In XStream before version 1.4.16, there is a vulnerability which may allow a remote attack
+   CVE-2021-21347        9.8 (cvssv3) CRITICAL :: XStream is a Java library to serialize objects to XML and back again. In XStream before version 1.4.16, there is a vulnerability which may allow a remote attack
+   CVE-2021-21350        9.8 (cvssv3) CRITICAL :: XStream is a Java library to serialize objects to XML and back again. In XStream before version 1.4.16, there is a vulnerability which may allow a remote attack
+
+==========================================================================================
+COMPONENT: webgoat-2026.5.jar: tomcat-embed-core-11.0.24.jar   (?)
+file: target/webgoat-2026.5.jar/BOOT-INF/lib/tomcat-embed-core-11.0.24.jar
+CPE: cpe:2.3:a:apache:tomcat:11.0.24:*:*:*:*:*:*:*, cpe:2.3:a:apache_tomcat:apache_tomcat:11.0.24:*:*:*:*:*:*:*  confidence: ['HIGHEST', 'HIGHEST']
+evidence: vendor=Apache Software Foundation, apache, core, org.apache.tomcat-embed-core | product=Apache Tomcat, Jakarta Authentication SPI for Containers, Jakarta Servlet, annotation | version=11.0.24
+   CVE-2026-65637        9.8 (cvssv3) CRITICAL :: Improper Input Validation vulnerability in Apache Tomcat due to incomplete fix for CVE-2026-32990.    This issue affects Apache Tomcat: from 11.0.20 through 11.
+   CVE-2026-65905        9.8 (cvssv3) CRITICAL :: Authentication Bypass by Capture-replay vulnerability in Apache Tomcat's DIGEST authenticator. If, before windowSize requests have been made, a client makes a D
+   CVE-2026-65182        9.1 (cvssv3) CRITICAL :: Improper Access Control, Incorrect Authorization vulnerability in Apache Tomcat leads to security constraint bypass if a constraint for a longer path is specifi
+   CVE-2026-68525        9.1 (cvssv3) CRITICAL :: Incorrect Authorization vulnerability in Apache Tomcat's FORM authentication process allows the bypassing of a security constraint that limits user has access t
+   CVE-2026-65183        8.1 (cvssv3) HIGH :: Time-of-check Time-of-use (TOCTOU) Race Condition vulnerability in Apache Tomcat when creating unix domain sockets allows an unauthorised local user to access t
+   CVE-2026-66422        8.1 (cvssv3) HIGH :: Improper Authorization vulnerability in Apache Tomcat cause by security-role-ref definitions being incorrectly used as role aliases within the Realm in addition
+
+==========================================================================================
+COMPONENT: webgoat-2026.5.jar: org.glassfish.jaxb-jaxb-core-4.0.9.jar   (?)
+file: target/webgoat-2026.5.jar/BOOT-INF/lib/org.glassfish.jaxb-jaxb-core-4.0.9.jar
+CPE: cpe:2.3:a:eclipse:glassfish:4.0.9:*:*:*:*:*:*:*  confidence: ['LOW']
+evidence: vendor=4.0.9 - e155f35, Eclipse Foundation, core, e155f35 | product=4.0.9 - e155f35, Eclipse Implementation of JAXB, JAXB Core, Jakarta XML Binding | version=2026-05-22 17:04, 4.0.9, 4.0.9 - e155f35
+   CVE-2026-2587         9.6 (cvssv3) CRITICAL :: A critical Remote Code Execution (RCE) vulnerability was identified in the server-side template rendering mechanism used by the Glassfish gadget handler. The ap
+   CVE-2026-2586         9.1 (cvssv3) CRITICAL :: An authenticated Remote Code Execution (RCE) vulnerability was identified in GlassFish's Administration Console. A user with access to the panel can send crafte
+   CVE-2024-9329         6.9 (cvssv4) MEDIUM :: In Eclipse Glassfish versions before 7.0.17, The Host HTTP parameter could cause the web application to redirect to the specified URL, when the requested endpoi
+
+==========================================================================================
+COMPONENT: webgoat-2026.5.jar: spring-security-core-7.1.1.jar   (?)
+file: target/webgoat-2026.5.jar/BOOT-INF/lib/spring-security-core-7.1.1.jar
+CPE: cpe:2.3:a:pivotal_software:spring_security:7.1.1:*:*:*:*:*:*:*  confidence: ['HIGHEST']
+evidence: vendor=core, pivotal software, security, spring-security-core | product=core, security, spring-security-core, spring.security.core | version=7.1.1
+   CVE-2018-1258         8.8 (cvssv3) HIGH :: Spring Framework version 5.0.5 when used in combination with any versions of Spring Security contains an authorization bypass when using method security. An una
+
+==========================================================================================
+COMPONENT: webgoat-2026.5.jar: spring-security-oauth2-core-7.1.1.jar   (?)
+file: target/webgoat-2026.5.jar/BOOT-INF/lib/spring-security-oauth2-core-7.1.1.jar
+CPE: cpe:2.3:a:pivotal:spring_security_oauth:7.1.1:*:*:*:*:*:*:*, cpe:2.3:a:pivotal_software:spring_security:7.1.1:*:*:*:*:*:*:*, cpe:2.3:a:pivotal_software:spring_security_oauth:7.1.1:*:*:*:*:*:*:*  confidence: ['HIGHEST', 'HIGHEST', 'HIGHEST']
+evidence: vendor=core, oauth2, pivotal software, security | product=core, oauth2, security, spring-security-oauth2-core | version=7.1.1
+   CVE-2018-1258         8.8 (cvssv3) HIGH :: Spring Framework version 5.0.5 when used in combination with any versions of Spring Security contains an authorization bypass when using method security. An una
+
+==========================================================================================
+COMPONENT: pkg:javascript/underscore.js@1.10.2   (?)
+file: target/classes/webgoat/static/js/libs/underscore-min.js
+CPE: -  confidence: []
+evidence: vendor=underscore.js | product=underscore.js | version=1.10.2
+   CVE-2026-27601        8.2 (cvssv4) HIGH :: Underscore.js is a utility-belt library for JavaScript. Prior to 1.13.8, the _.flatten and _.isEqual functions use recursion without a depth limit. Under very s
+   CVE-2021-23358        7.2 (cvssv3) HIGH :: The package underscore from 1.13.0-0 and before 1.13.0-2, from 1.3.2 and before 1.12.1 are vulnerable to Arbitrary Code Injection via the template function, par
+
+==========================================================================================
+COMPONENT: pkg:maven/jline/jline@2.14.6   (?)
+file: target/webgoat-2026.5.jar/BOOT-INF/lib/jruby-stdlib-10.1.2.0.jar/META-INF/jruby.home/lib/ruby/stdlib/jline/jline/2.14.6/jline-2.14.6.jar
+CPE: cpe:2.3:a:jline:jline:2.14.6:*:*:*:*:*:*:*  confidence: ['HIGHEST']
+evidence: vendor=Guillaume Nodet, JLine, Jason Dillon, Marc Prud'hommeaux | product=Guillaume Nodet, JLine, Jason Dillon, Marc Prud'hommeaux | version=2.14.6
+   CVE-2026-56740        7.5 (cvssv3) HIGH :: JLine is a Java library for handling console input. Prior to 3.30.14, 4.0.16, and 4.2.1, the JLine3 Telnet server remote-telnet module does not limit the number
+   CVE-2026-56741        7.5 (cvssv3) HIGH :: JLine is a Java library for handling console input. Prior to 3.30.14, 4.0.16, and 4.2.1, the JLine3 Telnet server remote-telnet module does not apply an upper b
+   CVE-2023-50572        5.5 (cvssv3) MEDIUM :: An issue in the component GroovyEngine.execute of jline-groovy v3.24.1 allows attackers to cause an OOM (OutofMemory) error.
+
+==========================================================================================
+COMPONENT: pkg:javascript/DOMPurify@3.2.6   (?)
+file: target/webgoat-2026.5.jar/BOOT-INF/lib/wiremock-standalone-3.13.2.jar/assets/swagger-ui/swagger-ui-dist/swagger-ui-bundle.js
+CPE: -  confidence: []
+evidence: vendor=DOMPurify | product=DOMPurify | version=3.2.6
+   CVE-2026-49978        6.3 (cvssv4) MEDIUM :: DOMPurify is a DOM-only cross-site scripting sanitizer for HTML, MathML, and SVG. Prior to 3.4.7, DOMPurify IN_PLACE sanitization could skip shadow contents att
+   CVE-2026-49458        6.1 (cvssv3) MEDIUM :: DOMPurify is a DOM-only cross-site scripting sanitizer for HTML, MathML, and SVG. Prior to 3.4.6, DOMPurify.sanitize(node, { IN_PLACE: true }) accepted same-ori
+   CVE-2026-49459        6.1 (cvssv3) MEDIUM :: DOMPurify is a DOM-only cross-site scripting sanitizer for HTML, MathML, and SVG. Prior to 3.4.6, DOMPurify.sanitize(root, { IN_PLACE: true }) could preserve ev
+   CVE-2026-41240        6.0 (cvssv4) MEDIUM :: DOMPurify is a DOM-only cross-site scripting sanitizer for HTML, MathML, and SVG. Versions prior to 3.4.0 have an inconsistency between FORBID_TAGS and FORBID_A
+   CVE-2026-0540         5.3 (cvssv4) MEDIUM :: DOMPurify 3.1.3 through 3.3.1 and 2.5.3 through 2.5.8, fixed in commit 2726c74, contain a cross-site scripting vulnerability that allows attackers to bypass att
+   CVE-2026-65902        5.3 (cvssv4) MEDIUM :: DOMPurify before 3.4.7 passes direct references to the module-level DEFAULT_ALLOWED_TAGS and DEFAULT_ALLOWED_ATTR sets to the uponSanitizeElement and uponSaniti
+
+==========================================================================================
+COMPONENT: pkg:javascript/DOMPurify@3.2.6   (?)
+file: target/webgoat-2026.5.jar/BOOT-INF/lib/wiremock-standalone-3.13.2.jar/assets/swagger-ui/swagger-ui-dist/swagger-ui-es-bundle.js
+CPE: -  confidence: []
+evidence: vendor=DOMPurify | product=DOMPurify | version=3.2.6
+   CVE-2026-49978        6.3 (cvssv4) MEDIUM :: DOMPurify is a DOM-only cross-site scripting sanitizer for HTML, MathML, and SVG. Prior to 3.4.7, DOMPurify IN_PLACE sanitization could skip shadow contents att
+   CVE-2026-49458        6.1 (cvssv3) MEDIUM :: DOMPurify is a DOM-only cross-site scripting sanitizer for HTML, MathML, and SVG. Prior to 3.4.6, DOMPurify.sanitize(node, { IN_PLACE: true }) accepted same-ori
+   CVE-2026-49459        6.1 (cvssv3) MEDIUM :: DOMPurify is a DOM-only cross-site scripting sanitizer for HTML, MathML, and SVG. Prior to 3.4.6, DOMPurify.sanitize(root, { IN_PLACE: true }) could preserve ev
+   CVE-2026-41240        6.0 (cvssv4) MEDIUM :: DOMPurify is a DOM-only cross-site scripting sanitizer for HTML, MathML, and SVG. Versions prior to 3.4.0 have an inconsistency between FORBID_TAGS and FORBID_A
+   CVE-2026-0540         5.3 (cvssv4) MEDIUM :: DOMPurify 3.1.3 through 3.3.1 and 2.5.3 through 2.5.8, fixed in commit 2726c74, contain a cross-site scripting vulnerability that allows attackers to bypass att
+   CVE-2026-65902        5.3 (cvssv4) MEDIUM :: DOMPurify before 3.4.7 passes direct references to the module-level DEFAULT_ALLOWED_TAGS and DEFAULT_ALLOWED_ATTR sets to the uponSanitizeElement and uponSaniti
+
+==========================================================================================
+COMPONENT: pkg:javascript/bootstrap@3.1.1   (?)
+file: target/classes/lessons/challenges/js/bootstrap.min.js
+CPE: -  confidence: []
+evidence: vendor=bootstrap | product=bootstrap | version=3.1.1
+   CVE-2016-10735        6.1 (cvssv3) MEDIUM :: In Bootstrap 3.x before 3.4.0 and 4.x-beta before 4.0.0-beta.2, XSS is possible in the data-target attribute, a different vulnerability than CVE-2018-14041.
+   CVE-2018-14040        6.1 (cvssv3) MEDIUM :: In Bootstrap before 4.1.2, XSS is possible in the collapse data-parent attribute.
+   CVE-2018-14042        6.1 (cvssv3) MEDIUM :: In Bootstrap before 4.1.2, XSS is possible in the data-container property of tooltip.
+   CVE-2018-20676        6.1 (cvssv3) MEDIUM :: In Bootstrap before 3.4.0, XSS is possible in the tooltip data-viewport attribute.
+   CVE-2018-20677        6.1 (cvssv3) MEDIUM :: In Bootstrap before 3.4.0, XSS is possible in the affix configuration target property.
+   CVE-2019-8331         6.1 (cvssv3) MEDIUM :: In Bootstrap before 3.4.1 and 4.3.x before 4.3.1, XSS is possible in the tooltip or popover data-template attribute.
+
+==========================================================================================
+COMPONENT: pkg:javascript/bootstrap@3.1.1   (?)
+file: target/classes/webgoat/static/js/libs/bootstrap.min.js
+CPE: -  confidence: []
+evidence: vendor=bootstrap | product=bootstrap | version=3.1.1
+   CVE-2016-10735        6.1 (cvssv3) MEDIUM :: In Bootstrap 3.x before 3.4.0 and 4.x-beta before 4.0.0-beta.2, XSS is possible in the data-target attribute, a different vulnerability than CVE-2018-14041.
+   CVE-2018-14040        6.1 (cvssv3) MEDIUM :: In Bootstrap before 4.1.2, XSS is possible in the collapse data-parent attribute.
+   CVE-2018-14042        6.1 (cvssv3) MEDIUM :: In Bootstrap before 4.1.2, XSS is possible in the data-container property of tooltip.
+   CVE-2018-20676        6.1 (cvssv3) MEDIUM :: In Bootstrap before 3.4.0, XSS is possible in the tooltip data-viewport attribute.
+   CVE-2018-20677        6.1 (cvssv3) MEDIUM :: In Bootstrap before 3.4.0, XSS is possible in the affix configuration target property.
+   CVE-2019-8331         6.1 (cvssv3) MEDIUM :: In Bootstrap before 3.4.1 and 4.3.x before 4.3.1, XSS is possible in the tooltip or popover data-template attribute.
+
+==========================================================================================
+COMPONENT: pkg:javascript/jquery@1.10.2.min   (?)
+file: target/classes/webgoat/static/js/jquery/jquery-1.10.2.min.js
+CPE: -  confidence: []
+evidence: vendor=jquery | product=jquery | version=1.10.2.min
+   CVE-2015-9251         6.1 (cvssv3) MEDIUM :: jQuery before 3.0.0 is vulnerable to Cross-site Scripting (XSS) attacks when a cross-domain Ajax request is performed without the dataType option, causing text/
+   CVE-2019-11358        6.1 (cvssv3) MEDIUM :: jQuery before 3.4.0, as used in Drupal, Backdrop CMS, and other products, mishandles jQuery.extend(true, {}, ...) because of Object.prototype pollution. If an u
+   CVE-2020-11023        6.1 (cvssv3) MEDIUM KEV! :: In jQuery versions greater than or equal to 1.0.3 and before 3.5.0, passing HTML containing <option> elements from untrusted sources - even after sanitizing it 
+   jquery issue: 11974   0.0 (-) medium :: parseHTML() executes scripts in event handlers
+   jquery issue: 162     0.0 (-) low :: jQuery 1.x and 2.x are End-of-Life and no longer receiving security updates
+
+==========================================================================================
+COMPONENT: pkg:javascript/jquery@2.1.4.min   (?)
+file: target/classes/webgoat/static/js/libs/jquery-2.1.4.min.js
+CPE: -  confidence: []
+evidence: vendor=jquery | product=jquery | version=2.1.4.min
+   CVE-2015-9251         6.1 (cvssv3) MEDIUM :: jQuery before 3.0.0 is vulnerable to Cross-site Scripting (XSS) attacks when a cross-domain Ajax request is performed without the dataType option, causing text/
+   CVE-2019-11358        6.1 (cvssv3) MEDIUM :: jQuery before 3.4.0, as used in Drupal, Backdrop CMS, and other products, mishandles jQuery.extend(true, {}, ...) because of Object.prototype pollution. If an u
+   CVE-2020-11022        6.1 (cvssv3) MEDIUM :: In jQuery starting with 1.12.0 and before 3.5.0, passing HTML from untrusted sources - even after sanitizing it - to one of jQuery's DOM manipulation methods (i
+   CVE-2020-11023        6.1 (cvssv3) MEDIUM KEV! :: In jQuery versions greater than or equal to 1.0.3 and before 3.5.0, passing HTML containing <option> elements from untrusted sources - even after sanitizing it 
+   jquery issue: 11974   0.0 (-) medium :: parseHTML() executes scripts in event handlers
+   jquery issue: 162     0.0 (-) low :: jQuery 1.x and 2.x are End-of-Life and no longer receiving security updates
+
+==========================================================================================
+COMPONENT: pkg:javascript/jquery-ui-dialog@1.10.4   (?)
+file: target/classes/webgoat/static/js/jquery/jquery-ui-1.10.4.custom.min.js
+CPE: -  confidence: []
+evidence: vendor=jquery-ui, jquery-ui-dialog | product=jquery-ui, jquery-ui-dialog | version=1.10.4
+   CVE-2016-7103         6.1 (cvssv3) MEDIUM :: Cross-site scripting (XSS) vulnerability in jQuery UI before 1.12.0 might allow remote attackers to inject arbitrary web script or HTML via the closeText parame
+   CVE-2021-41182        6.1 (cvssv3) MEDIUM :: jQuery-UI is the official jQuery user interface library. Prior to version 1.13.0, accepting the value of the `altField` option of the Datepicker widget from unt
+   CVE-2021-41183        6.1 (cvssv3) MEDIUM :: jQuery-UI is the official jQuery user interface library. Prior to version 1.13.0, accepting the value of various `*Text` options of the Datepicker widget from u
+   CVE-2021-41184        6.1 (cvssv3) MEDIUM :: jQuery-UI is the official jQuery user interface library. Prior to version 1.13.0, accepting the value of the `of` option of the `.position()` util from untruste
+   CVE-2022-31160        6.1 (cvssv3) MEDIUM :: jQuery UI is a curated set of user interface interactions, effects, widgets, and themes built on top of jQuery. Versions prior to 1.13.2 are potentially vulnera
+
+== commons-collections ==

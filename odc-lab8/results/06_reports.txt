@@ -1,0 +1,11 @@
+total 34664
+drwxr-xr-x@ 10 syagr  staff      320 Nov 23 19:42 .
+drwxr-xr-x@  8 syagr  staff      256 Nov 23 19:19 ..
+-rw-r--r--   1 syagr  staff  1927225 Nov 23 19:42 dependency-check-gitlab.json
+-rw-r--r--   1 syagr  staff  2168727 Nov 23 19:42 dependency-check-jenkins.html
+-rw-r--r--   1 syagr  staff   317132 Nov 23 19:42 dependency-check-junit.xml
+-rw-r--r--   1 syagr  staff   187068 Nov 23 19:42 dependency-check-report.csv
+-rw-r--r--   1 syagr  staff  4285896 Nov 23 19:42 dependency-check-report.html
+-rw-r--r--   1 syagr  staff  2930119 Nov 23 19:42 dependency-check-report.json
+-rw-r--r--   1 syagr  staff   677973 Nov 23 19:42 dependency-check-report.sarif
+-rw-r--r--   1 syagr  staff  5237363 Nov 23 19:42 dependency-check-report.xml

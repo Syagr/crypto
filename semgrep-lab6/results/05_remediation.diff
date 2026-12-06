@@ -1,0 +1,47 @@
+--- /Users/syagr/IT/crypto/semgrep-lab6/semgrep-lab/reports/app.py.before	2026-11-23 18:55:39
++++ /Users/syagr/IT/crypto/semgrep-lab6/semgrep-lab/app.py	2026-11-23 18:55:39
+@@ -1,25 +1,38 @@
+-from flask import Flask, request
++from flask import Flask, request, abort
++import ipaddress
++import os
+ import sqlite3
+ import subprocess
+ import hashlib
+ 
+ app = Flask(__name__)
+ 
+-API_TOKEN = "training-token-123456"
++# Секрет не зберігається в коді: береться зі змінної оточення / secret manager
++API_TOKEN = os.environ.get("API_TOKEN", "")
+ 
+ 
+ @app.get("/search")
+ def search():
+     q = request.args.get("q", "")
+     db = sqlite3.connect("lab.db")
+-    return str(db.execute(f"SELECT id,name FROM users WHERE name = '{q}'").fetchall())
++    # Параметризований запит: дані передаються окремо від SQL
++    rows = db.execute("SELECT id,name FROM users WHERE name = ?", (q,)).fetchall()
++    return str(rows)
+ 
+ 
+ @app.get("/ping")
+ def ping():
+     host = request.args.get("host", "127.0.0.1")
+-    return subprocess.check_output("ping -c 1 " + host, shell=True, text=True)
++    # Allow-list: лише коректна IP-адреса
++    try:
++        ip = str(ipaddress.ip_address(host))
++    except ValueError:
++        abort(400)
++    # Без shell=True: аргументи передаються списком, інтерпретатор shell не викликається
++    return subprocess.run(["ping", "-c", "1", ip], capture_output=True, text=True, timeout=5).stdout
+ 
+ 
+-def password_digest(password):
+-    return hashlib.md5(password.encode()).hexdigest()
++def password_digest(password, salt=None):
++    # Повільна функція з сіллю замість MD5
++    salt = salt or os.urandom(16)
++    return salt.hex() + ":" + hashlib.pbkdf2_hmac("sha256", password.encode(), salt, 600_000).hex()

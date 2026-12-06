@@ -1,0 +1,21 @@
+'forge clean' running (wd: /Users/syagr/IT/crypto/lab15_16-pkg/secure_check)
+'forge config --json' running
+'forge build --build-info --deny never --skip ./test/** ./script/** --force' running (wd: /Users/syagr/IT/crypto/lab15_16-pkg/secure_check)
+INFO:Detectors:
+Detector: solc-version
+Version constraint ^0.8.20 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)
+	- VerbatimInvalidDeduplication
+	- FullInlinerNonExpressionSplitArgumentEvaluationOrder
+	- MissingSideEffectsOnSelectorAccess.
+It is used by:
+	- ^0.8.20 (src/DistributionManagerPull.sol#2)
+	- ^0.8.20 (src/SecureVault.sol#2)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity
+INFO:Detectors:
+Detector: low-level-calls
+Low level call in DistributionManagerPull.withdraw() (src/DistributionManagerPull.sol#41-52):
+	- (success,None) = msg.sender.call{value: amount}() (src/DistributionManagerPull.sol#50)
+Low level call in SecureVault.withdraw() (src/SecureVault.sol#12-23):
+	- (success,None) = msg.sender.call{value: amount}() (src/SecureVault.sol#21)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls
+INFO:Slither:. analyzed (2 contracts with 102 detectors), 3 result(s) found

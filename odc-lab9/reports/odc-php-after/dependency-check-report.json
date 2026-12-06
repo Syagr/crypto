@@ -1,0 +1,390 @@
+{
+  "reportSchema" : "1.1",
+  "scanInfo" : {
+    "engineVersion" : "13.0.0",
+    "dataSource" : [ {
+      "name" : "NVD API Last Checked",
+      "timestamp" : "2026-11-23T17:24:51Z"
+    }, {
+      "name" : "NVD API Last Modified",
+      "timestamp" : "2026-11-23T17:23:28Z"
+    } ]
+  },
+  "projectInfo" : {
+    "name" : "DVWA-2.5-Composer-after",
+    "reportDate" : "2026-11-23T18:40:06.526268550Z",
+    "credits" : {
+      "NVD" : "This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov",
+      "CISA" : "This report may contain data retrieved from the CISA Known Exploited Vulnerability Catalog: https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "NPM" : "This report may contain data retrieved from the Github Advisory Database (via NPM Audit API): https://github.com/advisories/",
+      "RETIREJS" : "This report may contain data retrieved from the RetireJS community: https://retirejs.github.io/retire.js/",
+      "OSSINDEX" : "This report may contain data retrieved from the Sonatype Guide OSS Index API: https://www.sonatype.com/products/sonatype-guide/oss-index-users"
+    }
+  },
+  "dependencies" : [ {
+    "isVirtual" : true,
+    "fileName" : "deprecation-contracts:3.8.1",
+    "filePath" : "/src/composer.lock:symfony/deprecation-contracts/3.8.1",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "composer.lock",
+        "name" : "product",
+        "value" : "deprecation-contracts"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "composer.lock",
+        "name" : "vendor",
+        "value" : "symfony"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "hint analyzer",
+        "name" : "vendor",
+        "value" : "sensiolabs"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "composer.lock",
+        "name" : "product",
+        "value" : "deprecation-contracts"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "composer.lock",
+        "name" : "vendor",
+        "value" : "symfony"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "composer.lock",
+        "name" : "version",
+        "value" : "3.8.1"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:composer/symfony/deprecation-contracts@3.8.1",
+      "confidence" : "HIGHEST"
+    } ]
+  }, {
+    "isVirtual" : true,
+    "fileName" : "finder:7.2.2",
+    "filePath" : "/src/composer.lock:symfony/finder/7.2.2",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "composer.lock",
+        "name" : "product",
+        "value" : "finder"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "composer.lock",
+        "name" : "vendor",
+        "value" : "symfony"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "hint analyzer",
+        "name" : "vendor",
+        "value" : "sensiolabs"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "composer.lock",
+        "name" : "product",
+        "value" : "finder"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "composer.lock",
+        "name" : "vendor",
+        "value" : "symfony"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "composer.lock",
+        "name" : "version",
+        "value" : "7.2.2"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:composer/symfony/finder@7.2.2",
+      "confidence" : "HIGHEST"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:finder_project:finder:7.2.2:*:*:*:*:*:*:*",
+      "confidence" : "HIGH",
+      "url" : "https://nvd.nist.gov/vuln/search#/nvd/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Afinder_project%3Afinder%3A7.2.2%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"
+    } ],
+    "vulnerabilities" : [ {
+      "source" : "NVD",
+      "name" : "CVE-2015-4363",
+      "severity" : "MEDIUM",
+      "cvssv2" : {
+        "score" : 5.8,
+        "accessVector" : "NETWORK",
+        "accessComplexity" : "MEDIUM",
+        "authenticationr" : "NONE",
+        "confidentialityImpact" : "PARTIAL",
+        "integrityImpact" : "PARTIAL",
+        "availabilityImpact" : "NONE",
+        "severity" : "MEDIUM",
+        "version" : "2.0",
+        "exploitabilityScore" : "8.6",
+        "impactScore" : "4.9",
+        "userInteractionRequired" : "true"
+      },
+      "cwes" : [ "NVD-CWE-Other" ],
+      "description" : "Open redirect vulnerability in the finder_form_goto function in the Finder module for Drupal allows remote attackers to redirect users to arbitrary web sites and conduct phishing attacks via unspecified vectors.",
+      "notes" : "",
+      "references" : [ {
+        "source" : "cve@mitre.org",
+        "url" : "https://www.drupal.org/node/2445967",
+        "name" : "VENDOR_ADVISORY"
+      }, {
+        "source" : "af854a3a-2127-422b-91ae-364da2661108",
+        "url" : "https://www.drupal.org/node/2445967",
+        "name" : "VENDOR_ADVISORY"
+      }, {
+        "source" : "af854a3a-2127-422b-91ae-364da2661108",
+        "url" : "http://www.openwall.com/lists/oss-security/2015/04/25/6"
+      }, {
+        "source" : "af854a3a-2127-422b-91ae-364da2661108",
+        "url" : "http://www.securityfocus.com/bid/72959"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "http://www.openwall.com/lists/oss-security/2015/04/25/6"
+      }, {
+        "source" : "cve@mitre.org",
+        "url" : "http://www.securityfocus.com/bid/72959"
+      } ],
+      "vulnerableSoftware" : [ {
+        "software" : {
+          "id" : "cpe:2.3:a:finder_project:finder:*:*:*:*:*:drupal:*:*",
+          "vulnerabilityIdMatched" : "true"
+        }
+      } ]
+    } ]
+  }, {
+    "isVirtual" : false,
+    "fileName" : "installed.json",
+    "filePath" : "/src/vendor/composer/installed.json",
+    "md5" : "92963e24917916c5df889be02f2dee0f",
+    "sha1" : "c35cf4fc96c948c477f8c08cca01f66d47f41405",
+    "sha256" : "10e70da33ae5d839b9215e89f8a553334a7b8a58d6d4dc11199b0df177836ed0",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "installed"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGH",
+        "source" : "file",
+        "name" : "name",
+        "value" : "installed"
+      } ],
+      "versionEvidence" : [ ]
+    }
+  }, {
+    "isVirtual" : true,
+    "fileName" : "log:3.0.2",
+    "filePath" : "/src/composer.lock:psr/log/3.0.2",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "composer.lock",
+        "name" : "product",
+        "value" : "log"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "composer.lock",
+        "name" : "vendor",
+        "value" : "psr"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "composer.lock",
+        "name" : "product",
+        "value" : "log"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "composer.lock",
+        "name" : "vendor",
+        "value" : "psr"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "composer.lock",
+        "name" : "version",
+        "value" : "3.0.2"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:composer/psr/log@3.0.2",
+      "confidence" : "HIGHEST"
+    } ]
+  }, {
+    "isVirtual" : true,
+    "fileName" : "polyfill-ctype:1.37.0",
+    "filePath" : "/src/composer.lock:symfony/polyfill-ctype/1.37.0",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "composer.lock",
+        "name" : "product",
+        "value" : "polyfill-ctype"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "composer.lock",
+        "name" : "vendor",
+        "value" : "symfony"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "hint analyzer",
+        "name" : "vendor",
+        "value" : "sensiolabs"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "composer.lock",
+        "name" : "product",
+        "value" : "polyfill-ctype"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "composer.lock",
+        "name" : "vendor",
+        "value" : "symfony"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "composer.lock",
+        "name" : "version",
+        "value" : "1.37.0"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:composer/symfony/polyfill-ctype@1.37.0",
+      "confidence" : "HIGHEST"
+    } ]
+  }, {
+    "isVirtual" : true,
+    "fileName" : "swagger-php:4.11.1",
+    "filePath" : "/src/composer.lock:zircote/swagger-php/4.11.1",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "composer.lock",
+        "name" : "product",
+        "value" : "swagger-php"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "composer.lock",
+        "name" : "vendor",
+        "value" : "zircote"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "composer.lock",
+        "name" : "product",
+        "value" : "swagger-php"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "composer.lock",
+        "name" : "vendor",
+        "value" : "zircote"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "composer.lock",
+        "name" : "version",
+        "value" : "4.11.1"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:composer/zircote/swagger-php@4.11.1",
+      "confidence" : "HIGHEST"
+    } ]
+  }, {
+    "isVirtual" : true,
+    "fileName" : "yaml:7.4.23",
+    "filePath" : "/src/composer.lock:symfony/yaml/7.4.23",
+    "evidenceCollected" : {
+      "vendorEvidence" : [ {
+        "type" : "vendor",
+        "confidence" : "HIGH",
+        "source" : "composer.lock",
+        "name" : "product",
+        "value" : "yaml"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "composer.lock",
+        "name" : "vendor",
+        "value" : "symfony"
+      }, {
+        "type" : "vendor",
+        "confidence" : "HIGHEST",
+        "source" : "hint analyzer",
+        "name" : "vendor",
+        "value" : "sensiolabs"
+      } ],
+      "productEvidence" : [ {
+        "type" : "product",
+        "confidence" : "HIGHEST",
+        "source" : "composer.lock",
+        "name" : "product",
+        "value" : "yaml"
+      }, {
+        "type" : "product",
+        "confidence" : "MEDIUM",
+        "source" : "composer.lock",
+        "name" : "vendor",
+        "value" : "symfony"
+      } ],
+      "versionEvidence" : [ {
+        "type" : "version",
+        "confidence" : "HIGHEST",
+        "source" : "composer.lock",
+        "name" : "version",
+        "value" : "7.4.23"
+      } ]
+    },
+    "packages" : [ {
+      "id" : "pkg:composer/symfony/yaml@7.4.23",
+      "confidence" : "HIGHEST"
+    } ],
+    "vulnerabilityIds" : [ {
+      "id" : "cpe:2.3:a:yaml_project:yaml:7.4.23:*:*:*:*:*:*:*",
+      "confidence" : "HIGH",
+      "url" : "https://nvd.nist.gov/vuln/search#/nvd/home?sortOrder=3&sortDirection=2&cpeFilterMode=applicability&resultType=records&cpeName=cpe%3A2.3%3Aa%3Ayaml_project%3Ayaml%3A7.4.23%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A"
+    } ]
+  } ]
+}

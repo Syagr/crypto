@@ -1,0 +1,20 @@
+
+### /Users/syagr/IT/crypto/semgrep-lab6/semgrep-lab/reports/custom-results.json: findings = 4, errors = 0
+   за severity: ERROR=2, WARNING=2
+ 1. rules.lab-hardcoded-secret
+    severity: WARNING | app.py:8
+    CWE: CWE-798: Hard-coded Credentials | OWASP: A07:2025 - Authentication Failures
+    Секрет (token/password/key) записаний у вихідному коді.
+ 2. rules.lab-sql-fstring-execute
+    severity: ERROR | app.py:15
+    CWE: CWE-89: SQL Injection | OWASP: A05:2025 - Injection
+    SQL-запит формується через f-string/конкатенацію і передається в execute() — ризик SQL injection.
+    Використовуйте параметризований запит.
+ 3. rules.lab-subprocess-shell-true
+    severity: ERROR | app.py:21
+    CWE: CWE-78: OS Command Injection | OWASP: A05:2025 - Injection
+    Виклик subprocess з shell=True і не константним рядком — ризик OS command injection.
+ 4. rules.lab-weak-hash-md5-sha1
+    severity: WARNING | app.py:25
+    CWE: CWE-328: Use of Weak Hash | OWASP: A04:2025 - Cryptographic Failures
+    MD5/SHA1 не підходять для захисту паролів. Використовуйте pbkdf2/scrypt/bcrypt/argon2.

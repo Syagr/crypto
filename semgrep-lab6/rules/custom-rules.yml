@@ -1,0 +1,40 @@
+rules:
+  - id: lab-sql-fstring-execute
+    languages: [python]
+    severity: ERROR
+    message: SQL-запит формується через f-string/конкатенацію і передається в execute() — ризик SQL injection. Використовуйте параметризований запит.
+    metadata: {cwe: "CWE-89: SQL Injection", owasp: "A05:2025 - Injection"}
+    patterns:
+      - pattern-either:
+          - pattern: $DB.execute(f"...")
+          - pattern: $DB.execute("..." + $X)
+          - pattern: $DB.execute("..." % $X)
+  - id: lab-subprocess-shell-true
+    languages: [python]
+    severity: ERROR
+    message: Виклик subprocess з shell=True і не константним рядком — ризик OS command injection.
+    metadata: {cwe: "CWE-78: OS Command Injection", owasp: "A05:2025 - Injection"}
+    patterns:
+      - pattern: subprocess.$FUNC($CMD, ..., shell=True, ...)
+      - pattern-not: subprocess.$FUNC("...", ..., shell=True, ...)
+  - id: lab-weak-hash-md5-sha1
+    languages: [python]
+    severity: WARNING
+    message: MD5/SHA1 не підходять для захисту паролів. Використовуйте pbkdf2/scrypt/bcrypt/argon2.
+    metadata: {cwe: "CWE-328: Use of Weak Hash", owasp: "A04:2025 - Cryptographic Failures"}
+    pattern-either:
+      - pattern: hashlib.md5(...)
+      - pattern: hashlib.sha1(...)
+  - id: lab-hardcoded-secret
+    languages: [python]
+    severity: WARNING
+    message: Секрет (token/password/key) записаний у вихідному коді.
+    metadata: {cwe: "CWE-798: Hard-coded Credentials", owasp: "A07:2025 - Authentication Failures"}
+    patterns:
+      - pattern: $NAME = "$VALUE"
+      - metavariable-regex:
+          metavariable: $NAME
+          regex: (?i).*(token|secret|password|passwd|api_key|apikey).*
+      - metavariable-regex:
+          metavariable: $VALUE
+          regex: .{8,}

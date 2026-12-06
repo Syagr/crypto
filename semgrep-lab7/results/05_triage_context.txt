@@ -1,0 +1,702 @@
+Усього findings: 62; помилок парсингу: 10
+За severity: {'WARNING': 43, 'ERROR': 14, 'INFO': 5}
+
+== Топ файлів ==
+  14  server.js
+   9  app/routes/contributions.js
+   9  app/routes/session.js
+   5  artifacts/db-reset.js
+   4  .github/workflows/e2e-test.yml
+   3  app/data/user-dao.js
+   3  app/views/tutorial/a2.html
+   2  .github/workflows/lint.yml
+   2  app/routes/index.js
+   2  app/routes/tutorial.js
+   2  app/views/tutorial/a5.html
+   2  docker-compose.yml
+   1  app/routes/research.js
+   1  app/views/benefits.html
+   1  app/views/login.html
+   1  app/views/memos.html
+   1  artifacts/cert/server.key
+
+== Усі правила (кількість) ==
+   7  ajinabraham.njsscan.crypto.crypto_node.node_insecure_random_generator
+   6  yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag
+   5  html.security.plaintext-http-link.plaintext-http-link
+   3  ajinabraham.njsscan.eval.eval_node.eval_nodejs
+   3  javascript.browser.security.eval-detected.eval-detected
+   3  javascript.lang.security.audit.code-string-concat.code-string-concat
+   3  ajinabraham.njsscan.generic.hardcoded_secrets.node_username
+   3  python.django.security.django-no-csrf-token.django-no-csrf-token
+   3  generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash
+   2  ajinabraham.njsscan.generic.hardcoded_secrets.node_password
+   2  ajinabraham.njsscan.traversal.express_hbs_lfr.express_lfr_warning
+   1  ajinabraham.njsscan.redirect.open_redirect.express_open_redirect
+   1  javascript.express.security.audit.express-open-redirect.express-open-redirect
+   1  ajinabraham.njsscan.ssrf.ssrf_node.node_ssrf
+   1  ajinabraham.njsscan.dos.regex_dos.regex_dos
+   1  ajinabraham.njsscan.crypto.timing_attack_node.node_timing_attack
+   1  generic.secrets.security.detected-private-key.detected-private-key
+   1  yaml.docker-compose.security.no-new-privileges.no-new-privileges
+   1  yaml.docker-compose.security.writable-filesystem-service.writable-filesystem-service
+   1  javascript.express.security.audit.express-check-csurf-middleware-usage.express-check-csurf-middleware-usage
+   1  ajinabraham.njsscan.headers.header_cookie.cookie_session_default
+   1  ajinabraham.njsscan.headers.header_cookie.cookie_session_no_domain
+   1  ajinabraham.njsscan.headers.header_cookie.cookie_session_no_maxage
+   1  ajinabraham.njsscan.headers.header_cookie.cookie_session_no_path
+   1  ajinabraham.njsscan.headers.header_cookie.cookie_session_no_samesite
+   1  ajinabraham.njsscan.headers.header_cookie.cookie_session_no_secure
+   1  javascript.express.security.audit.express-cookie-settings.express-cookie-session-default-name
+   1  javascript.express.security.audit.express-cookie-settings.express-cookie-session-no-domain
+   1  javascript.express.security.audit.express-cookie-settings.express-cookie-session-no-expires
+   1  javascript.express.security.audit.express-cookie-settings.express-cookie-session-no-httponly
+   1  javascript.express.security.audit.express-cookie-settings.express-cookie-session-no-path
+   1  javascript.express.security.audit.express-cookie-settings.express-cookie-session-no-secure
+   1  problem-based-packs.insecure-transport.js-node.using-http-server.using-http-server
+
+== Контекст коду: перший finding кожного правила ==
+
+====================================================================================================
+RULE: generic.secrets.security.detected-private-key.detected-private-key
+SEV: ERROR | artifacts/cert/server.key:1 | CWE-798: Use of Hard-coded Credentials | A07:2021 - Identification and Authentication Failures
+MSG: Private Key detected. This is a sensitive credential and should not be hardcoded here. Instead, store this in a separate, private file.
+>>    1| -----BEGIN RSA PRIVATE KEY-----
+      2| MIICXgIBAAKBgQCfn8uP4FuHaaAPrMkcl1fNMQM5EGMT4nnNSVoaEVdiDLc6P0mC
+      3| AZtUO9W0OjWow+TwGk3HkqoSJOA9KRMrzK7MtEKfwNgzpsHo4m+mHaPg5DUyicnU
+      4| /hfUDvjGcHvTQjW8O4/chtMVl2h7P8QtPi9QDcWqxmEXCLqTB6BZXrVkjQIDAQAB
+      5| AoGAEfIdKKfIooi1fg2m7pf1PxRrkFbPTMUBfJrqjlO0x0k2sE29LeiQVgAEHqcM
+      6| sVSUwIm0hONwS2np6/ZaOWphnGSRt5r0FoHSt8AEakQjh5Oajkn7xw+/IxwFhzSa
+      7| fMPkG/xbAlo0zTGGLWtHa0oLhEpvZ/gQ/nk48iFVz+YZ5gECQQDNzGeWyX1FKbNF
+      8| 8wUzZyBQd7e9UyDSaSCj1x9vWhK0tI6Oyl/p85Izh48gHTKlGjCKOe8ktJQtudJ3
+      9| xq9nApZ9AkEAxo/srNkEARmu+/W9P16IvM3QQJQhkF23Mz1WC1uFIDyG4iyng+Le
+
+====================================================================================================
+RULE: yaml.docker-compose.security.no-new-privileges.no-new-privileges
+SEV: WARNING | docker-compose.yml:13 | CWE-732: Incorrect Permission Assignment for Critical Resource | A05:2021 - Security Misconfiguration
+MSG: Service 'mongo' allows for privilege escalation via setuid or setgid binaries. Add 'no-new-privileges:true' in 'security_opt' to prevent this.
+      5|     build: .
+      6|     environment:
+      7|       NODE_ENV:
+      8|       MONGODB_URI: mongodb://mongo:27017/nodegoat
+      9|     command: sh -c "until nc -z -w 2 mongo 27017 && echo 'mongo is ready for connections' && node artifacts/db-reset.js && npm start; do sleep 2; done
+     10|     ports:
+     11|       - "4000:4000"
+     12| 
+>>   13|   mongo:
+     14|     image: mongo:4.4
+     15|     user: mongodb
+     16|     expose:
+     17|       - 27017
+
+====================================================================================================
+RULE: yaml.docker-compose.security.writable-filesystem-service.writable-filesystem-service
+SEV: WARNING | docker-compose.yml:13 | CWE-732: Incorrect Permission Assignment for Critical Resource | A05:2021 - Security Misconfiguration
+MSG: Service 'mongo' is running with a writable root filesystem. This may allow malicious applications to download and run additional payloads, or modify container files. If an application inside a container has to save something temporarily consider using a tmpfs. Add 'read_only: true' to this service t
+      5|     build: .
+      6|     environment:
+      7|       NODE_ENV:
+      8|       MONGODB_URI: mongodb://mongo:27017/nodegoat
+      9|     command: sh -c "until nc -z -w 2 mongo 27017 && echo 'mongo is ready for connections' && node artifacts/db-reset.js && npm start; do sleep 2; done
+     10|     ports:
+     11|       - "4000:4000"
+     12| 
+>>   13|   mongo:
+     14|     image: mongo:4.4
+     15|     user: mongodb
+     16|     expose:
+     17|       - 27017
+
+====================================================================================================
+RULE: ajinabraham.njsscan.ssrf.ssrf_node.node_ssrf
+SEV: ERROR | app/routes/research.js:15 | cwe-918 | -
+MSG: User controlled URL in http client libraries can result in Server Side Request Forgery (SSRF).
+      7| function ResearchHandler(db) {
+      8|     "use strict";
+      9| 
+     10|     const researchDAO = new ResearchDAO(db);
+     11| 
+     12|     this.displayResearch = (req, res) => {
+     13| 
+     14|         if (req.query.symbol) {
+>>   15|             const url = req.query.url + req.query.symbol;
+     16|             return needle.get(url, (error, newResponse, body) => {
+     17|                 if (!error && newResponse.statusCode === 200) {
+     18|                     res.writeHead(200, {
+     19|                         "Content-Type": "text/html"
+     20|                     });
+     21|                 }
+     22|                 res.write("<h1>The following is the stock information you requested.</h1>\n\n");
+     23|                 res.write("\n\n");
+
+====================================================================================================
+RULE: python.django.security.django-no-csrf-token.django-no-csrf-token
+SEV: WARNING | app/views/memos.html:15 | CWE-352: Cross-Site Request Forgery (CSRF) | -
+MSG: Manually-created forms in django templates should specify a csrf_token to prevent CSRF attacks.
+      7|             <div class="panel-heading">
+      8|                 <h3 class="panel-title">
+      9|                     Send a memo
+     10|                 </h3>
+     11|             </div>
+     12| 
+     13|             <div class="panel-body">
+     14| 
+>>   15|                 <form action="/memos" method="post" role="search">
+     16| 
+     17|                     <div class="form-group">
+     18|                         <textarea class="form-control" name="memo"></textarea>
+     19|                         <p class="help-block">You may use Markdown syntax to format your memo</p>
+     20|                     </div>
+     21| 
+     22|                     <button type="submit" class="btn btn-primary">Submit</button>
+     23|                 </form>
+
+====================================================================================================
+RULE: javascript.express.security.audit.express-check-csurf-middleware-usage.express-check-csurf-middleware-usage
+SEV: INFO | server.js:15 | CWE-352: Cross-Site Request Forgery (CSRF) | A01:2021 - Broken Access Control
+MSG: A CSRF middleware was not detected in your express application. Ensure you are either using one such as `csurf` or `csrf` (see rule references) and/or you are properly doing CSRF validation in your routes with a token or cookies.
+      7| // const csrf = require('csurf');
+      8| const consolidate = require("consolidate"); // Templating library adapter for Express
+      9| const swig = require("swig");
+     10| // const helmet = require("helmet");
+     11| const MongoClient = require("mongodb").MongoClient; // Driver for connecting to MongoDB
+     12| const http = require("http");
+     13| const marked = require("marked");
+     14| //const nosniff = require('dont-sniff-mimetype');
+>>   15| const app = express(); // Web framework to handle routing requests
+     16| const routes = require("./app/routes");
+     17| const { port, db, cookieSecret } = require("./config/config"); // Application config properties
+     18| /*
+     19| // Fix for A6-Sensitive Data Exposure
+     20| // Load keys for establishing secure HTTPS connection
+     21| const fs = require("fs");
+     22| const https = require("https");
+     23| const path = require("path");
+
+====================================================================================================
+RULE: yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag
+SEV: WARNING | .github/workflows/e2e-test.yml:16 | CWE-1357: Reliance on Insufficiently Trustworthy Component | A08:2021 - Software and Data Integrity Failures
+MSG: GitHub Actions step uses a mutable tag or branch reference. Tags and branch names can be silently repointed by the action owner, enabling supply-chain attacks — as seen in the trivy-action and kics-github-action compromises. Pin the reference to a full 40-character commit SHA instead, e.g. `uses: ac
+      8| 
+      9|     strategy:
+     10|       fail-fast: false
+     11|       matrix:
+     12|         node-version: ["10.x", "12.x", "14.x"]
+     13| 
+     14|     steps:
+     15|       - name: Checkout https://github.com/${{ github.repository }}@${{ github.ref }}
+>>   16|         uses: actions/checkout@v2
+     17|         with:
+     18|           persist-credentials: false
+     19| 
+     20|       - name: Set up Node.js ${{ matrix.node-version }}
+     21|         uses: actions/setup-node@v1
+     22|         with:
+     23|           node-version: ${{ matrix.node-version }}
+     24| 
+
+====================================================================================================
+RULE: ajinabraham.njsscan.crypto.crypto_node.node_insecure_random_generator
+SEV: WARNING | app/routes/session.js:16 | cwe-327 | -
+MSG: crypto.pseudoRandomBytes()/Math.random() is a cryptographically weak random number generator.
+      8| function SessionHandler(db) {
+      9|     "use strict";
+     10| 
+     11|     const userDAO = new UserDAO(db);
+     12|     const allocationsDAO = new AllocationsDAO(db);
+     13| 
+     14|     const prepareUserData = (user, next) => {
+     15|         // Generate random allocations
+>>   16|         const stocks = Math.floor((Math.random() * 40) + 1);
+     17|         const funds = Math.floor((Math.random() * 40) + 1);
+     18|         const bonds = 100 - (stocks + funds);
+     19| 
+     20|         allocationsDAO.update(user._id, stocks, funds, bonds, (err) => {
+     21|             if (err) return next(err);
+     22|         });
+     23|     };
+     24| 
+
+====================================================================================================
+RULE: generic.secrets.security.detected-bcrypt-hash.detected-bcrypt-hash
+SEV: ERROR | artifacts/db-reset.js:19 | CWE-798: Use of Hard-coded Credentials | A07:2021 - Identification and Authentication Failures
+MSG: bcrypt hash detected
+     11| 
+     12| const USERS_TO_INSERT = [
+     13|     {
+     14|         "_id": 1,
+     15|         "userName": "admin",
+     16|         "firstName": "Node Goat",
+     17|         "lastName": "Admin",
+     18|         "password": "Admin_123",
+>>   19|         //"password" : "$2a$10$8Zo/1e8KM8QzqOKqbDlYlONBOzukWXrM.IiyzqHRYDXqwB3gzDsba", // Admin_123
+     20|         "isAdmin": true
+     21|     }, {
+     22|         "_id": 2,
+     23|         "userName": "user1",
+     24|         "firstName": "John",
+     25|         "lastName": "Doe",
+     26|         "benefitStartDate": "2030-01-10",
+     27|         "password": "User1_123"
+
+====================================================================================================
+RULE: ajinabraham.njsscan.eval.eval_node.eval_nodejs
+SEV: ERROR | app/routes/contributions.js:32 | cwe-95 | -
+MSG: User controlled data in eval() or similar functions may result in Server Side Injection or Remote Code Injection
+     24|             });
+     25|         });
+     26|     };
+     27| 
+     28|     this.handleContributionsUpdate = (req, res, next) => {
+     29| 
+     30|         /*jslint evil: true */
+     31|         // Insecure use of eval() to parse inputs
+>>   32|         const preTax = eval(req.body.preTax);
+     33|         const afterTax = eval(req.body.afterTax);
+     34|         const roth = eval(req.body.roth);
+     35| 
+     36|         /*
+     37|         //Fix for A1 -1 SSJS Injection attacks - uses alternate method to eval
+     38|         const preTax = parseInt(req.body.preTax);
+     39|         const afterTax = parseInt(req.body.afterTax);
+     40|         const roth = parseInt(req.body.roth);
+
+====================================================================================================
+RULE: javascript.browser.security.eval-detected.eval-detected
+SEV: WARNING | app/routes/contributions.js:32 | CWE-95: Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') | A03:2021 - Injection
+MSG: Detected the use of eval(). eval() can be dangerous if used to evaluate dynamic content. If this content can be input from outside the program, this may be a code injection vulnerability. Ensure evaluated content is not definable by external sources.
+     24|             });
+     25|         });
+     26|     };
+     27| 
+     28|     this.handleContributionsUpdate = (req, res, next) => {
+     29| 
+     30|         /*jslint evil: true */
+     31|         // Insecure use of eval() to parse inputs
+>>   32|         const preTax = eval(req.body.preTax);
+     33|         const afterTax = eval(req.body.afterTax);
+     34|         const roth = eval(req.body.roth);
+     35| 
+     36|         /*
+     37|         //Fix for A1 -1 SSJS Injection attacks - uses alternate method to eval
+     38|         const preTax = parseInt(req.body.preTax);
+     39|         const afterTax = parseInt(req.body.afterTax);
+     40|         const roth = parseInt(req.body.roth);
+
+====================================================================================================
+RULE: javascript.lang.security.audit.code-string-concat.code-string-concat
+SEV: ERROR | app/routes/contributions.js:32 | CWE-95: Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') | A03:2021 - Injection
+MSG: Found data from an Express or Next web request flowing to `eval`. If this data is user-controllable this can lead to execution of arbitrary system commands in the context of your application process. Avoid `eval` whenever possible.
+     24|             });
+     25|         });
+     26|     };
+     27| 
+     28|     this.handleContributionsUpdate = (req, res, next) => {
+     29| 
+     30|         /*jslint evil: true */
+     31|         // Insecure use of eval() to parse inputs
+>>   32|         const preTax = eval(req.body.preTax);
+     33|         const afterTax = eval(req.body.afterTax);
+     34|         const roth = eval(req.body.roth);
+     35| 
+     36|         /*
+     37|         //Fix for A1 -1 SSJS Injection attacks - uses alternate method to eval
+     38|         const preTax = parseInt(req.body.preTax);
+     39|         const afterTax = parseInt(req.body.afterTax);
+     40|         const roth = parseInt(req.body.roth);
+
+====================================================================================================
+RULE: ajinabraham.njsscan.generic.hardcoded_secrets.node_username
+SEV: WARNING | app/routes/session.js:60 | cwe-798 | -
+MSG: A hardcoded username in plain text is identified. Store it properly in an environment variable.
+     52| 
+     53|     this.handleLoginRequest = (req, res, next) => {
+     54|         const {
+     55|             userName,
+     56|             password
+     57|         } = req.body;
+     58|         userDAO.validateLogin(userName, password, (err, user) => {
+     59|             const errorMessage = "Invalid username and/or password";
+>>   60|             const invalidUserNameErrorMessage = "Invalid username";
+     61|             const invalidPasswordErrorMessage = "Invalid password";
+     62|             if (err) {
+     63|                 if (err.noSuchUser) {
+     64|                     console.log("Error: attempt to login with invalid user: ", userName);
+     65| 
+     66|                     // Fix for A1 - 3 Log Injection - encode/sanitize input for CRLF Injection
+     67|                     // that could result in log forging:
+     68|                     // - Step 1: Require a module that supports encoding
+
+====================================================================================================
+RULE: ajinabraham.njsscan.generic.hardcoded_secrets.node_password
+SEV: ERROR | app/routes/session.js:61 | cwe-798 | -
+MSG: A hardcoded password in plain text is identified. Store it properly in an environment variable.
+     53|     this.handleLoginRequest = (req, res, next) => {
+     54|         const {
+     55|             userName,
+     56|             password
+     57|         } = req.body;
+     58|         userDAO.validateLogin(userName, password, (err, user) => {
+     59|             const errorMessage = "Invalid username and/or password";
+     60|             const invalidUserNameErrorMessage = "Invalid username";
+>>   61|             const invalidPasswordErrorMessage = "Invalid password";
+     62|             if (err) {
+     63|                 if (err.noSuchUser) {
+     64|                     console.log("Error: attempt to login with invalid user: ", userName);
+     65| 
+     66|                     // Fix for A1 - 3 Log Injection - encode/sanitize input for CRLF Injection
+     67|                     // that could result in log forging:
+     68|                     // - Step 1: Require a module that supports encoding
+     69|                     // const ESAPI = require('node-esapi');
+
+====================================================================================================
+RULE: ajinabraham.njsscan.redirect.open_redirect.express_open_redirect
+SEV: ERROR | app/routes/index.js:72 | cwe-601 | -
+MSG: Untrusted user input in redirect() can result in Open Redirect vulnerability. An http parameter may contain a URL value and could cause the web application to redirect the request to the specified URL. By modifying the URL value to a malicious site, an attacker may successfully launch a phishing sca
+     64| 
+     65|     // Memos Page
+     66|     app.get("/memos", isLoggedIn, memosHandler.displayMemos);
+     67|     app.post("/memos", isLoggedIn, memosHandler.addMemos);
+     68| 
+     69|     // Handle redirect for learning resources link
+     70|     app.get("/learn", isLoggedIn, (req, res) => {
+     71|         // Insecure way to handle redirects by taking redirect url from query string
+>>   72|         return res.redirect(req.query.url);
+     73|     });
+     74| 
+     75|     // Research Page
+     76|     app.get("/research", isLoggedIn, researchHandler.displayResearch);
+     77| 
+     78|     // Mount tutorial router
+     79|     app.use("/tutorial", tutorialRouter);
+     80| 
+
+====================================================================================================
+RULE: javascript.express.security.audit.express-open-redirect.express-open-redirect
+SEV: WARNING | app/routes/index.js:72 | CWE-601: URL Redirection to Untrusted Site ('Open Redirect') | A01:2021 - Broken Access Control
+MSG: The application redirects to a URL specified by user-supplied input `req` that is not validated. This could redirect users to malicious locations. Consider using an allow-list approach to validate URLs, or warn users they are being redirected to a third-party website.
+     64| 
+     65|     // Memos Page
+     66|     app.get("/memos", isLoggedIn, memosHandler.displayMemos);
+     67|     app.post("/memos", isLoggedIn, memosHandler.addMemos);
+     68| 
+     69|     // Handle redirect for learning resources link
+     70|     app.get("/learn", isLoggedIn, (req, res) => {
+     71|         // Insecure way to handle redirects by taking redirect url from query string
+>>   72|         return res.redirect(req.query.url);
+     73|     });
+     74| 
+     75|     // Research Page
+     76|     app.get("/research", isLoggedIn, researchHandler.displayResearch);
+     77| 
+     78|     // Mount tutorial router
+     79|     app.use("/tutorial", tutorialRouter);
+     80| 
+
+====================================================================================================
+RULE: ajinabraham.njsscan.headers.header_cookie.cookie_session_default
+SEV: INFO | server.js:78 | cwe-522 | -
+MSG: Consider changing the default session cookie name. An attacker can use it to fingerprint the server and target attacks accordingly.
+     70|     // Express middleware to populate "req.body" so we can access POST variables
+     71|     app.use(bodyParser.json());
+     72|     app.use(bodyParser.urlencoded({
+     73|         // Mandatory in Express v4
+     74|         extended: false
+     75|     }));
+     76| 
+     77|     // Enable session management using express middleware
+>>   78|     app.use(session({
+     79|         // genid: (req) => {
+     80|         //    return genuuid() // use UUIDs for session IDs
+     81|         //},
+     82|         secret: cookieSecret,
+     83|         // Both mandatory in Express v4
+     84|         saveUninitialized: true,
+     85|         resave: true
+     86|         /*
+
+====================================================================================================
+RULE: ajinabraham.njsscan.headers.header_cookie.cookie_session_no_domain
+SEV: INFO | server.js:78 | cwe-522 | -
+MSG: Default session middleware settings: `domain` not set. It indicates the domain of the cookie; use it to compare against the domain of the server in which the URL is being requested. If they match, then check the path attribute next.
+     70|     // Express middleware to populate "req.body" so we can access POST variables
+     71|     app.use(bodyParser.json());
+     72|     app.use(bodyParser.urlencoded({
+     73|         // Mandatory in Express v4
+     74|         extended: false
+     75|     }));
+     76| 
+     77|     // Enable session management using express middleware
+>>   78|     app.use(session({
+     79|         // genid: (req) => {
+     80|         //    return genuuid() // use UUIDs for session IDs
+     81|         //},
+     82|         secret: cookieSecret,
+     83|         // Both mandatory in Express v4
+     84|         saveUninitialized: true,
+     85|         resave: true
+     86|         /*
+
+====================================================================================================
+RULE: ajinabraham.njsscan.headers.header_cookie.cookie_session_no_maxage
+SEV: INFO | server.js:78 | cwe-613 | -
+MSG: Session middleware settings: `maxAge` not set. Use it to set expiration date for cookies.
+     70|     // Express middleware to populate "req.body" so we can access POST variables
+     71|     app.use(bodyParser.json());
+     72|     app.use(bodyParser.urlencoded({
+     73|         // Mandatory in Express v4
+     74|         extended: false
+     75|     }));
+     76| 
+     77|     // Enable session management using express middleware
+>>   78|     app.use(session({
+     79|         // genid: (req) => {
+     80|         //    return genuuid() // use UUIDs for session IDs
+     81|         //},
+     82|         secret: cookieSecret,
+     83|         // Both mandatory in Express v4
+     84|         saveUninitialized: true,
+     85|         resave: true
+     86|         /*
+
+====================================================================================================
+RULE: ajinabraham.njsscan.headers.header_cookie.cookie_session_no_path
+SEV: INFO | server.js:78 | cwe-522 | -
+MSG: Default session middleware settings: `path` not set. It indicates the path of the cookie; use it to compare against the request path. If this and domain match, then send the cookie in the request.
+     70|     // Express middleware to populate "req.body" so we can access POST variables
+     71|     app.use(bodyParser.json());
+     72|     app.use(bodyParser.urlencoded({
+     73|         // Mandatory in Express v4
+     74|         extended: false
+     75|     }));
+     76| 
+     77|     // Enable session management using express middleware
+>>   78|     app.use(session({
+     79|         // genid: (req) => {
+     80|         //    return genuuid() // use UUIDs for session IDs
+     81|         //},
+     82|         secret: cookieSecret,
+     83|         // Both mandatory in Express v4
+     84|         saveUninitialized: true,
+     85|         resave: true
+     86|         /*
+
+====================================================================================================
+RULE: ajinabraham.njsscan.headers.header_cookie.cookie_session_no_samesite
+SEV: WARNING | server.js:78 | cwe-1275 | -
+MSG: Default session middleware settings: `sameSite` attribute is not configured to strict or lax. These configurations provides protection against Cross Site Request Forgery attacks.
+     70|     // Express middleware to populate "req.body" so we can access POST variables
+     71|     app.use(bodyParser.json());
+     72|     app.use(bodyParser.urlencoded({
+     73|         // Mandatory in Express v4
+     74|         extended: false
+     75|     }));
+     76| 
+     77|     // Enable session management using express middleware
+>>   78|     app.use(session({
+     79|         // genid: (req) => {
+     80|         //    return genuuid() // use UUIDs for session IDs
+     81|         //},
+     82|         secret: cookieSecret,
+     83|         // Both mandatory in Express v4
+     84|         saveUninitialized: true,
+     85|         resave: true
+     86|         /*
+
+====================================================================================================
+RULE: ajinabraham.njsscan.headers.header_cookie.cookie_session_no_secure
+SEV: WARNING | server.js:78 | cwe-614 | -
+MSG: Default session middleware settings: `secure` not set. It ensures the browser only sends the cookie over HTTPS.
+     70|     // Express middleware to populate "req.body" so we can access POST variables
+     71|     app.use(bodyParser.json());
+     72|     app.use(bodyParser.urlencoded({
+     73|         // Mandatory in Express v4
+     74|         extended: false
+     75|     }));
+     76| 
+     77|     // Enable session management using express middleware
+>>   78|     app.use(session({
+     79|         // genid: (req) => {
+     80|         //    return genuuid() // use UUIDs for session IDs
+     81|         //},
+     82|         secret: cookieSecret,
+     83|         // Both mandatory in Express v4
+     84|         saveUninitialized: true,
+     85|         resave: true
+     86|         /*
+
+====================================================================================================
+RULE: javascript.express.security.audit.express-cookie-settings.express-cookie-session-default-name
+SEV: WARNING | server.js:78 | CWE-522: Insufficiently Protected Credentials | A02:2017 - Broken Authentication
+MSG: Don’t use the default session cookie name Using the default session cookie name can open your app to attacks. The security issue posed is similar to X-Powered-By: a potential attacker can use it to fingerprint the server and target attacks accordingly.
+     70|     // Express middleware to populate "req.body" so we can access POST variables
+     71|     app.use(bodyParser.json());
+     72|     app.use(bodyParser.urlencoded({
+     73|         // Mandatory in Express v4
+     74|         extended: false
+     75|     }));
+     76| 
+     77|     // Enable session management using express middleware
+>>   78|     app.use(session({
+     79|         // genid: (req) => {
+     80|         //    return genuuid() // use UUIDs for session IDs
+     81|         //},
+     82|         secret: cookieSecret,
+     83|         // Both mandatory in Express v4
+     84|         saveUninitialized: true,
+     85|         resave: true
+     86|         /*
+
+====================================================================================================
+RULE: javascript.express.security.audit.express-cookie-settings.express-cookie-session-no-domain
+SEV: WARNING | server.js:78 | CWE-522: Insufficiently Protected Credentials | A02:2017 - Broken Authentication
+MSG: Default session middleware settings: `domain` not set. It indicates the domain of the cookie; use it to compare against the domain of the server in which the URL is being requested. If they match, then check the path attribute next.
+     70|     // Express middleware to populate "req.body" so we can access POST variables
+     71|     app.use(bodyParser.json());
+     72|     app.use(bodyParser.urlencoded({
+     73|         // Mandatory in Express v4
+     74|         extended: false
+     75|     }));
+     76| 
+     77|     // Enable session management using express middleware
+>>   78|     app.use(session({
+     79|         // genid: (req) => {
+     80|         //    return genuuid() // use UUIDs for session IDs
+     81|         //},
+     82|         secret: cookieSecret,
+     83|         // Both mandatory in Express v4
+     84|         saveUninitialized: true,
+     85|         resave: true
+     86|         /*
+
+====================================================================================================
+RULE: javascript.express.security.audit.express-cookie-settings.express-cookie-session-no-expires
+SEV: WARNING | server.js:78 | CWE-522: Insufficiently Protected Credentials | A02:2017 - Broken Authentication
+MSG: Default session middleware settings: `expires` not set. Use it to set expiration date for persistent cookies.
+     70|     // Express middleware to populate "req.body" so we can access POST variables
+     71|     app.use(bodyParser.json());
+     72|     app.use(bodyParser.urlencoded({
+     73|         // Mandatory in Express v4
+     74|         extended: false
+     75|     }));
+     76| 
+     77|     // Enable session management using express middleware
+>>   78|     app.use(session({
+     79|         // genid: (req) => {
+     80|         //    return genuuid() // use UUIDs for session IDs
+     81|         //},
+     82|         secret: cookieSecret,
+     83|         // Both mandatory in Express v4
+     84|         saveUninitialized: true,
+     85|         resave: true
+     86|         /*
+
+====================================================================================================
+RULE: javascript.express.security.audit.express-cookie-settings.express-cookie-session-no-httponly
+SEV: WARNING | server.js:78 | CWE-522: Insufficiently Protected Credentials | A02:2017 - Broken Authentication
+MSG: Default session middleware settings: `httpOnly` not set. It ensures the cookie is sent only over HTTP(S), not client JavaScript, helping to protect against cross-site scripting attacks.
+     70|     // Express middleware to populate "req.body" so we can access POST variables
+     71|     app.use(bodyParser.json());
+     72|     app.use(bodyParser.urlencoded({
+     73|         // Mandatory in Express v4
+     74|         extended: false
+     75|     }));
+     76| 
+     77|     // Enable session management using express middleware
+>>   78|     app.use(session({
+     79|         // genid: (req) => {
+     80|         //    return genuuid() // use UUIDs for session IDs
+     81|         //},
+     82|         secret: cookieSecret,
+     83|         // Both mandatory in Express v4
+     84|         saveUninitialized: true,
+     85|         resave: true
+     86|         /*
+
+====================================================================================================
+RULE: javascript.express.security.audit.express-cookie-settings.express-cookie-session-no-path
+SEV: WARNING | server.js:78 | CWE-522: Insufficiently Protected Credentials | A02:2017 - Broken Authentication
+MSG: Default session middleware settings: `path` not set. It indicates the path of the cookie; use it to compare against the request path. If this and domain match, then send the cookie in the request.
+     70|     // Express middleware to populate "req.body" so we can access POST variables
+     71|     app.use(bodyParser.json());
+     72|     app.use(bodyParser.urlencoded({
+     73|         // Mandatory in Express v4
+     74|         extended: false
+     75|     }));
+     76| 
+     77|     // Enable session management using express middleware
+>>   78|     app.use(session({
+     79|         // genid: (req) => {
+     80|         //    return genuuid() // use UUIDs for session IDs
+     81|         //},
+     82|         secret: cookieSecret,
+     83|         // Both mandatory in Express v4
+     84|         saveUninitialized: true,
+     85|         resave: true
+     86|         /*
+
+====================================================================================================
+RULE: javascript.express.security.audit.express-cookie-settings.express-cookie-session-no-secure
+SEV: WARNING | server.js:78 | CWE-522: Insufficiently Protected Credentials | A02:2017 - Broken Authentication
+MSG: Default session middleware settings: `secure` not set. It ensures the browser only sends the cookie over HTTPS.
+     70|     // Express middleware to populate "req.body" so we can access POST variables
+     71|     app.use(bodyParser.json());
+     72|     app.use(bodyParser.urlencoded({
+     73|         // Mandatory in Express v4
+     74|         extended: false
+     75|     }));
+     76| 
+     77|     // Enable session management using express middleware
+>>   78|     app.use(session({
+     79|         // genid: (req) => {
+     80|         //    return genuuid() // use UUIDs for session IDs
+     81|         //},
+     82|         secret: cookieSecret,
+     83|         // Both mandatory in Express v4
+     84|         saveUninitialized: true,
+     85|         resave: true
+     86|         /*
+
+====================================================================================================
+RULE: problem-based-packs.insecure-transport.js-node.using-http-server.using-http-server
+SEV: WARNING | server.js:145 | CWE-319: Cleartext Transmission of Sensitive Information | A02:2021 - Cryptographic Failures
+MSG: Checks for any usage of http servers instead of https servers. Encourages the usage of https protocol instead of http, which does not have TLS and is therefore unencrypted. Using http can lead to man-in-the-middle attacks in which the attacker is able to read sensitive information.
+    137|         autoescape: false
+    138|         /*
+    139|         // Fix for A3 - XSS, enable auto escaping
+    140|         autoescape: true // default value
+    141|         */
+    142|     });
+    143| 
+    144|     // Insecure HTTP connection
+>>  145|     http.createServer(app).listen(port, () => {
+    146|         console.log(`Express http server listening on port ${port}`);
+    147|     });
+    148| 
+    149|     /*
+    150|     // Fix for A6-Sensitive Data Exposure
+    151|     // Use secure HTTPS protocol
+    152|     https.createServer(httpsOptions, app).listen(port, () => {
+    153|         console.log(`Express http server listening on port ${port}`);
+
+====================================================================================================
+RULE: ajinabraham.njsscan.dos.regex_dos.regex_dos
+SEV: WARNING | app/routes/session.js:159 | cwe-185 | -
+MSG: Ensure that the regex used to compare with user supplied input is safe from regular expression denial of service.
+    151|         errors.userNameError = "";
+    152|         errors.firstNameError = "";
+    153|         errors.lastNameError = "";
+    154| 
+    155|         errors.passwordError = "";
+    156|         errors.verifyError = "";
+    157|         errors.emailError = "";
+    158| 
+>>  159|         if (!USER_RE.test(userName)) {
+    160|             errors.userNameError = "Invalid user name.";
+    161|             return false;
+    162|         }
+    163|         if (!FNAME_RE.test(firstName)) {
+    164|             errors.firstNameError = "Invalid first name.";
+    165|             return false;
+    166|         }
+    167|         if (!LNAME_RE.test(lastName)) {

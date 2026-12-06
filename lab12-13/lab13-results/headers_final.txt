@@ -1,0 +1,14 @@
+HTTP/2 200 
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-store, no-cache, must-revalidate
+pragma: no-cache
+x-frame-options: Sameorigin
+set-cookie: PHPSESSID=fpt3l650ipbjrrukkurr7pp7v0; path=/
+referrer-policy: no-referrer-when-downgrade
+strict-transport-security: max-age=31536000; preload
+vary: Accept-Encoding
+content-security-policy: frame-ancestors 'self';
+x-content-type-options: nosniff
+content-type: text/html; charset=UTF-8
+date: Fri, 27 Nov 2026 12:37:52 GMT
+server: Apache/2

@@ -1,0 +1,15 @@
+[INFO] Completed processing batch 208/216 (96%) in 57ms
+[INFO] Completed processing batch 209/216 (97%) in 56ms
+[INFO] Completed processing batch 210/216 (97%) in 59ms
+[INFO] Completed processing batch 211/216 (98%) in 50ms
+[INFO] Completed processing batch 212/216 (98%) in 51ms
+[INFO] Completed processing batch 213/216 (99%) in 46ms
+[INFO] Completed processing batch 214/216 (99%) in 45ms
+[INFO] Completed processing batch 215/216 (100%) in 70ms
+[INFO] Completed processing batch 216/216 (100%) in 18ms
+[INFO] Should skip RetireJSDataSource update since last update was within period PT24H.
+[INFO] Should skip HostedSuppressionsDataSource update since last update was within period PT2H.
+[INFO] Skipping Known Exploited Vulnerabilities update check since last check was within 24 hours.
+[INFO] Begin database defrag
+[INFO] End database defrag (2876 ms)
+[INFO] Check for updates complete (196104 ms)

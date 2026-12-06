@@ -1,0 +1,706 @@
+<?xml version="1.0" encoding="UTF-8"?><analysis xmlns="https://jeremylong.github.io/DependencyCheck/dependency-check.4.1.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://jeremylong.github.io/DependencyCheck/dependency-check.4.1.xsd                               https://dependency-check.github.io/DependencyCheck/dependency-check.4.1.xsd">
+      
+  <scanInfo>
+            
+    <engineVersion>13.0.0</engineVersion>
+            
+    <dataSource>
+                  
+      <name>NVD API Last Checked</name>
+                  
+      <timestamp>2026-11-23T17:24:51Z</timestamp>
+              
+    </dataSource>
+            
+    <dataSource>
+                  
+      <name>NVD API Last Modified</name>
+                  
+      <timestamp>2026-11-23T17:23:28Z</timestamp>
+              
+    </dataSource>
+        
+  </scanInfo>
+      
+  <projectInfo>
+            
+    <name>DVWA-2.5-Composer-after</name>
+            
+    <reportDate>2026-11-23T18:40:06.526268550Z</reportDate>
+            
+    <credits>This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov, Github Advisory Database (via NPM Audit API): https://github.com/advisories/, and the RetireJS community.</credits>
+        
+  </projectInfo>
+      
+  <dependencies>
+            
+    <dependency isVirtual="true">
+                  
+      <fileName>deprecation-contracts:3.8.1</fileName>
+                  
+      <filePath>/src/composer.lock:symfony/deprecation-contracts/3.8.1</filePath>
+                  
+      <md5/>
+                  
+      <sha1/>
+                  
+      <sha256/>
+                  
+      <evidenceCollected>
+                        
+        <evidence type="vendor" confidence="HIGH">
+                              
+          <source>composer.lock</source>
+                              
+          <name>product</name>
+                              
+          <value>deprecation-contracts</value>
+                          
+        </evidence>
+                        
+        <evidence type="vendor" confidence="HIGHEST">
+                              
+          <source>composer.lock</source>
+                              
+          <name>vendor</name>
+                              
+          <value>symfony</value>
+                          
+        </evidence>
+                        
+        <evidence type="vendor" confidence="HIGHEST">
+                              
+          <source>hint analyzer</source>
+                              
+          <name>vendor</name>
+                              
+          <value>sensiolabs</value>
+                          
+        </evidence>
+                        
+        <evidence type="product" confidence="HIGHEST">
+                              
+          <source>composer.lock</source>
+                              
+          <name>product</name>
+                              
+          <value>deprecation-contracts</value>
+                          
+        </evidence>
+                        
+        <evidence type="product" confidence="MEDIUM">
+                              
+          <source>composer.lock</source>
+                              
+          <name>vendor</name>
+                              
+          <value>symfony</value>
+                          
+        </evidence>
+                        
+        <evidence type="version" confidence="HIGHEST">
+                              
+          <source>composer.lock</source>
+                              
+          <name>version</name>
+                              
+          <value>3.8.1</value>
+                          
+        </evidence>
+                    
+      </evidenceCollected>
+                  
+      <identifiers>
+                        
+        <package confidence="HIGHEST">
+                              
+          <id>pkg:composer/symfony/deprecation-contracts@3.8.1</id>
+                          
+        </package>
+                    
+      </identifiers>
+              
+    </dependency>
+            
+    <dependency isVirtual="true">
+                  
+      <fileName>finder:7.2.2</fileName>
+                  
+      <filePath>/src/composer.lock:symfony/finder/7.2.2</filePath>
+                  
+      <md5/>
+                  
+      <sha1/>
+                  
+      <sha256/>
+                  
+      <evidenceCollected>
+                        
+        <evidence type="vendor" confidence="HIGH">
+                              
+          <source>composer.lock</source>
+                              
+          <name>product</name>
+                              
+          <value>finder</value>
+                          
+        </evidence>
+                        
+        <evidence type="vendor" confidence="HIGHEST">
+                              
+          <source>composer.lock</source>
+                              
+          <name>vendor</name>
+                              
+          <value>symfony</value>
+                          
+        </evidence>
+                        
+        <evidence type="vendor" confidence="HIGHEST">
+                              
+          <source>hint analyzer</source>
+                              
+          <name>vendor</name>
+                              
+          <value>sensiolabs</value>
+                          
+        </evidence>
+                        
+        <evidence type="product" confidence="HIGHEST">
+                              
+          <source>composer.lock</source>
+                              
+          <name>product</name>
+                              
+          <value>finder</value>
+                          
+        </evidence>
+                        
+        <evidence type="product" confidence="MEDIUM">
+                              
+          <source>composer.lock</source>
+                              
+          <name>vendor</name>
+                              
+          <value>symfony</value>
+                          
+        </evidence>
+                        
+        <evidence type="version" confidence="HIGHEST">
+                              
+          <source>composer.lock</source>
+                              
+          <name>version</name>
+                              
+          <value>7.2.2</value>
+                          
+        </evidence>
+                    
+      </evidenceCollected>
+                  
+      <identifiers>
+                        
+        <package confidence="HIGHEST">
+                              
+          <id>pkg:composer/symfony/finder@7.2.2</id>
+                          
+        </package>
+                        
+        <vulnerabilityIds confidence="HIGH">
+                              
+          <id>cpe:2.3:a:finder_project:finder:7.2.2:*:*:*:*:*:*:*</id>
+                              
+          <url>https://nvd.nist.gov/vuln/search#/nvd/home?sortOrder=3&amp;sortDirection=2&amp;cpeFilterMode=applicability&amp;resultType=records&amp;cpeName=cpe%3A2.3%3Aa%3Afinder_project%3Afinder%3A7.2.2%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A</url>
+                          
+        </vulnerabilityIds>
+                    
+      </identifiers>
+                  
+      <vulnerabilities>
+                        
+        <vulnerability source="NVD">
+                              
+          <name>CVE-2015-4363</name>
+                              
+          <severity>MEDIUM</severity>
+                              
+          <cvssV2>
+                                    
+            <score>5.8</score>
+                                    
+            <accessVector>NETWORK</accessVector>
+                                    
+            <accessComplexity>MEDIUM</accessComplexity>
+                                    
+            <authenticationr>NONE</authenticationr>
+                                    
+            <confidentialityImpact>PARTIAL</confidentialityImpact>
+                                    
+            <integrityImpact>PARTIAL</integrityImpact>
+                                    
+            <availabilityImpact>NONE</availabilityImpact>
+                                    
+            <severity>MEDIUM</severity>
+            
+            <version>2.0</version>
+            <exploitabilityScore>8.6</exploitabilityScore>
+            <impactScore>4.9</impactScore>
+            <userInteractionRequired>true</userInteractionRequired>
+                                
+          </cvssV2>
+                              
+          <cwes>
+            
+            <cwe>NVD-CWE-Other</cwe>
+                                
+          </cwes>
+                              
+          <description>Open redirect vulnerability in the finder_form_goto function in the Finder module for Drupal allows remote attackers to redirect users to arbitrary web sites and conduct phishing attacks via unspecified vectors.</description>
+                              
+          <references>
+                                    
+            <reference>
+                                          
+              <source>cve@mitre.org</source>
+              
+              <url>https://www.drupal.org/node/2445967</url>
+              <name>VENDOR_ADVISORY</name>
+                                      
+            </reference>
+                                    
+            <reference>
+                                          
+              <source>af854a3a-2127-422b-91ae-364da2661108</source>
+              
+              <url>https://www.drupal.org/node/2445967</url>
+              <name>VENDOR_ADVISORY</name>
+                                      
+            </reference>
+                                    
+            <reference>
+                                          
+              <source>af854a3a-2127-422b-91ae-364da2661108</source>
+              
+              <url>http://www.openwall.com/lists/oss-security/2015/04/25/6</url>
+                                      
+            </reference>
+                                    
+            <reference>
+                                          
+              <source>af854a3a-2127-422b-91ae-364da2661108</source>
+              
+              <url>http://www.securityfocus.com/bid/72959</url>
+                                      
+            </reference>
+                                    
+            <reference>
+                                          
+              <source>cve@mitre.org</source>
+              
+              <url>http://www.openwall.com/lists/oss-security/2015/04/25/6</url>
+                                      
+            </reference>
+                                    
+            <reference>
+                                          
+              <source>cve@mitre.org</source>
+              
+              <url>http://www.securityfocus.com/bid/72959</url>
+                                      
+            </reference>
+                                
+          </references>
+                              
+          <vulnerableSoftware>
+                                    
+            <software vulnerabilityIdMatched="true">cpe:2.3:a:finder_project:finder:*:*:*:*:*:drupal:*:*</software>
+                                
+          </vulnerableSoftware>
+                          
+        </vulnerability>
+                    
+      </vulnerabilities>
+              
+    </dependency>
+            
+    <dependency isVirtual="false">
+                  
+      <fileName>installed.json</fileName>
+                  
+      <filePath>/src/vendor/composer/installed.json</filePath>
+                  
+      <md5>92963e24917916c5df889be02f2dee0f</md5>
+                  
+      <sha1>c35cf4fc96c948c477f8c08cca01f66d47f41405</sha1>
+                  
+      <sha256>10e70da33ae5d839b9215e89f8a553334a7b8a58d6d4dc11199b0df177836ed0</sha256>
+                  
+      <evidenceCollected>
+                        
+        <evidence type="vendor" confidence="HIGH">
+                              
+          <source>file</source>
+                              
+          <name>name</name>
+                              
+          <value>installed</value>
+                          
+        </evidence>
+                        
+        <evidence type="product" confidence="HIGH">
+                              
+          <source>file</source>
+                              
+          <name>name</name>
+                              
+          <value>installed</value>
+                          
+        </evidence>
+                    
+      </evidenceCollected>
+              
+    </dependency>
+            
+    <dependency isVirtual="true">
+                  
+      <fileName>log:3.0.2</fileName>
+                  
+      <filePath>/src/composer.lock:psr/log/3.0.2</filePath>
+                  
+      <md5/>
+                  
+      <sha1/>
+                  
+      <sha256/>
+                  
+      <evidenceCollected>
+                        
+        <evidence type="vendor" confidence="HIGH">
+                              
+          <source>composer.lock</source>
+                              
+          <name>product</name>
+                              
+          <value>log</value>
+                          
+        </evidence>
+                        
+        <evidence type="vendor" confidence="HIGHEST">
+                              
+          <source>composer.lock</source>
+                              
+          <name>vendor</name>
+                              
+          <value>psr</value>
+                          
+        </evidence>
+                        
+        <evidence type="product" confidence="HIGHEST">
+                              
+          <source>composer.lock</source>
+                              
+          <name>product</name>
+                              
+          <value>log</value>
+                          
+        </evidence>
+                        
+        <evidence type="product" confidence="MEDIUM">
+                              
+          <source>composer.lock</source>
+                              
+          <name>vendor</name>
+                              
+          <value>psr</value>
+                          
+        </evidence>
+                        
+        <evidence type="version" confidence="HIGHEST">
+                              
+          <source>composer.lock</source>
+                              
+          <name>version</name>
+                              
+          <value>3.0.2</value>
+                          
+        </evidence>
+                    
+      </evidenceCollected>
+                  
+      <identifiers>
+                        
+        <package confidence="HIGHEST">
+                              
+          <id>pkg:composer/psr/log@3.0.2</id>
+                          
+        </package>
+                    
+      </identifiers>
+              
+    </dependency>
+            
+    <dependency isVirtual="true">
+                  
+      <fileName>polyfill-ctype:1.37.0</fileName>
+                  
+      <filePath>/src/composer.lock:symfony/polyfill-ctype/1.37.0</filePath>
+                  
+      <md5/>
+                  
+      <sha1/>
+                  
+      <sha256/>
+                  
+      <evidenceCollected>
+                        
+        <evidence type="vendor" confidence="HIGH">
+                              
+          <source>composer.lock</source>
+                              
+          <name>product</name>
+                              
+          <value>polyfill-ctype</value>
+                          
+        </evidence>
+                        
+        <evidence type="vendor" confidence="HIGHEST">
+                              
+          <source>composer.lock</source>
+                              
+          <name>vendor</name>
+                              
+          <value>symfony</value>
+                          
+        </evidence>
+                        
+        <evidence type="vendor" confidence="HIGHEST">
+                              
+          <source>hint analyzer</source>
+                              
+          <name>vendor</name>
+                              
+          <value>sensiolabs</value>
+                          
+        </evidence>
+                        
+        <evidence type="product" confidence="HIGHEST">
+                              
+          <source>composer.lock</source>
+                              
+          <name>product</name>
+                              
+          <value>polyfill-ctype</value>
+                          
+        </evidence>
+                        
+        <evidence type="product" confidence="MEDIUM">
+                              
+          <source>composer.lock</source>
+                              
+          <name>vendor</name>
+                              
+          <value>symfony</value>
+                          
+        </evidence>
+                        
+        <evidence type="version" confidence="HIGHEST">
+                              
+          <source>composer.lock</source>
+                              
+          <name>version</name>
+                              
+          <value>1.37.0</value>
+                          
+        </evidence>
+                    
+      </evidenceCollected>
+                  
+      <identifiers>
+                        
+        <package confidence="HIGHEST">
+                              
+          <id>pkg:composer/symfony/polyfill-ctype@1.37.0</id>
+                          
+        </package>
+                    
+      </identifiers>
+              
+    </dependency>
+            
+    <dependency isVirtual="true">
+                  
+      <fileName>swagger-php:4.11.1</fileName>
+                  
+      <filePath>/src/composer.lock:zircote/swagger-php/4.11.1</filePath>
+                  
+      <md5/>
+                  
+      <sha1/>
+                  
+      <sha256/>
+                  
+      <evidenceCollected>
+                        
+        <evidence type="vendor" confidence="HIGH">
+                              
+          <source>composer.lock</source>
+                              
+          <name>product</name>
+                              
+          <value>swagger-php</value>
+                          
+        </evidence>
+                        
+        <evidence type="vendor" confidence="HIGHEST">
+                              
+          <source>composer.lock</source>
+                              
+          <name>vendor</name>
+                              
+          <value>zircote</value>
+                          
+        </evidence>
+                        
+        <evidence type="product" confidence="HIGHEST">
+                              
+          <source>composer.lock</source>
+                              
+          <name>product</name>
+                              
+          <value>swagger-php</value>
+                          
+        </evidence>
+                        
+        <evidence type="product" confidence="MEDIUM">
+                              
+          <source>composer.lock</source>
+                              
+          <name>vendor</name>
+                              
+          <value>zircote</value>
+                          
+        </evidence>
+                        
+        <evidence type="version" confidence="HIGHEST">
+                              
+          <source>composer.lock</source>
+                              
+          <name>version</name>
+                              
+          <value>4.11.1</value>
+                          
+        </evidence>
+                    
+      </evidenceCollected>
+                  
+      <identifiers>
+                        
+        <package confidence="HIGHEST">
+                              
+          <id>pkg:composer/zircote/swagger-php@4.11.1</id>
+                          
+        </package>
+                    
+      </identifiers>
+              
+    </dependency>
+            
+    <dependency isVirtual="true">
+                  
+      <fileName>yaml:7.4.23</fileName>
+                  
+      <filePath>/src/composer.lock:symfony/yaml/7.4.23</filePath>
+                  
+      <md5/>
+                  
+      <sha1/>
+                  
+      <sha256/>
+                  
+      <evidenceCollected>
+                        
+        <evidence type="vendor" confidence="HIGH">
+                              
+          <source>composer.lock</source>
+                              
+          <name>product</name>
+                              
+          <value>yaml</value>
+                          
+        </evidence>
+                        
+        <evidence type="vendor" confidence="HIGHEST">
+                              
+          <source>composer.lock</source>
+                              
+          <name>vendor</name>
+                              
+          <value>symfony</value>
+                          
+        </evidence>
+                        
+        <evidence type="vendor" confidence="HIGHEST">
+                              
+          <source>hint analyzer</source>
+                              
+          <name>vendor</name>
+                              
+          <value>sensiolabs</value>
+                          
+        </evidence>
+                        
+        <evidence type="product" confidence="HIGHEST">
+                              
+          <source>composer.lock</source>
+                              
+          <name>product</name>
+                              
+          <value>yaml</value>
+                          
+        </evidence>
+                        
+        <evidence type="product" confidence="MEDIUM">
+                              
+          <source>composer.lock</source>
+                              
+          <name>vendor</name>
+                              
+          <value>symfony</value>
+                          
+        </evidence>
+                        
+        <evidence type="version" confidence="HIGHEST">
+                              
+          <source>composer.lock</source>
+                              
+          <name>version</name>
+                              
+          <value>7.4.23</value>
+                          
+        </evidence>
+                    
+      </evidenceCollected>
+                  
+      <identifiers>
+                        
+        <package confidence="HIGHEST">
+                              
+          <id>pkg:composer/symfony/yaml@7.4.23</id>
+                          
+        </package>
+                        
+        <vulnerabilityIds confidence="HIGH">
+                              
+          <id>cpe:2.3:a:yaml_project:yaml:7.4.23:*:*:*:*:*:*:*</id>
+                              
+          <url>https://nvd.nist.gov/vuln/search#/nvd/home?sortOrder=3&amp;sortDirection=2&amp;cpeFilterMode=applicability&amp;resultType=records&amp;cpeName=cpe%3A2.3%3Aa%3Ayaml_project%3Ayaml%3A7.4.23%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A</url>
+                          
+        </vulnerabilityIds>
+                    
+      </identifiers>
+              
+    </dependency>
+        
+  </dependencies>
+  
+</analysis>

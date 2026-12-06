@@ -1,0 +1,9 @@
+Підключення до Ethereum RPC успішне
+Chain ID: 1337
+Адреса відправника: 0xAC7e1F084433bff4D765e5D55C04274a189382A9
+Баланс відправника: 100.000000 ETH
+Поріг підтверджень (варіант 8): 3
+HTTP API запущено на http://localhost:8080
+POST /api/transactions
+GET  /api/transactions/{hash}
+2026/11/28 18:50:39 submitted 0x02044194bb1c6310cadb5cc18175956eb2ce19d0a5f256c4c01ef3dd7b33f799 nonce=0 to=0x70997970C51812dc3A010C7d01b50e0d17dc79C8 value=10000000000000000 wei

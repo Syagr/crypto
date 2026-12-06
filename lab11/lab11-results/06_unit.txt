@@ -1,0 +1,4 @@
+2026-11-23T20:57:53+02:00 lab9 systemd[1]: Started lab-endpoint-process.service - /usr/bin/bash -lc "id; uname -a".
+2026-11-23T20:57:53+02:00 lab9 bash[2040]: uid=0(root) gid=0(root) groups=0(root)
+2026-11-23T20:57:53+02:00 lab9 bash[2035]: Linux lab9 6.8.0-147-generic #147-Ubuntu SMP PREEMPT_DYNAMIC Thu Sep 24 11:39:52 UTC 2026 aarch64 aarch64 aarch64 GNU/Linux
+2026-11-23T20:57:53+02:00 lab9 systemd[1]: lab-endpoint-process.service: Deactivated successfully.

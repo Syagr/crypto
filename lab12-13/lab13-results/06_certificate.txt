@@ -1,0 +1,9 @@
+subject=CN=dut.edu.ua
+issuer=C=US, O=Let's Encrypt, CN=YR2
+notBefore=Sep 10 08:25:12 2026 GMT
+notAfter=Dec  9 08:25:11 2026 GMT
+X509v3 Subject Alternative Name: 
+    DNS:duikt.edu.ua, DNS:dut.edu.ua, DNS:www.duikt.edu.ua, DNS:www.dut.edu.ua
+New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+Protocol: TLSv1.3
+Verify return code: 0 (ok)

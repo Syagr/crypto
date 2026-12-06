@@ -1,0 +1,24 @@
+Compiling 27 files with Solc 0.8.20
+Solc 0.8.20 finished in 641.97ms
+Compiler run successful!
+
+Ran 2 tests for test/VaultTest.t.sol:VaultTest
+[PASS] testReentrancyAttack() (gas: 100936)
+[PASS] testSecureVault() (gas: 69744)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 8.54ms (2.08ms CPU time)
+
+Ran 6 tests for test/DistributionTest.t.sol:DistributionTest
+[PASS] test_Pull_NoDoubleWithdraw() (gas: 148500)
+[PASS] test_Pull_OthersWithdrawDespiteRejectingRecipient() (gas: 278476)
+[PASS] test_Pull_RevertWhen_ValueMismatch() (gas: 68046)
+[PASS] test_Push_DistributesWhenAllAccept() (gas: 295989)
+[PASS] test_Push_DoS_ByRejectingRecipient() (gas: 370076)
+[PASS] test_Push_GasGrowsWithRecipients() (gas: 17816705)
+Logs:
+  recipients: 10 gas used by distribute(): 480593
+  recipients: 50 gas used by distribute(): 2295233
+  recipients: 100 gas used by distribute(): 4563533
+
+Suite result: ok. 6 passed; 0 failed; 0 skipped; finished in 12.69ms (11.39ms CPU time)
+
+Ran 2 test suites in 19.26ms (21.23ms CPU time): 8 tests passed, 0 failed, 0 skipped (8 total tests)

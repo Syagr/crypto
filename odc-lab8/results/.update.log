@@ -1,0 +1,268 @@
+[INFO] Checking for updates
+[INFO] NVD API has 430,816 records in this update
+[INFO] Downloaded 10,000/430,816 (2%)
+[INFO] Downloaded 20,000/430,816 (5%)
+[INFO] Downloaded 30,000/430,816 (7%)
+[INFO] Downloaded 40,000/430,816 (9%)
+[INFO] Downloaded 50,000/430,816 (12%)
+[INFO] Downloaded 60,000/430,816 (14%)
+[INFO] Downloaded 70,000/430,816 (16%)
+[INFO] Downloaded 80,000/430,816 (19%)
+[INFO] Downloaded 90,000/430,816 (21%)
+[INFO] Downloaded 100,000/430,816 (23%)
+[INFO] Downloaded 110,000/430,816 (26%)
+[INFO] Downloaded 120,000/430,816 (28%)
+[INFO] Downloaded 130,000/430,816 (30%)
+[INFO] Downloaded 140,000/430,816 (32%)
+[INFO] Downloaded 150,000/430,816 (35%)
+[INFO] Downloaded 160,000/430,816 (37%)
+[INFO] Downloaded 170,000/430,816 (39%)
+[INFO] Downloaded 180,000/430,816 (42%)
+[INFO] Downloaded 190,000/430,816 (44%)
+[INFO] Downloaded 200,000/430,816 (46%)
+[INFO] Downloaded 210,000/430,816 (49%)
+[INFO] Downloaded 220,000/430,816 (51%)
+[INFO] Downloaded 230,000/430,816 (53%)
+[INFO] Downloaded 240,000/430,816 (56%)
+[INFO] Downloaded 250,000/430,816 (58%)
+[INFO] Downloaded 260,000/430,816 (60%)
+[INFO] Downloaded 270,000/430,816 (63%)
+[INFO] Downloaded 280,000/430,816 (65%)
+[INFO] Downloaded 290,000/430,816 (67%)
+[INFO] Downloaded 300,000/430,816 (70%)
+[INFO] Downloaded 310,000/430,816 (72%)
+[INFO] Downloaded 320,000/430,816 (74%)
+[INFO] Downloaded 330,000/430,816 (77%)
+[INFO] Downloaded 340,000/430,816 (79%)
+[INFO] Downloaded 350,000/430,816 (81%)
+[INFO] Downloaded 360,000/430,816 (84%)
+[INFO] Downloaded 370,000/430,816 (86%)
+[INFO] Downloaded 380,000/430,816 (88%)
+[INFO] Downloaded 390,000/430,816 (91%)
+[INFO] Downloaded 400,000/430,816 (93%)
+[INFO] Downloaded 410,000/430,816 (95%)
+[INFO] Downloaded 420,000/430,816 (97%)
+[INFO] Downloaded 430,000/430,816 (100%)
+[INFO] Downloaded 430,816/430,816 (100%)
+[INFO] Completed processing batch 1/216 (0%) in 594ms
+[INFO] Completed processing batch 2/216 (1%) in 436ms
+[INFO] Completed processing batch 3/216 (1%) in 372ms
+[INFO] Completed processing batch 4/216 (2%) in 356ms
+[INFO] Completed processing batch 5/216 (2%) in 467ms
+[INFO] Completed processing batch 6/216 (3%) in 471ms
+[INFO] Completed processing batch 7/216 (3%) in 403ms
+[INFO] Completed processing batch 8/216 (4%) in 399ms
+[INFO] Completed processing batch 9/216 (4%) in 405ms
+[INFO] Completed processing batch 10/216 (5%) in 424ms
+[INFO] Completed processing batch 11/216 (5%) in 366ms
+[INFO] Completed processing batch 12/216 (6%) in 438ms
+[INFO] Completed processing batch 13/216 (6%) in 377ms
+[INFO] Completed processing batch 14/216 (6%) in 392ms
+[INFO] Completed processing batch 15/216 (7%) in 414ms
+[INFO] Completed processing batch 16/216 (7%) in 490ms
+[INFO] Completed processing batch 17/216 (8%) in 520ms
+[INFO] Completed processing batch 18/216 (8%) in 474ms
+[INFO] Completed processing batch 19/216 (9%) in 661ms
+[INFO] Completed processing batch 20/216 (9%) in 891ms
+[INFO] Completed processing batch 21/216 (10%) in 792ms
+[INFO] Completed processing batch 22/216 (10%) in 654ms
+[INFO] Completed processing batch 23/216 (11%) in 1,129ms
+[INFO] Completed processing batch 24/216 (11%) in 925ms
+[INFO] Completed processing batch 25/216 (12%) in 776ms
+[INFO] Completed processing batch 26/216 (12%) in 895ms
+[INFO] Completed processing batch 27/216 (13%) in 858ms
+[INFO] Completed processing batch 28/216 (13%) in 891ms
+[INFO] Completed processing batch 29/216 (13%) in 737ms
+[INFO] Completed processing batch 30/216 (14%) in 676ms
+[INFO] Completed processing batch 31/216 (14%) in 629ms
+[INFO] Completed processing batch 32/216 (15%) in 549ms
+[INFO] Completed processing batch 33/216 (15%) in 454ms
+[INFO] Completed processing batch 34/216 (16%) in 437ms
+[INFO] Completed processing batch 35/216 (16%) in 545ms
+[INFO] Completed processing batch 36/216 (17%) in 460ms
+[INFO] Completed processing batch 37/216 (17%) in 361ms
+[INFO] Completed processing batch 38/216 (18%) in 508ms
+[INFO] Completed processing batch 39/216 (18%) in 400ms
+[INFO] Completed processing batch 40/216 (19%) in 355ms
+[INFO] Completed processing batch 41/216 (19%) in 395ms
+[INFO] Completed processing batch 42/216 (19%) in 300ms
+[INFO] Completed processing batch 43/216 (20%) in 350ms
+[INFO] Completed processing batch 44/216 (20%) in 84ms
+[INFO] Completed processing batch 45/216 (21%) in 103ms
+[INFO] Completed processing batch 46/216 (21%) in 436ms
+[INFO] Completed processing batch 47/216 (22%) in 482ms
+[INFO] Completed processing batch 48/216 (22%) in 393ms
+[INFO] Completed processing batch 49/216 (23%) in 347ms
+[INFO] Completed processing batch 50/216 (23%) in 322ms
+[INFO] Completed processing batch 51/216 (24%) in 298ms
+[INFO] Completed processing batch 52/216 (24%) in 189ms
+[INFO] Completed processing batch 53/216 (25%) in 384ms
+[INFO] Completed processing batch 54/216 (25%) in 367ms
+[INFO] Completed processing batch 55/216 (25%) in 346ms
+[INFO] Completed processing batch 56/216 (26%) in 305ms
+[INFO] Completed processing batch 57/216 (26%) in 354ms
+[INFO] Completed processing batch 58/216 (27%) in 289ms
+[INFO] Completed processing batch 59/216 (27%) in 285ms
+[INFO] Completed processing batch 60/216 (28%) in 526ms
+[INFO] Completed processing batch 61/216 (28%) in 294ms
+[INFO] Completed processing batch 62/216 (29%) in 343ms
+[INFO] Completed processing batch 63/216 (29%) in 292ms
+[INFO] Completed processing batch 64/216 (30%) in 285ms
+[INFO] Completed processing batch 65/216 (30%) in 275ms
+[INFO] Completed processing batch 66/216 (31%) in 255ms
+[INFO] Completed processing batch 67/216 (31%) in 266ms
+[INFO] Completed processing batch 68/216 (31%) in 233ms
+[INFO] Completed processing batch 69/216 (32%) in 263ms
+[INFO] Completed processing batch 70/216 (32%) in 377ms
+[INFO] Completed processing batch 71/216 (33%) in 328ms
+[INFO] Completed processing batch 72/216 (33%) in 291ms
+[INFO] Completed processing batch 73/216 (34%) in 274ms
+[INFO] Completed processing batch 74/216 (34%) in 298ms
+[INFO] Completed processing batch 75/216 (35%) in 235ms
+[INFO] Completed processing batch 76/216 (35%) in 400ms
+[INFO] Completed processing batch 77/216 (36%) in 272ms
+[INFO] Completed processing batch 78/216 (36%) in 281ms
+[INFO] Completed processing batch 79/216 (37%) in 362ms
+[INFO] Completed processing batch 80/216 (37%) in 366ms
+[INFO] Completed processing batch 81/216 (38%) in 288ms
+[INFO] Completed processing batch 82/216 (38%) in 306ms
+[INFO] Completed processing batch 83/216 (38%) in 236ms
+[INFO] Completed processing batch 84/216 (39%) in 301ms
+[INFO] Completed processing batch 85/216 (39%) in 229ms
+[INFO] Completed processing batch 86/216 (40%) in 272ms
+[INFO] Completed processing batch 87/216 (40%) in 281ms
+[INFO] Completed processing batch 88/216 (41%) in 383ms
+[INFO] Completed processing batch 89/216 (41%) in 268ms
+[INFO] Completed processing batch 90/216 (42%) in 303ms
+[INFO] Completed processing batch 91/216 (42%) in 281ms
+[INFO] Completed processing batch 92/216 (43%) in 278ms
+[INFO] Completed processing batch 93/216 (43%) in 350ms
+[INFO] Completed processing batch 94/216 (44%) in 270ms
+[INFO] Completed processing batch 95/216 (44%) in 248ms
+[INFO] Completed processing batch 96/216 (44%) in 246ms
+[INFO] Completed processing batch 97/216 (45%) in 344ms
+[INFO] Completed processing batch 98/216 (45%) in 283ms
+[INFO] Completed processing batch 99/216 (46%) in 249ms
+[INFO] Completed processing batch 100/216 (46%) in 291ms
+[INFO] Completed processing batch 101/216 (47%) in 227ms
+[INFO] Completed processing batch 102/216 (47%) in 210ms
+[INFO] Completed processing batch 103/216 (48%) in 213ms
+[INFO] Completed processing batch 104/216 (48%) in 268ms
+[INFO] Completed processing batch 105/216 (49%) in 198ms
+[INFO] Completed processing batch 106/216 (49%) in 214ms
+[INFO] Completed processing batch 107/216 (50%) in 260ms
+[INFO] Completed processing batch 108/216 (50%) in 205ms
+[INFO] Completed processing batch 109/216 (50%) in 436ms
+[INFO] Completed processing batch 110/216 (51%) in 285ms
+[INFO] Completed processing batch 111/216 (51%) in 329ms
+[INFO] Completed processing batch 112/216 (52%) in 273ms
+[INFO] Completed processing batch 113/216 (52%) in 221ms
+[INFO] Completed processing batch 114/216 (53%) in 254ms
+[INFO] Completed processing batch 115/216 (53%) in 285ms
+[INFO] Completed processing batch 116/216 (54%) in 313ms
+[INFO] Completed processing batch 117/216 (54%) in 243ms
+[INFO] Completed processing batch 118/216 (55%) in 223ms
+[INFO] Completed processing batch 119/216 (55%) in 257ms
+[INFO] Completed processing batch 120/216 (56%) in 246ms
+[INFO] Completed processing batch 121/216 (56%) in 240ms
+[INFO] Completed processing batch 122/216 (56%) in 184ms
+[INFO] Completed processing batch 123/216 (57%) in 206ms
+[INFO] Completed processing batch 124/216 (57%) in 138ms
+[INFO] Completed processing batch 125/216 (58%) in 136ms
+[INFO] Completed processing batch 126/216 (58%) in 190ms
+[INFO] Completed processing batch 127/216 (59%) in 262ms
+[INFO] Completed processing batch 128/216 (59%) in 278ms
+[INFO] Completed processing batch 129/216 (60%) in 284ms
+[INFO] Completed processing batch 130/216 (60%) in 256ms
+[INFO] Completed processing batch 131/216 (61%) in 253ms
+[INFO] Completed processing batch 132/216 (61%) in 230ms
+[INFO] Completed processing batch 133/216 (62%) in 225ms
+[INFO] Completed processing batch 134/216 (62%) in 214ms
+[INFO] Completed processing batch 135/216 (63%) in 173ms
+[INFO] Completed processing batch 136/216 (63%) in 161ms
+[INFO] Completed processing batch 137/216 (63%) in 125ms
+[INFO] Completed processing batch 138/216 (64%) in 136ms
+[INFO] Completed processing batch 139/216 (64%) in 130ms
+[INFO] Completed processing batch 140/216 (65%) in 189ms
+[INFO] Completed processing batch 141/216 (65%) in 192ms
+[INFO] Completed processing batch 142/216 (66%) in 148ms
+[INFO] Completed processing batch 143/216 (66%) in 206ms
+[INFO] Completed processing batch 144/216 (67%) in 150ms
+[INFO] Completed processing batch 145/216 (67%) in 203ms
+[INFO] Completed processing batch 146/216 (68%) in 233ms
+[INFO] Completed processing batch 147/216 (68%) in 221ms
+[INFO] Completed processing batch 148/216 (69%) in 212ms
+[INFO] Completed processing batch 149/216 (69%) in 195ms
+[INFO] Completed processing batch 150/216 (69%) in 157ms
+[INFO] Completed processing batch 151/216 (70%) in 182ms
+[INFO] Completed processing batch 152/216 (70%) in 155ms
+[INFO] Completed processing batch 153/216 (71%) in 195ms
+[INFO] Completed processing batch 154/216 (71%) in 163ms
+[INFO] Completed processing batch 155/216 (72%) in 129ms
+[INFO] Completed processing batch 156/216 (72%) in 128ms
+[INFO] Completed processing batch 157/216 (73%) in 165ms
+[INFO] Completed processing batch 158/216 (73%) in 141ms
+[INFO] Completed processing batch 159/216 (74%) in 154ms
+[INFO] Completed processing batch 160/216 (74%) in 174ms
+[INFO] Completed processing batch 161/216 (75%) in 127ms
+[INFO] Completed processing batch 162/216 (75%) in 272ms
+[INFO] Completed processing batch 163/216 (75%) in 93ms
+[INFO] Completed processing batch 164/216 (76%) in 252ms
+[INFO] Completed processing batch 165/216 (76%) in 137ms
+[INFO] Completed processing batch 166/216 (77%) in 177ms
+[INFO] Completed processing batch 167/216 (77%) in 145ms
+[INFO] Completed processing batch 168/216 (78%) in 347ms
+[INFO] Completed processing batch 169/216 (78%) in 284ms
+[INFO] Completed processing batch 170/216 (79%) in 245ms
+[INFO] Completed processing batch 171/216 (79%) in 251ms
+[INFO] Completed processing batch 172/216 (80%) in 190ms
+[INFO] Completed processing batch 173/216 (80%) in 161ms
+[INFO] Completed processing batch 174/216 (81%) in 125ms
+[INFO] Completed processing batch 175/216 (81%) in 142ms
+[INFO] Completed processing batch 176/216 (81%) in 248ms
+[INFO] Completed processing batch 177/216 (82%) in 108ms
+[INFO] Completed processing batch 178/216 (82%) in 119ms
+[INFO] Completed processing batch 179/216 (83%) in 155ms
+[INFO] Completed processing batch 180/216 (83%) in 116ms
+[INFO] Completed processing batch 181/216 (84%) in 122ms
+[INFO] Completed processing batch 182/216 (84%) in 104ms
+[INFO] Completed processing batch 183/216 (85%) in 133ms
+[INFO] Completed processing batch 184/216 (85%) in 138ms
+[INFO] Completed processing batch 185/216 (86%) in 125ms
+[INFO] Completed processing batch 186/216 (86%) in 94ms
+[INFO] Completed processing batch 187/216 (87%) in 88ms
+[INFO] Completed processing batch 188/216 (87%) in 103ms
+[INFO] Completed processing batch 189/216 (88%) in 93ms
+[INFO] Completed processing batch 190/216 (88%) in 141ms
+[INFO] Completed processing batch 191/216 (88%) in 117ms
+[INFO] Completed processing batch 192/216 (89%) in 127ms
+[INFO] Completed processing batch 193/216 (89%) in 79ms
+[INFO] Completed processing batch 194/216 (90%) in 92ms
+[INFO] Completed processing batch 195/216 (90%) in 128ms
+[INFO] Completed processing batch 196/216 (91%) in 61ms
+[INFO] Completed processing batch 197/216 (91%) in 110ms
+[INFO] Completed processing batch 198/216 (92%) in 57ms
+[INFO] Completed processing batch 199/216 (92%) in 78ms
+[INFO] Completed processing batch 200/216 (93%) in 84ms
+[INFO] Completed processing batch 201/216 (93%) in 80ms
+[INFO] Completed processing batch 202/216 (94%) in 83ms
+[INFO] Completed processing batch 203/216 (94%) in 52ms
+[INFO] Completed processing batch 204/216 (94%) in 103ms
+[INFO] Completed processing batch 205/216 (95%) in 94ms
+[INFO] Completed processing batch 206/216 (95%) in 102ms
+[INFO] Completed processing batch 207/216 (96%) in 67ms
+[INFO] Completed processing batch 208/216 (96%) in 57ms
+[INFO] Completed processing batch 209/216 (97%) in 56ms
+[INFO] Completed processing batch 210/216 (97%) in 59ms
+[INFO] Completed processing batch 211/216 (98%) in 50ms
+[INFO] Completed processing batch 212/216 (98%) in 51ms
+[INFO] Completed processing batch 213/216 (99%) in 46ms
+[INFO] Completed processing batch 214/216 (99%) in 45ms
+[INFO] Completed processing batch 215/216 (100%) in 70ms
+[INFO] Completed processing batch 216/216 (100%) in 18ms
+[INFO] Should skip RetireJSDataSource update since last update was within period PT24H.
+[INFO] Should skip HostedSuppressionsDataSource update since last update was within period PT2H.
+[INFO] Skipping Known Exploited Vulnerabilities update check since last check was within 24 hours.
+[INFO] Begin database defrag
+[INFO] End database defrag (2876 ms)
+[INFO] Check for updates complete (196104 ms)

@@ -1,0 +1,11 @@
+NAMES          IMAGE                STATUS
+lab-postgres   postgres:16-alpine   Up Less than a second
+lab-redis      redis:7-alpine       Up Less than a second
+lab-apache     httpd:2.4-alpine     Up Less than a second
+lab-nginx      nginx:alpine         Up 3 seconds
+lab-apache  172.28.0.20/24
+lab-postgres  172.28.0.40/24
+lab-redis  172.28.0.30/24
+lab-nginx  172.28.0.10/24
+
+Gateway: 172.28.0.1

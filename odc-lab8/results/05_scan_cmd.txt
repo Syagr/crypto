@@ -1,0 +1,1 @@
+docker run --rm -v "$(pwd):/src" -v "$ODC_DATA:/usr/share/dependency-check/data" -v "$ODC_REPORT:/report" owasp/dependency-check:13.0.0 --scan /src --project "WebGoat-v2026.5" --format ALL --prettyPrint --out /report --nvdApiKey "$NVD_API_KEY"

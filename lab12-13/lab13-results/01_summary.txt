@@ -1,0 +1,5 @@
+final_url=https://duikt.edu.ua/
+http_code=200
+http_version=2
+redirects=0
+remote_ip=86.111.90.254

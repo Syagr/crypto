@@ -1,0 +1,51 @@
+Compiling 27 files with Solc 0.8.20
+Solc 0.8.20 finished in 691.76ms
+Compiler run successful!
+warning[arbitrary-send-eth]: ETH is sent to a user-controlled destination; restrict the destination or the caller
+   ╭▸ src/ReentrancyAttacker.sol:19:9
+   │
+19 │         vault.deposit{value: msg.value}();
+   │         ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ╰ help: https://getfoundry.sh/forge/linting/arbitrary-send-eth
+
+warning[reentrancy-eth]: uncapped ETH transfer can be reentered before `balances` is updated
+   ╭▸ src/VulnerableVault.sol:20:28
+   │
+20 │         (bool success, ) = msg.sender.call{value: amount}("");
+   │                            ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ╰ help: https://getfoundry.sh/forge/linting/reentrancy-eth
+
+warning[require-revert-in-loop]: `require` or `revert` inside a loop
+   ╭▸ src/DistributionManagerPull.sol:31:13
+   │
+31 │             require(recipients[i] != address(0), "Zero address");
+   │             ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ╰ help: https://getfoundry.sh/forge/linting/require-revert-in-loop
+
+warning[reentrancy-eth]: uncapped ETH transfer can be reentered before `recipients` is updated
+   ╭▸ src/DistributionManager.sol:42:32
+   │
+42 │             (bool success, ) = recipient.call{value: amount}("");
+   │                                ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ╰ help: https://getfoundry.sh/forge/linting/reentrancy-eth
+
+warning[calls-loop]: external call inside a loop
+   ╭▸ src/DistributionManager.sol:42:32
+   │
+42 │             (bool success, ) = recipient.call{value: amount}("");
+   │                                ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ╰ help: https://getfoundry.sh/forge/linting/calls-loop
+
+warning[require-revert-in-loop]: `require` or `revert` inside a loop
+   ╭▸ src/DistributionManager.sol:43:13
+   │
+43 │             require(success, "Transfer failed");
+   │             ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   │
+   ╰ help: https://getfoundry.sh/forge/linting/require-revert-in-loop
+

@@ -1,0 +1,3 @@
+go version go1.27.1 darwin/arm64
+forge Version: 1.8.6
+anvil Version: 1.8.6

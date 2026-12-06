@@ -1,0 +1,5 @@
+HEAD detached at 7e198f3
+nothing to commit, working tree clean
+tag: v2026.5
+commit: 7e198f39189f33e1912f7cbb60e24e42635ca06a
+71:    <commons-collections.version>3.2.1</commons-collections.version>

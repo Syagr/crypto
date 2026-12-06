@@ -1,0 +1,6 @@
+=============== Nov 26, 2026 (EET) ===============
+09:47:08.401726 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+09:47:08.414172 db@open opening
+09:47:08.415239 version@stat F·[] S·0B[] Sc·[]
+09:47:08.423175 db@janitor F·2 G·0
+09:47:08.423192 db@open done T·9.006208ms

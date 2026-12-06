@@ -1,0 +1,15 @@
+Етап A (усі вузли працюють): Node1=2 Node2=2 Node3=2
+Етап B (Node1 зупинено 16 с тому): Node1=зупинено Node2=1 Node3=1
+  Підключені до Node 2:
+d02f3713ebf0... 127.0.0.1:64720 inbound=true
+  Підключені до Node 3:
+a7e272d37a6a... 127.0.0.1:30304 inbound=false
+  Взаємодія Node2/Node3: blockNumber Node2=0 Node3=0, genesis збігається: так
+  RPC Node2 balance: 100.000000000000000000 ETH, RPC Node3 balance: 100.000000000000000000 ETH
+Етап C (Node1 перезапущено, 127 с до відновлення): Node1=0 Node2=1 Node3=1
+  Node ID Node1 до:    972373a13fcb7d25e4a2e8b712122870...
+  Node ID Node1 після: 972373a13fcb7d25e4a2e8b712122870...  (не змінився)
+  Підключені до Node 1:
+
+Етап D (Node1 зупинено, Node3 перезапущено лише з bootnode=Node1): Node2=1 Node3=1
+Етап D (після запуску Node1): Node1=0 Node2=1 Node3=1

@@ -1,0 +1,9 @@
+--- node1
+INFO [11-12|20:06:09.471] Writing custom genesis block
+INFO [11-12|20:06:09.472] Successfully wrote genesis state         database=chaindata hash=a10b4d..af7d95
+--- node2
+INFO [11-12|20:06:09.778] Writing custom genesis block
+INFO [11-12|20:06:09.778] Successfully wrote genesis state         database=chaindata hash=a10b4d..af7d95
+--- node3
+INFO [11-12|20:06:10.079] Writing custom genesis block
+INFO [11-12|20:06:10.079] Successfully wrote genesis state         database=chaindata hash=a10b4d..af7d95

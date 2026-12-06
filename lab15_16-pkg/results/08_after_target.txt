@@ -1,0 +1,4 @@
+'forge clean' running (wd: /Users/syagr/IT/crypto/lab15_16-pkg/secure_check)
+'forge config --json' running
+'forge build --build-info --deny never --skip ./test/** ./script/** --force' running (wd: /Users/syagr/IT/crypto/lab15_16-pkg/secure_check)
+INFO:Slither:. analyzed (2 contracts with 2 detectors), 0 result(s) found

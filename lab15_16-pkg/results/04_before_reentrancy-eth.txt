@@ -1,0 +1,31 @@
+'forge clean' running (wd: /Users/syagr/IT/crypto/lab15_16-pkg/lab15_16)
+'forge config --json' running
+'forge build --build-info --deny never --skip ./test/** ./script/** --force' running (wd: /Users/syagr/IT/crypto/lab15_16-pkg/lab15_16)
+INFO:Detectors:
+Detector: reentrancy-eth
+Reentrancy in DistributionManager.distribute() (src/DistributionManager.sol#37-46):
+	External calls:
+	- (success,None) = recipient.call{value: amount}() (src/DistributionManager.sol#42)
+	State variables written after the call(s):
+	- delete recipients (src/DistributionManager.sol#45)
+	DistributionManager.recipients (src/DistributionManager.sol#9) can be used in cross function reentrancies:
+	- DistributionManager.addRecipient(address,uint256) (src/DistributionManager.sol#24-31)
+	- DistributionManager.distribute() (src/DistributionManager.sol#37-46)
+	- DistributionManager.recipientCount() (src/DistributionManager.sol#48-50)
+	- DistributionManager.recipients (src/DistributionManager.sol#9)
+	- shares[recipient] = 0 (src/DistributionManager.sol#41)
+	DistributionManager.shares (src/DistributionManager.sol#10) can be used in cross function reentrancies:
+	- DistributionManager.addRecipient(address,uint256) (src/DistributionManager.sol#24-31)
+	- DistributionManager.distribute() (src/DistributionManager.sol#37-46)
+	- DistributionManager.shares (src/DistributionManager.sol#10)
+Reentrancy in VulnerableVault.withdraw() (src/VulnerableVault.sol#14-25):
+	External calls:
+	- (success,None) = msg.sender.call{value: amount}() (src/VulnerableVault.sol#20)
+	State variables written after the call(s):
+	- balances[msg.sender] = 0 (src/VulnerableVault.sol#24)
+	VulnerableVault.balances (src/VulnerableVault.sol#5) can be used in cross function reentrancies:
+	- VulnerableVault.balances (src/VulnerableVault.sol#5)
+	- VulnerableVault.deposit() (src/VulnerableVault.sol#8-11)
+	- VulnerableVault.withdraw() (src/VulnerableVault.sol#14-25)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#reentrancy-vulnerabilities-1
+INFO:Slither:. analyzed (8 contracts with 1 detectors), 2 result(s) found

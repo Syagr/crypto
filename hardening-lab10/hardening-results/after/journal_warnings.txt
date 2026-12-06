@@ -1,0 +1,6 @@
+Nov 23 20:51:32 lab9 kernel: KASLR disabled due to lack of seed
+Nov 23 20:51:32 lab9 kernel: device-mapper: core: CONFIG_IMA_DISABLE_HTABLE is disabled. Duplicate IMA measurements will not be recorded in the IMA log.
+Nov 23 20:51:32 lab9 kernel: sd 0:0:0:0: Power-on or device reset occurred
+Nov 23 20:51:35 lab9 (cron)[650]: cron.service: Referenced but unset environment variable evaluates to an empty string: EXTRA_OPTS
+Nov 23 20:51:35 lab9 kernel: kauditd_printk_skb: 108 callbacks suppressed
+Nov 23 20:51:38 lab9 kernel: [UFW BLOCK] IN=enp0s1 OUT= MAC=52:54:00:db:9f:08:5e:e9:1e:b7:06:64:08:00 SRC=185.125.190.105 DST=192.168.252.2 LEN=76 TOS=0x00 PREC=0x00 TTL=52 ID=25800 PROTO=TCP SPT=443 DPT=52948 WINDOW=503 RES=0x00 ACK PSH URGP=0 

@@ -1,0 +1,10 @@
+$ nmap -n --reason 172.28.0.10
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-11-27 12:35 UTC
+Nmap scan report for 172.28.0.10
+Host is up, received arp-response (0.0000040s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE REASON
+80/tcp open  http    syn-ack ttl 64
+MAC Address: 3A:08:0E:62:5C:B7 (Unknown)
+
+Nmap done: 1 IP address (1 host up) scanned in 0.12 seconds

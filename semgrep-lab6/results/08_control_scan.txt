@@ -1,0 +1,156 @@
+               
+               
+┌─────────────┐
+│ Scan Status │
+└─────────────┘
+  Scanning 12 files tracked by git with 1110 Code rules:
+                                                                                                                        
+  Language      Rules   Files          Origin      Rules                                                                
+ ─────────────────────────────        ───────────────────                                                               
+  <multilang>      62      12          Community    1110                                                                
+  js              154       2                                                                                           
+  go               87       2                                                                                           
+  solidity         50       1                                                                                           
+  html              1       1                                                                                           
+                                                                                                                        
+                    
+                    
+┌──────────────────┐
+│ 17 Code Findings │
+└──────────────────┘
+                            
+    /src/frontend/index.html
+    ❯❱ html.security.audit.missing-integrity.missing-integrity
+          ❰❰ Blocking ❱❱
+          This tag is missing an 'integrity' subresource integrity attribute. The 'integrity' attribute allows
+          for the browser to verify that externally hosted files (for example from a CDN) are delivered       
+          without unexpected manipulation. Without this attribute, if an attacker can modify the externally   
+          hosted resource, this could lead to XSS and other types of attacks. To prevent this, include the    
+          base64-encoded cryptographic hash of the resource (file) you’re telling the browser to fetch in the 
+          'integrity' attribute for all externally hosted files.                                              
+          Details: https://sg.run/krXA                                                                        
+                                                                                                              
+           98┆ <script                                                                               
+               src="https://cdnjs.cloudflare.com/ajax/libs/ethers/6.13.4/ethers.umd.min.js"></script>
+                            
+    /src/src/ArtRegistry.sol
+     ❱ solidity.performance.use-custom-error-not-require.use-custom-error-not-require
+          ❰❰ Blocking ❱❱
+          Consider using custom errors as they are more gas efficient while allowing developers  to describe
+          the error in detail using NatSpec.                                                                
+          Details: https://sg.run/ej3L                                                                      
+                                                                                                            
+           38┆ require(_id > 0 && _id <= artworksCount, "Artwork does not exist");
+   
+     ❱ solidity.performance.use-multiple-require.use-multiple-require
+          ❰❰ Blocking ❱❱
+          Using multiple require statements is cheaper than using && multiple check combinations.  There are
+          more advantages, such as easier to read code and better coverage reports.                         
+          Details: https://sg.run/vGA0                                                                      
+                                                                                                            
+           38┆ require(_id > 0 && _id <= artworksCount, "Artwork does not exist");
+   
+     ❱ solidity.performance.use-custom-error-not-require.use-custom-error-not-require
+          ❰❰ Blocking ❱❱
+          Consider using custom errors as they are more gas efficient while allowing developers  to describe
+          the error in detail using NatSpec.                                                                
+          Details: https://sg.run/ej3L                                                                      
+                                                                                                            
+           43┆ require(artworks[_id].owner == msg.sender, "Only owner can perform this action");
+   
+     ❱ solidity.performance.use-short-revert-string.use-short-revert-string
+          ❰❰ Blocking ❱❱
+          Shortening revert strings to fit in 32 bytes will decrease gas costs for deployment and  gas costs
+          when the revert condition has been met.                                                           
+          Details: https://sg.run/E9LB                                                                      
+                                                                                                            
+           43┆ require(artworks[_id].owner == msg.sender, "Only owner can perform this action");
+   
+     ❱ solidity.performance.use-custom-error-not-require.use-custom-error-not-require
+          ❰❰ Blocking ❱❱
+          Consider using custom errors as they are more gas efficient while allowing developers  to describe
+          the error in detail using NatSpec.                                                                
+          Details: https://sg.run/ej3L                                                                      
+                                                                                                            
+           53┆ require(bytes(_registryNumber).length > 0, "Registry number cannot be empty");
+            ⋮┆----------------------------------------
+           54┆ require(bytes(_title).length > 0, "Title cannot be empty");
+            ⋮┆----------------------------------------
+           55┆ require(!registryNumberExists[_registryNumber], "Artwork with this number already exists");
+   
+     ❱ solidity.performance.use-short-revert-string.use-short-revert-string
+          ❰❰ Blocking ❱❱
+          Shortening revert strings to fit in 32 bytes will decrease gas costs for deployment and  gas costs
+          when the revert condition has been met.                                                           
+          Details: https://sg.run/E9LB                                                                      
+                                                                                                            
+           55┆ require(!registryNumberExists[_registryNumber], "Artwork with this number already exists");
+   
+     ❱ solidity.performance.use-prefix-increment-not-postfix.use-prefix-increment-not-postfix
+          ❰❰ Blocking ❱❱
+          Consider using the prefix increment expression whenever the return value is not needed. The prefix
+          increment expression is cheaper in terms of gas.                                                  
+          Details: https://sg.run/nxLr                                                                      
+                                                                                                            
+           57┆ artworksCount++;
+   
+     ❱ solidity.performance.use-custom-error-not-require.use-custom-error-not-require
+          ❰❰ Blocking ❱❱
+          Consider using custom errors as they are more gas efficient while allowing developers  to describe
+          the error in detail using NatSpec.                                                                
+          Details: https://sg.run/ej3L                                                                      
+                                                                                                            
+           81┆ require(art.status != ArtStatus.Decommissioned, "Artwork is decommissioned");
+            ⋮┆----------------------------------------
+           82┆ require(art.status != _newStatus, "Status is already set to this value");
+   
+     ❱ solidity.performance.use-short-revert-string.use-short-revert-string
+          ❰❰ Blocking ❱❱
+          Shortening revert strings to fit in 32 bytes will decrease gas costs for deployment and  gas costs
+          when the revert condition has been met.                                                           
+          Details: https://sg.run/E9LB                                                                      
+                                                                                                            
+           82┆ require(art.status != _newStatus, "Status is already set to this value");
+   
+     ❱ solidity.performance.use-custom-error-not-require.use-custom-error-not-require
+          ❰❰ Blocking ❱❱
+          Consider using custom errors as they are more gas efficient while allowing developers  to describe
+          the error in detail using NatSpec.                                                                
+          Details: https://sg.run/ej3L                                                                      
+                                                                                                            
+           96┆ require(_newOwner != address(0), "New owner is zero address");
+            ⋮┆----------------------------------------
+           98┆ require(art.status == ArtStatus.Active, "Only active artwork can be transferred");
+   
+     ❱ solidity.performance.use-short-revert-string.use-short-revert-string
+          ❰❰ Blocking ❱❱
+          Shortening revert strings to fit in 32 bytes will decrease gas costs for deployment and  gas costs
+          when the revert condition has been met.                                                           
+          Details: https://sg.run/E9LB                                                                      
+                                                                                                            
+           98┆ require(art.status == ArtStatus.Active, "Only active artwork can be transferred");
+   
+     ❱ solidity.performance.use-custom-error-not-require.use-custom-error-not-require
+          ❰❰ Blocking ❱❱
+          Consider using custom errors as they are more gas efficient while allowing developers  to describe
+          the error in detail using NatSpec.                                                                
+          Details: https://sg.run/ej3L                                                                      
+                                                                                                            
+           99┆ require(_newOwner != art.owner, "Already the owner");
+
+                
+                
+┌──────────────┐
+│ Scan Summary │
+└──────────────┘
+✅ Scan completed successfully.
+ • Findings: 17 (17 blocking)
+ • Rules run: 353
+ • Targets scanned: 12
+ • Parsed lines: ~100.0%
+ • Scan skipped: 
+   ◦ Matching --exclude patterns: 30
+   ◦ Files matching .semgrepignore patterns: 1
+ • Scan was limited to files tracked by git
+ • For a detailed list of skipped files and lines, run semgrep with the --verbose flag
+Ran 353 rules on 12 files: 17 findings.

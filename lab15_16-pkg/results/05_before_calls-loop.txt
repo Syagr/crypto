@@ -1,0 +1,8 @@
+'forge clean' running (wd: /Users/syagr/IT/crypto/lab15_16-pkg/lab15_16)
+'forge config --json' running
+'forge build --build-info --deny never --skip ./test/** ./script/** --force' running (wd: /Users/syagr/IT/crypto/lab15_16-pkg/lab15_16)
+INFO:Detectors:
+Detector: calls-loop
+DistributionManager.distribute() (src/DistributionManager.sol#37-46) has external calls inside a loop: (success,None) = recipient.call{value: amount}() (src/DistributionManager.sol#42)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation/#calls-inside-a-loop
+INFO:Slither:. analyzed (8 contracts with 1 detectors), 1 result(s) found

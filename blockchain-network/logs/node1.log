@@ -1,0 +1,290 @@
+INFO [11-12|20:06:10.218] Maximum peer count                       ETH=50 total=50
+INFO [11-12|20:06:10.222] Set global gas cap                       cap=50,000,000
+INFO [11-12|20:06:10.222] Engine API maximum reorg depth           depth=32
+WARN [11-12|20:06:10.222] Setting network ID with command-line flag id=20,261,110
+INFO [11-12|20:06:10.222] Initializing the KZG library             backend=gokzg
+INFO [11-12|20:06:10.223] Allocated trie memory caches             clean=614.00MiB dirty=1.00GiB
+INFO [11-12|20:06:10.223] Using pebble as the backing database
+INFO [11-12|20:06:10.223] Allocated cache and file handles         database=/Users/syagr/blockchain-network/node1/geth/chaindata cache=2.00GiB handles=5120 version=v2
+INFO [11-12|20:06:10.266] Opened ancient database                  database=/Users/syagr/blockchain-network/node1/geth/chaindata/ancient/chain readonly=false
+INFO [11-12|20:06:10.266] Opened Era store                         datadir=/Users/syagr/blockchain-network/node1/geth/chaindata/ancient/chain/era
+INFO [11-12|20:06:10.266] State scheme set to already existing     scheme=path
+INFO [11-12|20:06:10.267] Initialising Ethereum protocol           network=20,261,110 dbversion=<nil>
+WARN [11-12|20:06:10.267] Sanitizing invalid node buffer size      provided=1.00GiB updated=256.00MiB
+INFO [11-12|20:06:10.267] Load database journal from disk
+INFO [11-12|20:06:10.267] Failed to load journal, discard it       err="journal not found"
+INFO [11-12|20:06:10.271] Opened ancient database                  database=/Users/syagr/blockchain-network/node1/geth/chaindata/ancient/state readonly=false
+INFO [11-12|20:06:10.272] Initialized path database                triecache=614.00MiB statecache=409.00MiB buffer=256.00MiB state-history="last 90000 blocks" journal-dir=/Users/syagr/blockchain-network/node1/geth/triedb
+INFO [11-12|20:06:10.272] 
+INFO [11-12|20:06:10.272] ---------------------------------------------------------------------------------------------------------------------------------------------------------
+INFO [11-12|20:06:10.272] Chain ID:  20261110 (unknown)
+INFO [11-12|20:06:10.272] Consensus: unknown
+INFO [11-12|20:06:10.272] 
+INFO [11-12|20:06:10.272] Pre-Merge hard forks (block based):
+INFO [11-12|20:06:10.272]  - Homestead:                   #0       
+INFO [11-12|20:06:10.272]  - Tangerine Whistle (EIP 150): #0       
+INFO [11-12|20:06:10.272]  - Spurious Dragon/1 (EIP 155): #0       
+INFO [11-12|20:06:10.272]  - Spurious Dragon/2 (EIP 158): #0       
+INFO [11-12|20:06:10.272]  - Byzantium:                   #0       
+INFO [11-12|20:06:10.272]  - Constantinople:              #0       
+INFO [11-12|20:06:10.272]  - Petersburg:                  #0       
+INFO [11-12|20:06:10.272]  - Istanbul:                    #0       
+INFO [11-12|20:06:10.272]  - Berlin:                      #0       
+INFO [11-12|20:06:10.272]  - London:                      #0       
+INFO [11-12|20:06:10.272] 
+INFO [11-12|20:06:10.272] Merge configured:
+INFO [11-12|20:06:10.272]  - Total terminal difficulty:  0
+INFO [11-12|20:06:10.272] 
+INFO [11-12|20:06:10.272] Post-Merge hard forks (timestamp based):
+INFO [11-12|20:06:10.272] 
+INFO [11-12|20:06:10.272] All fork specifications can be found at https://ethereum.github.io/execution-specs/src/ethereum/forks/
+INFO [11-12|20:06:10.272] 
+INFO [11-12|20:06:10.272] ---------------------------------------------------------------------------------------------------------------------------------------------------------
+INFO [11-12|20:06:10.272] 
+INFO [11-12|20:06:10.273] Loaded most recent local block           number=0 hash=a10b4d..af7d95 age=57y8mo1w
+INFO [11-12|20:06:10.273] Initialized transaction indexer          range="last 2350000 blocks"
+INFO [11-12|20:06:10.395] Enabled snap-sync                        head=0 hash=a10b4d..af7d95
+INFO [11-12|20:06:10.395] Selected snap sync state syncer          version=1
+INFO [11-12|20:06:10.396] Gasprice oracle is ignoring threshold set threshold=2
+INFO [11-12|20:06:10.396] Registered sync override service
+INFO [11-12|20:06:10.396] Starting peer-to-peer node               instance=Geth/v1.17.10-stable/darwin-arm64/go1.27.3
+ERROR[11-12|20:06:10.414] Bootstrap node filtered by netrestrict   id=25dcfbf9d5d88853 ip=212.99.218.66
+ERROR[11-12|20:06:10.414] Bootstrap node filtered by netrestrict   id=498e8484c40adf0d ip=129.212.166.61
+ERROR[11-12|20:06:10.414] Bootstrap node filtered by netrestrict   id=8260ee0946e501bb ip=144.126.252.24
+ERROR[11-12|20:06:10.415] Bootstrap node filtered by netrestrict   id=5f4f247b03d4d4e4 ip=178.156.215.140
+ERROR[11-12|20:06:10.415] Bootstrap node filtered by netrestrict   id=225ff1fc91502c47 ip=5.223.94.81
+ERROR[11-12|20:06:10.415] Bootstrap node filtered by netrestrict   id=c845e51a5e470e44 ip=18.138.108.67
+ERROR[11-12|20:06:10.415] Bootstrap node filtered by netrestrict   id=f23ac6da7c02f84a ip=3.209.45.79
+ERROR[11-12|20:06:10.415] Bootstrap node filtered by netrestrict   id=ef2d7ab886910dc8 ip=65.108.70.101
+ERROR[11-12|20:06:10.415] Bootstrap node filtered by netrestrict   id=6b36f791352f15eb ip=157.90.35.166
+ERROR[11-12|20:06:10.415] Bootstrap node filtered by netrestrict   id=a82dedc7b62e16a7 ip=4.157.240.54
+ERROR[11-12|20:06:10.415] Bootstrap node filtered by netrestrict   id=b55cb6e27f9d714e ip=4.196.214.4
+ERROR[11-12|20:06:10.415] Bootstrap node filtered by netrestrict   id=191bbf49632da539 ip=18.223.219.100
+ERROR[11-12|20:06:10.415] Bootstrap node filtered by netrestrict   id=33be033e4c249643 ip=18.223.219.100
+ERROR[11-12|20:06:10.415] Bootstrap node filtered by netrestrict   id=aa87ab6db5f5a1e3 ip=18.223.219.100
+ERROR[11-12|20:06:10.415] Bootstrap node filtered by netrestrict   id=97209eae44c2d45d ip=172.105.173.25
+ERROR[11-12|20:06:10.415] Bootstrap node filtered by netrestrict   id=9520ea195498ea74 ip=139.162.196.49
+ERROR[11-12|20:06:10.415] Bootstrap node filtered by netrestrict   id=09a38529f3aff50e ip=139.99.217.220
+ERROR[11-12|20:06:10.415] Bootstrap node filtered by netrestrict   id=692a99b88a589a1f ip=139.99.78.39
+ERROR[11-12|20:06:10.415] Bootstrap node filtered by netrestrict   id=25dcfbf9d5d88853 ip=212.99.218.66
+ERROR[11-12|20:06:10.415] Bootstrap node filtered by netrestrict   id=498e8484c40adf0d ip=129.212.166.61
+ERROR[11-12|20:06:10.415] Bootstrap node filtered by netrestrict   id=8260ee0946e501bb ip=144.126.252.24
+ERROR[11-12|20:06:10.415] Bootstrap node filtered by netrestrict   id=5f4f247b03d4d4e4 ip=178.156.215.140
+ERROR[11-12|20:06:10.415] Bootstrap node filtered by netrestrict   id=225ff1fc91502c47 ip=5.223.94.81
+ERROR[11-12|20:06:10.415] Bootstrap node filtered by netrestrict   id=ef4cf7caa876063f ip=3.17.30.69
+ERROR[11-12|20:06:10.415] Bootstrap node filtered by netrestrict   id=e6e8bf5a8226432f ip=18.216.248.220
+ERROR[11-12|20:06:10.415] Bootstrap node filtered by netrestrict   id=f7fa00ba76b8e33c ip=54.178.44.198
+ERROR[11-12|20:06:10.415] Bootstrap node filtered by netrestrict   id=73b3df542a85283f ip=54.65.172.253
+ERROR[11-12|20:06:10.415] Bootstrap node filtered by netrestrict   id=384241dbeec49282 ip=3.120.104.18
+ERROR[11-12|20:06:10.415] Bootstrap node filtered by netrestrict   id=29bfc5c65cca8641 ip=3.64.117.223
+INFO [11-12|20:06:10.415] New local node record                    seq=1,794,506,770,415 id=972373a13fcb7d25 ip=127.0.0.1       udp=30303 tcp=30303
+INFO [11-12|20:06:10.415] Started P2P networking                   self=enode://ebee065c9514731365bd4aac122a1ab9b6a148904db601dd0f32b7349be709d7af7732118b5e74b068884cf31fb6a24aefc4f8f61e7cff53a970308208b5b701@127.0.0.1:30303
+INFO [11-12|20:06:10.415] IPC endpoint opened                      url=/Users/syagr/blockchain-network/node1/geth.ipc
+INFO [11-12|20:06:10.416] Generated JWT secret                     path=/Users/syagr/blockchain-network/node1/geth/jwtsecret
+INFO [11-12|20:06:10.416] HTTP server started                      endpoint=127.0.0.1:8545 auth=false prefix= cors= vhosts=localhost
+INFO [11-12|20:06:10.418] WebSocket enabled                        url=ws://127.0.0.1:8551
+INFO [11-12|20:06:10.418] HTTP server started                      endpoint=127.0.0.1:8551 auth=true  prefix= cors=localhost vhosts=localhost
+INFO [11-12|20:06:10.418] Started log indexer
+INFO [11-12|20:06:15.824] Got interrupt, shutting down...
+INFO [11-12|20:06:15.824] HTTP server stopped                      endpoint=127.0.0.1:8545
+INFO [11-12|20:06:15.825] HTTP server stopped                      endpoint=127.0.0.1:8551
+INFO [11-12|20:06:15.825] IPC endpoint closed                      url=/Users/syagr/blockchain-network/node1/geth.ipc
+INFO [11-12|20:06:16.147] Ethereum protocol stopped
+INFO [11-12|20:06:16.147] Transaction pool stopped
+INFO [11-12|20:06:16.152] Persisting dirty state                   root=ff4929..bd7f00 layers=0
+INFO [11-12|20:06:16.183] Persisted dirty state to file            path=/Users/syagr/blockchain-network/node1/geth/triedb/merkle.journal size=74.00B elapsed=31.746ms
+INFO [11-12|20:06:16.224] Blockchain stopped
+INFO [11-12|20:06:31.754] Maximum peer count                       ETH=50 total=50
+INFO [11-12|20:06:31.758] Set global gas cap                       cap=50,000,000
+INFO [11-12|20:06:31.758] Engine API maximum reorg depth           depth=32
+WARN [11-12|20:06:31.758] Setting network ID with command-line flag id=20,261,110
+INFO [11-12|20:06:31.758] Initializing the KZG library             backend=gokzg
+INFO [11-12|20:06:31.759] Allocated trie memory caches             clean=614.00MiB dirty=1.00GiB
+INFO [11-12|20:06:31.759] Using pebble as the backing database
+INFO [11-12|20:06:31.759] Allocated cache and file handles         database=/Users/syagr/blockchain-network/node1/geth/chaindata cache=2.00GiB handles=5120 version=v2
+INFO [11-12|20:06:31.812] Opened ancient database                  database=/Users/syagr/blockchain-network/node1/geth/chaindata/ancient/chain readonly=false
+INFO [11-12|20:06:31.812] Opened Era store                         datadir=/Users/syagr/blockchain-network/node1/geth/chaindata/ancient/chain/era
+INFO [11-12|20:06:31.812] State scheme set to already existing     scheme=path
+INFO [11-12|20:06:31.812] Initialising Ethereum protocol           network=20,261,110 dbversion=9
+WARN [11-12|20:06:31.812] Sanitizing invalid node buffer size      provided=1.00GiB updated=256.00MiB
+INFO [11-12|20:06:31.812] Load database journal from file          path=/Users/syagr/blockchain-network/node1/geth/triedb/merkle.journal
+INFO [11-12|20:06:31.817] Opened ancient database                  database=/Users/syagr/blockchain-network/node1/geth/chaindata/ancient/state readonly=false
+INFO [11-12|20:06:31.818] Initialized path database                triecache=614.00MiB statecache=409.00MiB buffer=256.00MiB state-history="last 90000 blocks" journal-dir=/Users/syagr/blockchain-network/node1/geth/triedb
+INFO [11-12|20:06:31.818] 
+INFO [11-12|20:06:31.818] ---------------------------------------------------------------------------------------------------------------------------------------------------------
+INFO [11-12|20:06:31.818] Chain ID:  20261110 (unknown)
+INFO [11-12|20:06:31.818] Consensus: unknown
+INFO [11-12|20:06:31.818] 
+INFO [11-12|20:06:31.818] Pre-Merge hard forks (block based):
+INFO [11-12|20:06:31.818]  - Homestead:                   #0       
+INFO [11-12|20:06:31.818]  - Tangerine Whistle (EIP 150): #0       
+INFO [11-12|20:06:31.818]  - Spurious Dragon/1 (EIP 155): #0       
+INFO [11-12|20:06:31.818]  - Spurious Dragon/2 (EIP 158): #0       
+INFO [11-12|20:06:31.818]  - Byzantium:                   #0       
+INFO [11-12|20:06:31.818]  - Constantinople:              #0       
+INFO [11-12|20:06:31.818]  - Petersburg:                  #0       
+INFO [11-12|20:06:31.818]  - Istanbul:                    #0       
+INFO [11-12|20:06:31.818]  - Berlin:                      #0       
+INFO [11-12|20:06:31.818]  - London:                      #0       
+INFO [11-12|20:06:31.818] 
+INFO [11-12|20:06:31.818] Merge configured:
+INFO [11-12|20:06:31.818]  - Total terminal difficulty:  0
+INFO [11-12|20:06:31.818] 
+INFO [11-12|20:06:31.818] Post-Merge hard forks (timestamp based):
+INFO [11-12|20:06:31.818] 
+INFO [11-12|20:06:31.818] All fork specifications can be found at https://ethereum.github.io/execution-specs/src/ethereum/forks/
+INFO [11-12|20:06:31.818] 
+INFO [11-12|20:06:31.818] ---------------------------------------------------------------------------------------------------------------------------------------------------------
+INFO [11-12|20:06:31.818] 
+INFO [11-12|20:06:31.818] Loaded most recent local block           number=0 hash=a10b4d..af7d95 age=57y8mo1w
+INFO [11-12|20:06:31.818] Initialized transaction indexer          range="last 2350000 blocks"
+INFO [11-12|20:06:31.827] Enabled snap-sync                        head=0 hash=a10b4d..af7d95
+INFO [11-12|20:06:31.828] Selected snap sync state syncer          version=1
+INFO [11-12|20:06:31.828] Gasprice oracle is ignoring threshold set threshold=2
+INFO [11-12|20:06:31.828] Registered sync override service
+INFO [11-12|20:06:31.828] Starting peer-to-peer node               instance=Geth/v1.17.10-stable/darwin-arm64/go1.27.3
+ERROR[11-12|20:06:31.849] Bootstrap node filtered by netrestrict   id=25dcfbf9d5d88853 ip=212.99.218.66
+ERROR[11-12|20:06:31.849] Bootstrap node filtered by netrestrict   id=498e8484c40adf0d ip=129.212.166.61
+ERROR[11-12|20:06:31.849] Bootstrap node filtered by netrestrict   id=8260ee0946e501bb ip=144.126.252.24
+ERROR[11-12|20:06:31.849] Bootstrap node filtered by netrestrict   id=5f4f247b03d4d4e4 ip=178.156.215.140
+ERROR[11-12|20:06:31.849] Bootstrap node filtered by netrestrict   id=225ff1fc91502c47 ip=5.223.94.81
+ERROR[11-12|20:06:31.850] Bootstrap node filtered by netrestrict   id=c845e51a5e470e44 ip=18.138.108.67
+ERROR[11-12|20:06:31.850] Bootstrap node filtered by netrestrict   id=f23ac6da7c02f84a ip=3.209.45.79
+ERROR[11-12|20:06:31.850] Bootstrap node filtered by netrestrict   id=ef2d7ab886910dc8 ip=65.108.70.101
+ERROR[11-12|20:06:31.850] Bootstrap node filtered by netrestrict   id=6b36f791352f15eb ip=157.90.35.166
+ERROR[11-12|20:06:31.850] Bootstrap node filtered by netrestrict   id=a82dedc7b62e16a7 ip=4.157.240.54
+ERROR[11-12|20:06:31.850] Bootstrap node filtered by netrestrict   id=b55cb6e27f9d714e ip=4.196.214.4
+ERROR[11-12|20:06:31.850] Bootstrap node filtered by netrestrict   id=191bbf49632da539 ip=18.223.219.100
+ERROR[11-12|20:06:31.850] Bootstrap node filtered by netrestrict   id=33be033e4c249643 ip=18.223.219.100
+ERROR[11-12|20:06:31.850] Bootstrap node filtered by netrestrict   id=aa87ab6db5f5a1e3 ip=18.223.219.100
+ERROR[11-12|20:06:31.850] Bootstrap node filtered by netrestrict   id=97209eae44c2d45d ip=172.105.173.25
+ERROR[11-12|20:06:31.850] Bootstrap node filtered by netrestrict   id=9520ea195498ea74 ip=139.162.196.49
+ERROR[11-12|20:06:31.850] Bootstrap node filtered by netrestrict   id=09a38529f3aff50e ip=139.99.217.220
+ERROR[11-12|20:06:31.850] Bootstrap node filtered by netrestrict   id=692a99b88a589a1f ip=139.99.78.39
+ERROR[11-12|20:06:31.850] Bootstrap node filtered by netrestrict   id=25dcfbf9d5d88853 ip=212.99.218.66
+ERROR[11-12|20:06:31.850] Bootstrap node filtered by netrestrict   id=498e8484c40adf0d ip=129.212.166.61
+ERROR[11-12|20:06:31.850] Bootstrap node filtered by netrestrict   id=8260ee0946e501bb ip=144.126.252.24
+ERROR[11-12|20:06:31.850] Bootstrap node filtered by netrestrict   id=5f4f247b03d4d4e4 ip=178.156.215.140
+ERROR[11-12|20:06:31.850] Bootstrap node filtered by netrestrict   id=225ff1fc91502c47 ip=5.223.94.81
+ERROR[11-12|20:06:31.850] Bootstrap node filtered by netrestrict   id=ef4cf7caa876063f ip=3.17.30.69
+ERROR[11-12|20:06:31.850] Bootstrap node filtered by netrestrict   id=e6e8bf5a8226432f ip=18.216.248.220
+ERROR[11-12|20:06:31.850] Bootstrap node filtered by netrestrict   id=f7fa00ba76b8e33c ip=54.178.44.198
+ERROR[11-12|20:06:31.850] Bootstrap node filtered by netrestrict   id=73b3df542a85283f ip=54.65.172.253
+ERROR[11-12|20:06:31.850] Bootstrap node filtered by netrestrict   id=384241dbeec49282 ip=3.120.104.18
+ERROR[11-12|20:06:31.850] Bootstrap node filtered by netrestrict   id=29bfc5c65cca8641 ip=3.64.117.223
+INFO [11-12|20:06:31.851] New local node record                    seq=1,794,506,770,416 id=972373a13fcb7d25 ip=127.0.0.1       udp=30303 tcp=30303
+INFO [11-12|20:06:31.851] Started P2P networking                   self=enode://ebee065c9514731365bd4aac122a1ab9b6a148904db601dd0f32b7349be709d7af7732118b5e74b068884cf31fb6a24aefc4f8f61e7cff53a970308208b5b701@127.0.0.1:30303
+INFO [11-12|20:06:31.852] IPC endpoint opened                      url=/Users/syagr/blockchain-network/node1/geth.ipc
+INFO [11-12|20:06:31.852] Loaded JWT secret file                   path=/Users/syagr/blockchain-network/node1/geth/jwtsecret crc32=0x8f5fcf62
+INFO [11-12|20:06:31.852] HTTP server started                      endpoint=127.0.0.1:8545 auth=false prefix= cors= vhosts=localhost
+INFO [11-12|20:06:31.853] WebSocket enabled                        url=ws://127.0.0.1:8551
+INFO [11-12|20:06:31.853] HTTP server started                      endpoint=127.0.0.1:8551 auth=true  prefix= cors=localhost vhosts=localhost
+INFO [11-12|20:06:31.854] Loaded local transaction journal         transactions=0 dropped=0
+INFO [11-12|20:06:31.854] Started log indexer
+WARN [11-12|20:07:06.830] Beacon client online, but no consensus updates received in a while. Please fix your beacon client to follow the chain!
+INFO [11-12|20:08:39.701] Got interrupt, shutting down...
+INFO [11-12|20:08:39.701] HTTP server stopped                      endpoint=127.0.0.1:8545
+INFO [11-12|20:08:39.701] HTTP server stopped                      endpoint=127.0.0.1:8551
+INFO [11-12|20:08:39.702] IPC endpoint closed                      url=/Users/syagr/blockchain-network/node1/geth.ipc
+INFO [11-12|20:08:39.702] Ethereum protocol stopped
+INFO [11-12|20:08:39.702] Transaction pool stopped
+INFO [11-12|20:08:39.707] Persisting dirty state                   root=ff4929..bd7f00 layers=0
+INFO [11-12|20:08:39.738] Persisted dirty state to file            path=/Users/syagr/blockchain-network/node1/geth/triedb/merkle.journal size=74.00B elapsed=31.784ms
+INFO [11-12|20:08:39.766] Blockchain stopped
+INFO [11-12|20:09:04.395] Maximum peer count                       ETH=50 total=50
+INFO [11-12|20:09:04.399] Set global gas cap                       cap=50,000,000
+INFO [11-12|20:09:04.399] Engine API maximum reorg depth           depth=32
+WARN [11-12|20:09:04.399] Setting network ID with command-line flag id=20,261,110
+INFO [11-12|20:09:04.399] Initializing the KZG library             backend=gokzg
+INFO [11-12|20:09:04.400] Allocated trie memory caches             clean=614.00MiB dirty=1.00GiB
+INFO [11-12|20:09:04.400] Using pebble as the backing database
+INFO [11-12|20:09:04.400] Allocated cache and file handles         database=/Users/syagr/blockchain-network/node1/geth/chaindata cache=2.00GiB handles=5120 version=v2
+INFO [11-12|20:09:04.447] Opened ancient database                  database=/Users/syagr/blockchain-network/node1/geth/chaindata/ancient/chain readonly=false
+INFO [11-12|20:09:04.447] Opened Era store                         datadir=/Users/syagr/blockchain-network/node1/geth/chaindata/ancient/chain/era
+INFO [11-12|20:09:04.447] State scheme set to already existing     scheme=path
+INFO [11-12|20:09:04.447] Initialising Ethereum protocol           network=20,261,110 dbversion=9
+WARN [11-12|20:09:04.447] Sanitizing invalid node buffer size      provided=1.00GiB updated=256.00MiB
+INFO [11-12|20:09:04.447] Load database journal from file          path=/Users/syagr/blockchain-network/node1/geth/triedb/merkle.journal
+INFO [11-12|20:09:04.452] Opened ancient database                  database=/Users/syagr/blockchain-network/node1/geth/chaindata/ancient/state readonly=false
+INFO [11-12|20:09:04.452] Initialized path database                triecache=614.00MiB statecache=409.00MiB buffer=256.00MiB state-history="last 90000 blocks" journal-dir=/Users/syagr/blockchain-network/node1/geth/triedb
+INFO [11-12|20:09:04.452] 
+INFO [11-12|20:09:04.452] ---------------------------------------------------------------------------------------------------------------------------------------------------------
+INFO [11-12|20:09:04.452] Chain ID:  20261110 (unknown)
+INFO [11-12|20:09:04.452] Consensus: unknown
+INFO [11-12|20:09:04.452] 
+INFO [11-12|20:09:04.452] Pre-Merge hard forks (block based):
+INFO [11-12|20:09:04.452]  - Homestead:                   #0       
+INFO [11-12|20:09:04.452]  - Tangerine Whistle (EIP 150): #0       
+INFO [11-12|20:09:04.452]  - Spurious Dragon/1 (EIP 155): #0       
+INFO [11-12|20:09:04.452]  - Spurious Dragon/2 (EIP 158): #0       
+INFO [11-12|20:09:04.452]  - Byzantium:                   #0       
+INFO [11-12|20:09:04.452]  - Constantinople:              #0       
+INFO [11-12|20:09:04.452]  - Petersburg:                  #0       
+INFO [11-12|20:09:04.452]  - Istanbul:                    #0       
+INFO [11-12|20:09:04.452]  - Berlin:                      #0       
+INFO [11-12|20:09:04.452]  - London:                      #0       
+INFO [11-12|20:09:04.452] 
+INFO [11-12|20:09:04.452] Merge configured:
+INFO [11-12|20:09:04.452]  - Total terminal difficulty:  0
+INFO [11-12|20:09:04.452] 
+INFO [11-12|20:09:04.452] Post-Merge hard forks (timestamp based):
+INFO [11-12|20:09:04.452] 
+INFO [11-12|20:09:04.452] All fork specifications can be found at https://ethereum.github.io/execution-specs/src/ethereum/forks/
+INFO [11-12|20:09:04.452] 
+INFO [11-12|20:09:04.452] ---------------------------------------------------------------------------------------------------------------------------------------------------------
+INFO [11-12|20:09:04.452] 
+INFO [11-12|20:09:04.452] Loaded most recent local block           number=0 hash=a10b4d..af7d95 age=57y8mo1w
+INFO [11-12|20:09:04.452] Initialized transaction indexer          range="last 2350000 blocks"
+INFO [11-12|20:09:04.459] Enabled snap-sync                        head=0 hash=a10b4d..af7d95
+INFO [11-12|20:09:04.459] Selected snap sync state syncer          version=1
+INFO [11-12|20:09:04.459] Gasprice oracle is ignoring threshold set threshold=2
+INFO [11-12|20:09:04.459] Registered sync override service
+INFO [11-12|20:09:04.460] Starting peer-to-peer node               instance=Geth/v1.17.10-stable/darwin-arm64/go1.27.3
+ERROR[11-12|20:09:04.482] Bootstrap node filtered by netrestrict   id=25dcfbf9d5d88853 ip=212.99.218.66
+ERROR[11-12|20:09:04.482] Bootstrap node filtered by netrestrict   id=498e8484c40adf0d ip=129.212.166.61
+ERROR[11-12|20:09:04.482] Bootstrap node filtered by netrestrict   id=8260ee0946e501bb ip=144.126.252.24
+ERROR[11-12|20:09:04.482] Bootstrap node filtered by netrestrict   id=5f4f247b03d4d4e4 ip=178.156.215.140
+ERROR[11-12|20:09:04.482] Bootstrap node filtered by netrestrict   id=225ff1fc91502c47 ip=5.223.94.81
+ERROR[11-12|20:09:04.482] Bootstrap node filtered by netrestrict   id=c845e51a5e470e44 ip=18.138.108.67
+ERROR[11-12|20:09:04.482] Bootstrap node filtered by netrestrict   id=f23ac6da7c02f84a ip=3.209.45.79
+ERROR[11-12|20:09:04.482] Bootstrap node filtered by netrestrict   id=ef2d7ab886910dc8 ip=65.108.70.101
+ERROR[11-12|20:09:04.482] Bootstrap node filtered by netrestrict   id=6b36f791352f15eb ip=157.90.35.166
+ERROR[11-12|20:09:04.483] Bootstrap node filtered by netrestrict   id=a82dedc7b62e16a7 ip=4.157.240.54
+ERROR[11-12|20:09:04.483] Bootstrap node filtered by netrestrict   id=b55cb6e27f9d714e ip=4.196.214.4
+ERROR[11-12|20:09:04.483] Bootstrap node filtered by netrestrict   id=191bbf49632da539 ip=18.223.219.100
+ERROR[11-12|20:09:04.483] Bootstrap node filtered by netrestrict   id=33be033e4c249643 ip=18.223.219.100
+ERROR[11-12|20:09:04.483] Bootstrap node filtered by netrestrict   id=aa87ab6db5f5a1e3 ip=18.223.219.100
+ERROR[11-12|20:09:04.483] Bootstrap node filtered by netrestrict   id=97209eae44c2d45d ip=172.105.173.25
+ERROR[11-12|20:09:04.483] Bootstrap node filtered by netrestrict   id=9520ea195498ea74 ip=139.162.196.49
+ERROR[11-12|20:09:04.483] Bootstrap node filtered by netrestrict   id=09a38529f3aff50e ip=139.99.217.220
+ERROR[11-12|20:09:04.483] Bootstrap node filtered by netrestrict   id=692a99b88a589a1f ip=139.99.78.39
+ERROR[11-12|20:09:04.483] Bootstrap node filtered by netrestrict   id=25dcfbf9d5d88853 ip=212.99.218.66
+ERROR[11-12|20:09:04.483] Bootstrap node filtered by netrestrict   id=498e8484c40adf0d ip=129.212.166.61
+ERROR[11-12|20:09:04.483] Bootstrap node filtered by netrestrict   id=8260ee0946e501bb ip=144.126.252.24
+ERROR[11-12|20:09:04.483] Bootstrap node filtered by netrestrict   id=5f4f247b03d4d4e4 ip=178.156.215.140
+ERROR[11-12|20:09:04.483] Bootstrap node filtered by netrestrict   id=225ff1fc91502c47 ip=5.223.94.81
+ERROR[11-12|20:09:04.483] Bootstrap node filtered by netrestrict   id=ef4cf7caa876063f ip=3.17.30.69
+ERROR[11-12|20:09:04.483] Bootstrap node filtered by netrestrict   id=e6e8bf5a8226432f ip=18.216.248.220
+ERROR[11-12|20:09:04.483] Bootstrap node filtered by netrestrict   id=f7fa00ba76b8e33c ip=54.178.44.198
+ERROR[11-12|20:09:04.483] Bootstrap node filtered by netrestrict   id=73b3df542a85283f ip=54.65.172.253
+ERROR[11-12|20:09:04.483] Bootstrap node filtered by netrestrict   id=384241dbeec49282 ip=3.120.104.18
+ERROR[11-12|20:09:04.483] Bootstrap node filtered by netrestrict   id=29bfc5c65cca8641 ip=3.64.117.223
+INFO [11-12|20:09:04.484] New local node record                    seq=1,794,506,770,417 id=972373a13fcb7d25 ip=127.0.0.1       udp=30303 tcp=30303
+INFO [11-12|20:09:04.484] Started P2P networking                   self=enode://ebee065c9514731365bd4aac122a1ab9b6a148904db601dd0f32b7349be709d7af7732118b5e74b068884cf31fb6a24aefc4f8f61e7cff53a970308208b5b701@127.0.0.1:30303
+INFO [11-12|20:09:04.484] IPC endpoint opened                      url=/Users/syagr/blockchain-network/node1/geth.ipc
+INFO [11-12|20:09:04.484] Loaded JWT secret file                   path=/Users/syagr/blockchain-network/node1/geth/jwtsecret crc32=0x8f5fcf62
+INFO [11-12|20:09:04.484] HTTP server started                      endpoint=127.0.0.1:8545 auth=false prefix= cors= vhosts=localhost
+INFO [11-12|20:09:04.486] WebSocket enabled                        url=ws://127.0.0.1:8551
+INFO [11-12|20:09:04.486] HTTP server started                      endpoint=127.0.0.1:8551 auth=true  prefix= cors=localhost vhosts=localhost
+INFO [11-12|20:09:04.486] Loaded local transaction journal         transactions=0 dropped=0
+INFO [11-12|20:09:04.486] Started log indexer
+WARN [11-12|20:09:39.462] Beacon client online, but no consensus updates received in a while. Please fix your beacon client to follow the chain!
+INFO [11-12|20:13:17.928] Got interrupt, shutting down...
+INFO [11-12|20:13:17.928] HTTP server stopped                      endpoint=127.0.0.1:8545
+INFO [11-12|20:13:17.928] HTTP server stopped                      endpoint=127.0.0.1:8551
+INFO [11-12|20:13:17.928] IPC endpoint closed                      url=/Users/syagr/blockchain-network/node1/geth.ipc
+INFO [11-12|20:13:17.928] Ethereum protocol stopped
+INFO [11-12|20:13:17.928] Transaction pool stopped
+INFO [11-12|20:13:17.942] Persisting dirty state                   root=ff4929..bd7f00 layers=0
+INFO [11-12|20:13:17.975] Persisted dirty state to file            path=/Users/syagr/blockchain-network/node1/geth/triedb/merkle.journal size=74.00B elapsed=32.837ms
+INFO [11-12|20:13:18.003] Blockchain stopped

@@ -1,0 +1,103 @@
+===== 7.3 Обробка помилок =====
+
+### Відсутній API-ключ
+{
+  "error": "відсутній або неправильний API-ключ (заголовок X-API-Key)"
+}
+
+HTTP 401
+
+### Неправильний API-ключ
+{
+  "error": "відсутній або неправильний API-ключ (заголовок X-API-Key)"
+}
+
+HTTP 401
+
+### Некоректна адреса одержувача
+{
+  "error": "некоректна Ethereum-адреса одержувача"
+}
+
+HTTP 400
+
+### Відсутня сума переказу
+{
+  "error": "поле amount є обов’язковим"
+}
+
+HTTP 400
+
+### Нульова сума
+{
+  "error": "amount має бути більшим за нуль"
+}
+
+HTTP 400
+
+### Некоректний хеш
+{
+  "error": "некоректний формат хешу транзакції (очікується 0x + 64 hex-символи)"
+}
+
+HTTP 400
+
+===== 7.1 Створення транзакції =====
+{
+  "amount": "0.01",
+  "from": "0xAC7e1F084433bff4D765e5D55C04274a189382A9",
+  "nonce": 0,
+  "status": "submitted",
+  "to": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+  "transactionHash": "0x02044194bb1c6310cadb5cc18175956eb2ce19d0a5f256c4c01ef3dd7b33f799"
+}
+
+===== 7.2 + варіант 8: стан і підтвердження =====
+
+### Одразу після відправлення
+{
+  "confirmations": 0,
+  "requiredConfirmations": 3,
+  "status": "pending",
+  "success": null,
+  "transactionHash": "0x02044194bb1c6310cadb5cc18175956eb2ce19d0a5f256c4c01ef3dd7b33f799"
+}
+
+HTTP 200
+
+### Через 2 с
+{
+  "blockNumber": 15,
+  "confirmations": 2,
+  "gasUsed": 21000,
+  "requiredConfirmations": 3,
+  "status": "success",
+  "success": true,
+  "transactionHash": "0x02044194bb1c6310cadb5cc18175956eb2ce19d0a5f256c4c01ef3dd7b33f799"
+}
+
+HTTP 200
+
+### Через 6 с
+{
+  "blockNumber": 15,
+  "confirmations": 6,
+  "gasUsed": 21000,
+  "requiredConfirmations": 3,
+  "status": "confirmed",
+  "success": true,
+  "transactionHash": "0x02044194bb1c6310cadb5cc18175956eb2ce19d0a5f256c4c01ef3dd7b33f799"
+}
+
+HTTP 200
+
+### Невідомий хеш
+{
+  "status": "not_found",
+  "success": null,
+  "transactionHash": "0xabababababababababababababababababababababababababababababababab"
+}
+
+HTTP 404
+
+Баланс одержувача: 0.010000000000000000 ETH

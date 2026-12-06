@@ -1,0 +1,4 @@
+=== RUN   TestProofsForAllSizes
+--- PASS: TestProofsForAllSizes (0.00s)
+PASS
+ok  	batch-aggregator/internal/merkle	(cached)

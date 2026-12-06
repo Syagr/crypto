@@ -1,0 +1,10 @@
+BEFORE: Залежностей проскановано: 354; вразливих: 19; усього CVE-записів: 182; унікальних CVE: 135
+        За severity: {'MEDIUM': 99, 'LOW': 8, 'HIGH': 58, 'CRITICAL': 17} Known Exploited (CISA KEV): 4 
+AFTER:  Залежностей проскановано: 354; вразливих: 18; усього CVE-записів: 146; унікальних CVE: 99
+        За severity: {'MEDIUM': 97, 'LOW': 8, 'HIGH': 32, 'CRITICAL': 9} Known Exploited (CISA KEV): 3 
+
+XStream BEFORE:
+ 9.9 |  36 CVE | direct     | pkg:maven/com.thoughtworks.xstream/xstream@1.4.5 | file: webgoat-2026.5.jar: xstream-1.4.5.jar | top: CVE-2021-21345
+COMPONENT: pkg:maven/com.thoughtworks.xstream/xstream@1.4.5   (direct)
+XStream AFTER:
+Engine: 13.0.0 | project: WebGoat-v2026.5-xstream-fix | report date: 2026-11-23T17:46:27.379101799Z

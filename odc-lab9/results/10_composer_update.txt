@@ -1,0 +1,8 @@
+  - Installing zircote/swagger-php (4.11.1): Extracting archive
+ 0/6 [>---------------------------]   0%
+ 5/6 [=======================>----]  83%
+ 6/6 [============================] 100%
+Generating autoload files
+4 packages you are using are looking for funding.
+Use the `composer fund` command to find out more!
+No security vulnerability advisories found.

@@ -1,0 +1,6 @@
+GET /stats
+{"batches":3,"pending":0,"received":250,"rejected":0}
+
+GET /batches
+[{"id":1,"recordCount":100,"totalAmount":49598,"sealReason":"size"},{"id":2,"recordCount":100,"totalAmount":49382,"sealReason":"size"},{"id":3,"recordCount":50,"totalAmount":25201,"sealReason":"timeout"}]
+
