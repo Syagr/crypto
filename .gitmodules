@@ -1,3 +1,12 @@
 [submodule "lab7-8/lib/forge-std"]
 	path = lab7-8/lib/forge-std
 	url = https://github.com/foundry-rs/forge-std
+[submodule "art-registry-dapp/art-registry/lib/forge-std"]
+	path = art-registry-dapp/art-registry/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "batch-aggregator/contracts/lib/forge-std"]
+	path = batch-aggregator/contracts/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "lab15_16-pkg/lab15_16/lib/forge-std"]
+	path = lab15_16-pkg/lab15_16/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std

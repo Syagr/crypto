@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dApp | Реєстр прав власності на твори мистецтва</title>
+<style>
+  :root { --bg:#f4f1ec; --card:#fff; --ink:#2b2a28; --muted:#6f6a62; --accent:#8a3b12; --line:#e3ddd3;
+          --ok:#1f7a4d; --warn:#b7791f; --off:#8b8b8b; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Georgia, "Times New Roman", serif; background:var(--bg); color:var(--ink); }
+  header { background:#231f1b; color:#f4f1ec; padding:16px 24px; display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+  header h1 { font-size:20px; margin:0; font-weight:normal; letter-spacing:.5px; }
+  .badge { padding:4px 10px; border-radius:12px; font-family: system-ui, sans-serif; font-size:13px; background:#555; color:#fff; }
+  .badge.on { background:var(--ok); }
+  main { max-width:1150px; margin:20px auto; padding:0 16px; display:grid; gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px 18px; }
+  .card h2 { font-size:16px; margin:0 0 12px; color:var(--accent); text-transform:uppercase; letter-spacing:1px; font-family:system-ui,sans-serif; }
+  .row { display:flex; gap:10px; flex-wrap:wrap; align-items:end; }
+  label { font-family:system-ui,sans-serif; font-size:12px; color:var(--muted); display:block; margin-bottom:4px; }
+  input { font:14px ui-monospace, Menlo, monospace; padding:8px 10px; border:1px solid var(--line); border-radius:6px; min-width:230px; }
+  button { font:14px system-ui,sans-serif; padding:8px 14px; border-radius:6px; border:1px solid var(--accent); background:var(--accent); color:#fff; cursor:pointer; }
+  button.ghost { background:#fff; color:var(--accent); }
+  button:disabled { opacity:.5; cursor:not-allowed; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:10px; font-family:system-ui,sans-serif; }
+  .stat { border:1px solid var(--line); border-radius:8px; padding:10px; }
+  .stat b { display:block; font-size:18px; margin-top:4px; word-break:break-all; }
+  .mono { font-family: ui-monospace, Menlo, monospace; font-size:12px; word-break:break-all; }
+  table { width:100%; border-collapse:collapse; font-family:system-ui,sans-serif; font-size:14px; }
+  th, td { text-align:left; padding:8px; border-bottom:1px solid var(--line); vertical-align:middle; }
+  th { color:var(--muted); font-weight:600; font-size:12px; text-transform:uppercase; }
+  .st { padding:3px 8px; border-radius:10px; color:#fff; font-size:12px; white-space:nowrap; }
+  .st0 { background:var(--ok); } .st1 { background:var(--warn); } .st2 { background:var(--off); }
+  #log { max-height:240px; overflow:auto; font:12px ui-monospace, Menlo, monospace; background:#faf8f4; border:1px solid var(--line); border-radius:6px; padding:8px; }
+  #msg { font-family:system-ui,sans-serif; font-size:14px; min-height:20px; }
+  .err { color:#b00020; } .okc { color:var(--ok); }
+</style>
+</head>
+<body>
+<header>
+  <h1>dApp · Реєстр прав власності на твори мистецтва (ArtRegistry)</h1>
+  <span id="walletBadge" class="badge">Гаманець не підключено</span>
+</header>
+
+<main>
+  <!-- 1. Конфігурація клієнтського середовища та RPC-провайдера -->
+  <section class="card">
+    <h2>1. Конфігурація RPC-провайдера</h2>
+    <div class="row">
+      <div><label>HTTP JSON-RPC Endpoint (Read-Only)</label><input id="rpcUrl" value="http://127.0.0.1:8545"></div>
+      <div><label>Адреса смартконтракту ArtRegistry</label><input id="contractAddr" placeholder="0x..." style="min-width:380px"></div>
+      <button id="btnRpc">Підключити RPC</button>
+      <button id="btnWallet" class="ghost">Підключити MetaMask</button>
+      <button id="btnRefresh" class="ghost">Оновити стан</button>
+    </div>
+    <p id="msg"></p>
+  </section>
+
+  <!-- 2. Глобальний стан -->
+  <section class="card">
+    <h2>2. Глобальний стан блокчейну</h2>
+    <div class="stats">
+      <div class="stat">Chain ID<b id="chainId">—</b></div>
+      <div class="stat">Останній блок<b id="blockNum">—</b></div>
+      <div class="stat">artworksCount() (eth_call)<b id="count">—</b></div>
+      <div class="stat">Storage slot 0 (eth_getStorageAt)<b id="slot0" class="mono">—</b></div>
+      <div class="stat">Гаманець (Signer)<b id="account" class="mono">—</b></div>
+    </div>
+  </section>
+
+  <!-- 3. Реєстрація -->
+  <section class="card">
+    <h2>3. Реєстрація твору (транзакція через MetaMask)</h2>
+    <div class="row">
+      <div><label>Реєстраційний номер</label><input id="regNum" placeholder="ART-2026-001"></div>
+      <div><label>Назва твору</label><input id="regTitle" placeholder="Соняшники"></div>
+      <div><label>Автор</label><input id="regArtist" placeholder="Вінсент ван Гог"></div>
+      <button id="btnRegister" disabled>Записати у блокчейн</button>
+    </div>
+  </section>
+
+  <!-- 4. Реєстр -->
+  <section class="card">
+    <h2>4. Реєстр творів (<span id="rows">0</span>)</h2>
+    <table>
+      <thead><tr><th>ID</th><th>Номер</th><th>Назва</th><th>Автор</th><th>Власник</th><th>Статус</th><th>Дії</th></tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </section>
+
+  <!-- 5. Події -->
+  <section class="card">
+    <h2>5. Журнал подій (eth_getLogs + live)</h2>
+    <div id="log"></div>
+  </section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/6.13.4/ethers.umd.min.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
